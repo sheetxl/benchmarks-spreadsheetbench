@@ -1,0 +1,15 @@
+=== Step 1a: Recalc outputs into work dir (engine=libreoffice) ===
+Recalced outputs: /tmp/ssb/recalc/outputs_ssb_outputs
+=== Step 1b: Recalc golden+inputs (/tests/data/Financial_Model) with same engine ===
+Recalced dataset: /tmp/ssb/recalc/dataset_Financial_Model
+=== Step 2: Running evaluation (recalced output vs recalced golden) ===
+Namespace(model='harbor', dataset='Financial_Model', outputs_dir='/tmp/ssb/recalc/outputs_ssb_outputs', dataset_dir='/tmp/ssb/recalc/dataset_Financial_Model', workers=1, emit_cells=True, recalc_engine='libreoffice', exclude_datatables=False, root_failures=False, orig_outputs_dir='/tmp/ssb/outputs')
+=== Done ===
+{"reward": 1.0, "regression_accuracy": 1.0, "modification_accuracy": 1.0}
+[recalc] PASSES 2 settled /tmp/ssb/recalc/outputs_ssb_outputs/06_03_output.xlsx
+[recalc] DATATABLES 25 cells in 1 table(s) /tmp/ssb/recalc/outputs_ssb_outputs/06_03_output.xlsx
+[recalc] reusing recalced dataset /tmp/ssb/recalc/dataset_Financial_Model (delete it to force a redo)
+
+Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]
+Evaluating: 100%|██████████| 1/1 [00:07<00:00,  7.06s/it]
+Evaluating: 100%|██████████| 1/1 [00:07<00:00,  7.06s/it]

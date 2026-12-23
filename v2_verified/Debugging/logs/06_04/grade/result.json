@@ -1,0 +1,344 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.0,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 27,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_04",
+            "error_message": "Modification error at Revenue Build!J18: answer=0.42, output=0.42",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.0,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 0,
+            "nonempty_total": 27,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Operating Model!F20",
+                    "criterion": "value",
+                    "answer": 2.2,
+                    "output": "-",
+                    "datatable": false,
+                    "input_formula": "='IS Ann'!C28",
+                    "golden_formula": "='IS Ann'!C28",
+                    "output_formula": "='IS Ann'!C29"
+                },
+                {
+                    "cell": "Operating Model!F23",
+                    "criterion": "value",
+                    "answer": -119.7,
+                    "output": -117.5,
+                    "datatable": false,
+                    "input_formula": "=SUM(F21,F10)",
+                    "golden_formula": "=SUM(F21,F10)",
+                    "output_formula": "=SUM(F21,F10)"
+                },
+                {
+                    "cell": "Operating Model!F27",
+                    "criterion": "value",
+                    "answer": -119.7,
+                    "output": -117.5,
+                    "datatable": false,
+                    "input_formula": "=SUM(F23,F25)",
+                    "golden_formula": "=SUM(F23,F25)",
+                    "output_formula": "=SUM(F23,F25)"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Revenue Build!J18",
+                    "criterion": "font_color",
+                    "answer": 0.42,
+                    "output": 0.42,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Revenue Build!K18",
+                    "criterion": "font_color",
+                    "answer": 0.35,
+                    "output": 0.35,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Operating Model!J4",
+                    "criterion": "font_color",
+                    "answer": 874.281,
+                    "output": 874.281,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!J33",
+                    "golden_formula": "='Revenue Build'!J33",
+                    "output_formula": "='Revenue Build'!J33"
+                },
+                {
+                    "cell": "Operating Model!J14",
+                    "criterion": "font_color",
+                    "answer": 201.4562,
+                    "output": 201.4562,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!J118",
+                    "golden_formula": "='Supporting Schedules'!J118",
+                    "output_formula": "='Supporting Schedules'!J118"
+                },
+                {
+                    "cell": "Operating Model!K4",
+                    "criterion": "font_color",
+                    "answer": 1098.67014,
+                    "output": 1098.67014,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!K33",
+                    "golden_formula": "='Revenue Build'!K33",
+                    "output_formula": "='Revenue Build'!K33"
+                },
+                {
+                    "cell": "Operating Model!K14",
+                    "criterion": "font_color",
+                    "answer": 225.2606252,
+                    "output": 225.2606252,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!K118",
+                    "golden_formula": "='Supporting Schedules'!K118",
+                    "output_formula": "='Supporting Schedules'!K118"
+                },
+                {
+                    "cell": "Operating Model!L4",
+                    "criterion": "font_color",
+                    "answer": 1473.3745852,
+                    "output": 1473.3745852,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!L33",
+                    "golden_formula": "='Revenue Build'!L33",
+                    "output_formula": "='Revenue Build'!L33"
+                },
+                {
+                    "cell": "Operating Model!L14",
+                    "criterion": "font_color",
+                    "answer": 235.739933632,
+                    "output": 235.739933632,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!L118",
+                    "golden_formula": "='Supporting Schedules'!L118",
+                    "output_formula": "='Supporting Schedules'!L118"
+                },
+                {
+                    "cell": "Operating Model!M4",
+                    "criterion": "font_color",
+                    "answer": 1973.303339196,
+                    "output": 1973.303339196,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!M33",
+                    "golden_formula": "='Revenue Build'!M33",
+                    "output_formula": "='Revenue Build'!M33"
+                },
+                {
+                    "cell": "Operating Model!M14",
+                    "criterion": "font_color",
+                    "answer": 276.26246748744,
+                    "output": 276.26246748744,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!M118",
+                    "golden_formula": "='Supporting Schedules'!M118",
+                    "output_formula": "='Supporting Schedules'!M118"
+                },
+                {
+                    "cell": "Operating Model!N4",
+                    "criterion": "font_color",
+                    "answer": 2353.96132081488,
+                    "output": 2353.96132081488,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!N33",
+                    "golden_formula": "='Revenue Build'!N33",
+                    "output_formula": "='Revenue Build'!N33"
+                },
+                {
+                    "cell": "Operating Model!N14",
+                    "criterion": "font_color",
+                    "answer": 329.554584914083,
+                    "output": 329.554584914083,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!N118",
+                    "golden_formula": "='Supporting Schedules'!N118",
+                    "output_formula": "='Supporting Schedules'!N118"
+                },
+                {
+                    "cell": "Operating Model!O4",
+                    "criterion": "font_color",
+                    "answer": 2756.16019238394,
+                    "output": 2756.16019238394,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!O33",
+                    "golden_formula": "='Revenue Build'!O33",
+                    "output_formula": "='Revenue Build'!O33"
+                },
+                {
+                    "cell": "Operating Model!O14",
+                    "criterion": "font_color",
+                    "answer": 358.300825009913,
+                    "output": 358.300825009913,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!O118",
+                    "golden_formula": "='Supporting Schedules'!O118",
+                    "output_formula": "='Supporting Schedules'!O118"
+                },
+                {
+                    "cell": "Operating Model!P4",
+                    "criterion": "font_color",
+                    "answer": 3131.98965837639,
+                    "output": 3131.98965837639,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!P33",
+                    "golden_formula": "='Revenue Build'!P33",
+                    "output_formula": "='Revenue Build'!P33"
+                },
+                {
+                    "cell": "Operating Model!P14",
+                    "criterion": "font_color",
+                    "answer": 407.158655588931,
+                    "output": 407.158655588931,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!P118",
+                    "golden_formula": "='Supporting Schedules'!P118",
+                    "output_formula": "='Supporting Schedules'!P118"
+                },
+                {
+                    "cell": "Operating Model!Q4",
+                    "criterion": "font_color",
+                    "answer": 3432.90153833627,
+                    "output": 3432.90153833627,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!Q33",
+                    "golden_formula": "='Revenue Build'!Q33",
+                    "output_formula": "='Revenue Build'!Q33"
+                },
+                {
+                    "cell": "Operating Model!Q14",
+                    "criterion": "font_color",
+                    "answer": 394.783676908671,
+                    "output": 394.783676908671,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!Q118",
+                    "golden_formula": "='Supporting Schedules'!Q118",
+                    "output_formula": "='Supporting Schedules'!Q118"
+                },
+                {
+                    "cell": "Operating Model!R4",
+                    "criterion": "font_color",
+                    "answer": 3712.02994654513,
+                    "output": 3712.02994654513,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!R33",
+                    "golden_formula": "='Revenue Build'!R33",
+                    "output_formula": "='Revenue Build'!R33"
+                },
+                {
+                    "cell": "Operating Model!R14",
+                    "criterion": "font_color",
+                    "answer": 426.883443852689,
+                    "output": 426.883443852689,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!R118",
+                    "golden_formula": "='Supporting Schedules'!R118",
+                    "output_formula": "='Supporting Schedules'!R118"
+                },
+                {
+                    "cell": "Operating Model!S4",
+                    "criterion": "font_color",
+                    "answer": 3864.14458512962,
+                    "output": 3864.14458512962,
+                    "datatable": false,
+                    "input_formula": "='Revenue Build'!S33",
+                    "golden_formula": "='Revenue Build'!S33",
+                    "output_formula": "='Revenue Build'!S33"
+                },
+                {
+                    "cell": "Operating Model!S14",
+                    "criterion": "font_color",
+                    "answer": 405.73518143861,
+                    "output": 405.73518143861,
+                    "datatable": false,
+                    "input_formula": "='Supporting Schedules'!S118",
+                    "golden_formula": "='Supporting Schedules'!S118",
+                    "output_formula": "='Supporting Schedules'!S118"
+                },
+                {
+                    "cell": "DCF!E9",
+                    "criterion": "font_color",
+                    "answer": 1994.00829628172,
+                    "output": 1994.00829628172,
+                    "datatable": false,
+                    "input_formula": "=SUM(E7,E3)",
+                    "golden_formula": "=SUM(E7,E3)",
+                    "output_formula": "=SUM(E7,E3)"
+                },
+                {
+                    "cell": "DCF!E13",
+                    "criterion": "font_color",
+                    "answer": 958.608296281721,
+                    "output": 958.608296281721,
+                    "datatable": false,
+                    "input_formula": "=SUM(E9:E11)",
+                    "golden_formula": "=SUM(E9:E11)",
+                    "output_formula": "=SUM(E9:E11)"
+                },
+                {
+                    "cell": "DCF!E16",
+                    "criterion": "font_color",
+                    "answer": 37.0119033313406,
+                    "output": 37.0119033313406,
+                    "datatable": false,
+                    "input_formula": "=E13/E14",
+                    "golden_formula": "=E13/E14",
+                    "output_formula": "=E13/E14"
+                },
+                {
+                    "cell": "WACC!C15",
+                    "criterion": "font_color",
+                    "answer": 0.0507816865504232,
+                    "output": 0.0507816865504232,
+                    "datatable": false,
+                    "input_formula": "=F13*(1-C14)",
+                    "golden_formula": "=F13*(1-C14)",
+                    "output_formula": "=F13*(1-C14)"
+                },
+                {
+                    "cell": "Supporting Schedules!AD75",
+                    "criterion": "font_color",
+                    "answer": 31.1,
+                    "output": 31.1,
+                    "datatable": false,
+                    "input_formula": "=AVERAGE(F76:I76)",
+                    "golden_formula": "=AVERAGE(F76:I76)",
+                    "output_formula": "=AVERAGE(F76:I76)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

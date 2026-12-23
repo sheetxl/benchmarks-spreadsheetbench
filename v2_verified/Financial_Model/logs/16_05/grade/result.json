@@ -1,0 +1,464 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9186,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.8723,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.8723,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 41,
+    "empty_total": 47,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 346,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "16_05",
+            "error_message": "Regression error at Balance Sheet!G15: answer=15187431.8462535, output=14843703.7760035",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9186,
+            "accuracy": 0.0,
+            "empty_fill_rate": 0.8723,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 41,
+            "empty_total": 47,
+            "nonempty_touched": 0,
+            "nonempty_total": 346,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Balance Sheet!G15",
+                    "criterion": "value",
+                    "answer": 15187431.8462535,
+                    "output": 14843703.7760035,
+                    "datatable": false,
+                    "input_formula": "=G9+G14",
+                    "golden_formula": "=G9+G14",
+                    "output_formula": "=G9+G14"
+                },
+                {
+                    "cell": "Balance Sheet!G46",
+                    "criterion": "value",
+                    "answer": 11850288.9132655,
+                    "output": 11506560.8430155,
+                    "datatable": false,
+                    "input_formula": "=G15-G31",
+                    "golden_formula": "=G15-G31",
+                    "output_formula": "=G15-G31"
+                },
+                {
+                    "cell": "Balance Sheet!H15",
+                    "criterion": "value",
+                    "answer": 20183647.9720242,
+                    "output": 19821166.6047742,
+                    "datatable": false,
+                    "input_formula": "=H9+H14",
+                    "golden_formula": "=H9+H14",
+                    "output_formula": "=H9+H14"
+                },
+                {
+                    "cell": "Balance Sheet!H46",
+                    "criterion": "value",
+                    "answer": 16132835.2617789,
+                    "output": 15770353.8945289,
+                    "datatable": false,
+                    "input_formula": "=H15-H31",
+                    "golden_formula": "=H15-H31",
+                    "output_formula": "=H15-H31"
+                },
+                {
+                    "cell": "Balance Sheet!H47",
+                    "criterion": "value",
+                    "answer": 16045335.2617789,
+                    "output": 15682853.8945289,
+                    "datatable": false,
+                    "input_formula": "=H15-H33",
+                    "golden_formula": "=H15-H33",
+                    "output_formula": "=H15-H33"
+                },
+                {
+                    "cell": "Balance Sheet!I47",
+                    "criterion": "value",
+                    "answer": 20738094.085113,
+                    "output": 20345425.279613,
+                    "datatable": false,
+                    "input_formula": "=I15-I33",
+                    "golden_formula": "=I15-I33",
+                    "output_formula": "=I15-I33"
+                },
+                {
+                    "cell": "Balance Sheet!J47",
+                    "criterion": "value",
+                    "answer": 25926575.561576,
+                    "output": 25493635.176576,
+                    "datatable": false,
+                    "input_formula": "=J15-J33",
+                    "golden_formula": "=J15-J33",
+                    "output_formula": "=J15-J33"
+                },
+                {
+                    "cell": "Balance Sheet!K47",
+                    "criterion": "value",
+                    "answer": 31664116.0617598,
+                    "output": 31181794.9560098,
+                    "datatable": false,
+                    "input_formula": "=K15-K33",
+                    "golden_formula": "=K15-K33",
+                    "output_formula": "=K15-K33"
+                },
+                {
+                    "cell": "Ratios!J14",
+                    "criterion": "value",
+                    "answer": 0.183972532679927,
+                    "output": 0.186705371718764,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!J47/AVERAGE('Balance Sheet'!J15,'Balance Sheet'!I15)",
+                    "golden_formula": "='Income Statement'!J47/AVERAGE('Balance Sheet'!J15,'Balance Sheet'!I15)",
+                    "output_formula": "='Income Statement'!J47/AVERAGE('Balance Sheet'!J15,'Balance Sheet'!I15)"
+                },
+                {
+                    "cell": "Ratios!K14",
+                    "criterion": "value",
+                    "answer": 0.167712124421652,
+                    "output": 0.169986001844454,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!K47/AVERAGE('Balance Sheet'!K15,'Balance Sheet'!J15)",
+                    "golden_formula": "='Income Statement'!K47/AVERAGE('Balance Sheet'!K15,'Balance Sheet'!J15)",
+                    "output_formula": "='Income Statement'!K47/AVERAGE('Balance Sheet'!K15,'Balance Sheet'!J15)"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Balance Sheet!F11",
+                    "criterion": "value",
+                    "answer": 338133.9145,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+BS_Sch!F17",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Balance Sheet!F14",
+                    "criterion": "value",
+                    "answer": 865939.2645,
+                    "output": 527805.35,
+                    "datatable": false,
+                    "input_formula": "=SUM(F11:F13)",
+                    "golden_formula": "=SUM(F11:F13)",
+                    "output_formula": "=SUM(F11:F13)"
+                },
+                {
+                    "cell": "Balance Sheet!F15",
+                    "criterion": "value",
+                    "answer": 11236458.5035744,
+                    "output": 10898324.5890744,
+                    "datatable": false,
+                    "input_formula": "=F9+F14",
+                    "golden_formula": "=F9+F14",
+                    "output_formula": "=F9+F14"
+                },
+                {
+                    "cell": "Balance Sheet!F37",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 338133.9,
+                    "datatable": false,
+                    "input_formula": "=ROUND(F35-F15,1)",
+                    "golden_formula": "=ROUND(F35-F15,1)",
+                    "output_formula": "=ROUND(F35-F15,1)"
+                },
+                {
+                    "cell": "Balance Sheet!F46",
+                    "criterion": "value",
+                    "answer": 8438746.99016907,
+                    "output": 8100613.07566907,
+                    "datatable": false,
+                    "input_formula": "=F15-F31",
+                    "golden_formula": "=F15-F31",
+                    "output_formula": "=F15-F31"
+                },
+                {
+                    "cell": "Balance Sheet!F47",
+                    "criterion": "value",
+                    "answer": 8438746.99016907,
+                    "output": 8100613.07566907,
+                    "datatable": false,
+                    "input_formula": "=F15-F33",
+                    "golden_formula": "=F15-F33",
+                    "output_formula": "=F15-F33"
+                },
+                {
+                    "cell": "Balance Sheet!G11",
+                    "criterion": "value",
+                    "answer": 343728.07025,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+BS_Sch!G17",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Balance Sheet!G14",
+                    "criterion": "value",
+                    "answer": 871533.42025,
+                    "output": 527805.35,
+                    "datatable": false,
+                    "input_formula": "=SUM(G11:G13)",
+                    "golden_formula": "=SUM(G11:G13)",
+                    "output_formula": "=SUM(G11:G13)"
+                },
+                {
+                    "cell": "Balance Sheet!G37",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 343728.1,
+                    "datatable": false,
+                    "input_formula": "=ROUND(G35-G15,1)",
+                    "golden_formula": "=ROUND(G35-G15,1)",
+                    "output_formula": "=ROUND(G35-G15,1)"
+                },
+                {
+                    "cell": "Balance Sheet!G47",
+                    "criterion": "value",
+                    "answer": 11800288.9132655,
+                    "output": 11456560.8430155,
+                    "datatable": false,
+                    "input_formula": "=G15-G33",
+                    "golden_formula": "=G15-G33",
+                    "output_formula": "=G15-G33"
+                },
+                {
+                    "cell": "Balance Sheet!H11",
+                    "criterion": "value",
+                    "answer": 362481.36725,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+BS_Sch!H17",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Balance Sheet!H14",
+                    "criterion": "value",
+                    "answer": 890286.71725,
+                    "output": 527805.35,
+                    "datatable": false,
+                    "input_formula": "=SUM(H11:H13)",
+                    "golden_formula": "=SUM(H11:H13)",
+                    "output_formula": "=SUM(H11:H13)"
+                },
+                {
+                    "cell": "Balance Sheet!H37",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 362481.4,
+                    "datatable": false,
+                    "input_formula": "=ROUND(H35-H15,1)",
+                    "golden_formula": "=ROUND(H35-H15,1)",
+                    "output_formula": "=ROUND(H35-H15,1)"
+                },
+                {
+                    "cell": "Balance Sheet!I11",
+                    "criterion": "value",
+                    "answer": 392668.8055,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+BS_Sch!I17",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Balance Sheet!I14",
+                    "criterion": "value",
+                    "answer": 920474.1555,
+                    "output": 527805.35,
+                    "datatable": false,
+                    "input_formula": "=SUM(I11:I13)",
+                    "golden_formula": "=SUM(I11:I13)",
+                    "output_formula": "=SUM(I11:I13)"
+                },
+                {
+                    "cell": "Balance Sheet!I15",
+                    "criterion": "value",
+                    "answer": 25348937.860149,
+                    "output": 24956269.054649,
+                    "datatable": false,
+                    "input_formula": "=I9+I14",
+                    "golden_formula": "=I9+I14",
+                    "output_formula": "=I9+I14"
+                },
+                {
+                    "cell": "Balance Sheet!I37",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 392668.8,
+                    "datatable": false,
+                    "input_formula": "=ROUND(I35-I15,1)",
+                    "golden_formula": "=ROUND(I35-I15,1)",
+                    "output_formula": "=ROUND(I35-I15,1)"
+                },
+                {
+                    "cell": "Balance Sheet!I46",
+                    "criterion": "value",
+                    "answer": 20856844.085113,
+                    "output": 20464175.279613,
+                    "datatable": false,
+                    "input_formula": "=I15-I31",
+                    "golden_formula": "=I15-I31",
+                    "output_formula": "=I15-I31"
+                },
+                {
+                    "cell": "Balance Sheet!J11",
+                    "criterion": "value",
+                    "answer": 432940.385,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+BS_Sch!J17",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Balance Sheet!J14",
+                    "criterion": "value",
+                    "answer": 960745.735,
+                    "output": 527805.35,
+                    "datatable": false,
+                    "input_formula": "=SUM(J11:J13)",
+                    "golden_formula": "=SUM(J11:J13)",
+                    "output_formula": "=SUM(J11:J13)"
+                },
+                {
+                    "cell": "Balance Sheet!J15",
+                    "criterion": "value",
+                    "answer": 31056019.9936026,
+                    "output": 30623079.6086026,
+                    "datatable": false,
+                    "input_formula": "=J9+J14",
+                    "golden_formula": "=J9+J14",
+                    "output_formula": "=J9+J14"
+                },
+                {
+                    "cell": "Balance Sheet!J37",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 432940.4,
+                    "datatable": false,
+                    "input_formula": "=ROUND(J35-J15,1)",
+                    "golden_formula": "=ROUND(J35-J15,1)",
+                    "output_formula": "=ROUND(J35-J15,1)"
+                },
+                {
+                    "cell": "Balance Sheet!J46",
+                    "criterion": "value",
+                    "answer": 26073450.561576,
+                    "output": 25640510.176576,
+                    "datatable": false,
+                    "input_formula": "=J15-J31",
+                    "golden_formula": "=J15-J31",
+                    "output_formula": "=J15-J31"
+                },
+                {
+                    "cell": "Balance Sheet!K11",
+                    "criterion": "value",
+                    "answer": 482321.10575,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+BS_Sch!K17",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Balance Sheet!K14",
+                    "criterion": "value",
+                    "answer": 1010126.45575,
+                    "output": 527805.35,
+                    "datatable": false,
+                    "input_formula": "=SUM(K11:K13)",
+                    "golden_formula": "=SUM(K11:K13)",
+                    "output_formula": "=SUM(K11:K13)"
+                },
+                {
+                    "cell": "Balance Sheet!K15",
+                    "criterion": "value",
+                    "answer": 37365276.5523771,
+                    "output": 36882955.4466271,
+                    "datatable": false,
+                    "input_formula": "=K9+K14",
+                    "golden_formula": "=K9+K14",
+                    "output_formula": "=K9+K14"
+                },
+                {
+                    "cell": "Balance Sheet!K37",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 482321.1,
+                    "datatable": false,
+                    "input_formula": "=ROUND(K35-K15,1)",
+                    "golden_formula": "=ROUND(K35-K15,1)",
+                    "output_formula": "=ROUND(K35-K15,1)"
+                },
+                {
+                    "cell": "Balance Sheet!K46",
+                    "criterion": "value",
+                    "answer": 31837553.5617598,
+                    "output": 31355232.4560098,
+                    "datatable": false,
+                    "input_formula": "=K15-K31",
+                    "golden_formula": "=K15-K31",
+                    "output_formula": "=K15-K31"
+                },
+                {
+                    "cell": "Ratios!F14",
+                    "criterion": "value",
+                    "answer": 0.285284942146551,
+                    "output": 0.290451788538715,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!F47/AVERAGE('Balance Sheet'!F15,'Balance Sheet'!E15)",
+                    "golden_formula": "='Income Statement'!F47/AVERAGE('Balance Sheet'!F15,'Balance Sheet'!E15)",
+                    "output_formula": "='Income Statement'!F47/AVERAGE('Balance Sheet'!F15,'Balance Sheet'!E15)"
+                },
+                {
+                    "cell": "Ratios!G14",
+                    "criterion": "value",
+                    "answer": 0.254432021840826,
+                    "output": 0.261171487780958,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!G47/AVERAGE('Balance Sheet'!G15,'Balance Sheet'!F15)",
+                    "golden_formula": "='Income Statement'!G47/AVERAGE('Balance Sheet'!G15,'Balance Sheet'!F15)",
+                    "output_formula": "='Income Statement'!G47/AVERAGE('Balance Sheet'!G15,'Balance Sheet'!F15)"
+                },
+                {
+                    "cell": "Ratios!H14",
+                    "criterion": "value",
+                    "answer": 0.240029219939473,
+                    "output": 0.244919210830396,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!H47/AVERAGE('Balance Sheet'!H15,'Balance Sheet'!G15)",
+                    "golden_formula": "='Income Statement'!H47/AVERAGE('Balance Sheet'!H15,'Balance Sheet'!G15)",
+                    "output_formula": "='Income Statement'!H47/AVERAGE('Balance Sheet'!H15,'Balance Sheet'!G15)"
+                },
+                {
+                    "cell": "Ratios!I14",
+                    "criterion": "value",
+                    "answer": 0.20612749035363,
+                    "output": 0.209603732520176,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!I47/AVERAGE('Balance Sheet'!I15,'Balance Sheet'!H15)",
+                    "golden_formula": "='Income Statement'!I47/AVERAGE('Balance Sheet'!I15,'Balance Sheet'!H15)",
+                    "output_formula": "='Income Statement'!I47/AVERAGE('Balance Sheet'!I15,'Balance Sheet'!H15)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

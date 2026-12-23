@@ -1,0 +1,284 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.6275,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 37,
+    "empty_total": 37,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 14,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "03_03",
+            "error_message": "Regression error at Equity_Table!Q14: answer=0.100559067211582, output=0.0813147312532137",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.6275,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 37,
+            "empty_total": 37,
+            "nonempty_touched": 0,
+            "nonempty_total": 14,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Equity_Table!Q14",
+                    "criterion": "value",
+                    "answer": 0.100559067211582,
+                    "output": 0.0813147312532137,
+                    "datatable": false,
+                    "input_formula": "=+F14/E14-1",
+                    "golden_formula": "=+F14/E14-1",
+                    "output_formula": "=+F14/E14-1"
+                },
+                {
+                    "cell": "Equity_Table!R14",
+                    "criterion": "value",
+                    "answer": 0.138790882644764,
+                    "output": 0.159144270417419,
+                    "datatable": false,
+                    "input_formula": "=+G14/F14-1",
+                    "golden_formula": "=+G14/F14-1",
+                    "output_formula": "=+G14/F14-1"
+                },
+                {
+                    "cell": "Equity_Table!U14",
+                    "criterion": "value",
+                    "answer": 0.120201823829132,
+                    "output": 0.11879537598355,
+                    "datatable": false,
+                    "input_formula": "=+J14/G14-1",
+                    "golden_formula": "=+J14/G14-1",
+                    "output_formula": "=+J14/G14-1"
+                },
+                {
+                    "cell": "Equity_Table!V14",
+                    "criterion": "value",
+                    "answer": 0.0888543752900473,
+                    "output": 0.0871040453163108,
+                    "datatable": false,
+                    "input_formula": "=+K14/J14-1",
+                    "golden_formula": "=+K14/J14-1",
+                    "output_formula": "=+K14/J14-1"
+                },
+                {
+                    "cell": "Equity_Table!W14",
+                    "criterion": "value",
+                    "answer": 0.0656892678844272,
+                    "output": 0.0633481483587226,
+                    "datatable": false,
+                    "input_formula": "=+L14/K14-1",
+                    "golden_formula": "=+L14/K14-1",
+                    "output_formula": "=+L14/K14-1"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Equity_Table!E14",
+                    "criterion": "value",
+                    "answer": 3149.353,
+                    "output": 3058.511,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+E10-E11-E12+E13",
+                    "output_formula": "=+E10-E11-E12-E13"
+                },
+                {
+                    "cell": "Equity_Table!F14",
+                    "criterion": "value",
+                    "answer": 3466.049,
+                    "output": 3307.213,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+F10-F11-F12+F13",
+                    "output_formula": "=+F10-F11-F12-F13"
+                },
+                {
+                    "cell": "Equity_Table!G14",
+                    "criterion": "value",
+                    "answer": 3947.105,
+                    "output": 3833.537,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+G10-G11-G12+G13",
+                    "output_formula": "=+G10-G11-G12-G13"
+                },
+                {
+                    "cell": "Equity_Table!J14",
+                    "criterion": "value",
+                    "answer": 4421.55421984509,
+                    "output": 4288.94346926185,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+J10-J11-J12+J13",
+                    "output_formula": "=+J10-J11-J12-J13"
+                },
+                {
+                    "cell": "Equity_Table!K14",
+                    "criterion": "value",
+                    "answer": 4814.42865786049,
+                    "output": 4662.52779556753,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+K10-K11-K12+K13",
+                    "output_formula": "=+K10-K11-K12-K13"
+                },
+                {
+                    "cell": "Equity_Table!L14",
+                    "criterion": "value",
+                    "answer": 5130.68495167715,
+                    "output": 4957.89029808781,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=+L10-L11-L12+L13",
+                    "output_formula": "=+L10-L11-L12-L13"
+                },
+                {
+                    "cell": "Equity_Table!P14",
+                    "criterion": "value",
+                    "answer": 0.114962435748154,
+                    "output": 0.0828017292194692,
+                    "datatable": false,
+                    "input_formula": "=+E14/D14-1",
+                    "golden_formula": "=+E14/D14-1",
+                    "output_formula": "=+E14/D14-1"
+                },
+                {
+                    "cell": "Equity_Table!P28",
+                    "criterion": "value",
+                    "answer": 0.0177706751947319,
+                    "output": 0.0172580862039011,
+                    "datatable": false,
+                    "input_formula": "=E14/AVERAGE(D25:E25)",
+                    "golden_formula": "=E14/AVERAGE(D25:E25)",
+                    "output_formula": "=E14/AVERAGE(D25:E25)"
+                },
+                {
+                    "cell": "Equity_Table!P30",
+                    "criterion": "value",
+                    "answer": 0.209956866666667,
+                    "output": 0.203900733333333,
+                    "datatable": false,
+                    "input_formula": "=E14/'Balance Sheet'!F21",
+                    "golden_formula": "=E14/'Balance Sheet'!F21",
+                    "output_formula": "=E14/'Balance Sheet'!F21"
+                },
+                {
+                    "cell": "Equity_Table!Q28",
+                    "criterion": "value",
+                    "answer": 0.018681464692795,
+                    "output": 0.0178253633722583,
+                    "datatable": false,
+                    "input_formula": "=F14/AVERAGE(E25:F25)",
+                    "golden_formula": "=F14/AVERAGE(E25:F25)",
+                    "output_formula": "=F14/AVERAGE(E25:F25)"
+                },
+                {
+                    "cell": "Equity_Table!Q30",
+                    "criterion": "value",
+                    "answer": 0.231069933333333,
+                    "output": 0.220480866666667,
+                    "datatable": false,
+                    "input_formula": "=F14/'Balance Sheet'!G21",
+                    "golden_formula": "=F14/'Balance Sheet'!G21",
+                    "output_formula": "=F14/'Balance Sheet'!G21"
+                },
+                {
+                    "cell": "Equity_Table!R28",
+                    "criterion": "value",
+                    "answer": 0.0199637446898996,
+                    "output": 0.0193893382434173,
+                    "datatable": false,
+                    "input_formula": "=G14/AVERAGE(F25:G25)",
+                    "golden_formula": "=G14/AVERAGE(F25:G25)",
+                    "output_formula": "=G14/AVERAGE(F25:G25)"
+                },
+                {
+                    "cell": "Equity_Table!R30",
+                    "criterion": "value",
+                    "answer": 0.263140333333333,
+                    "output": 0.255569133333333,
+                    "datatable": false,
+                    "input_formula": "=G14/'Balance Sheet'!H21",
+                    "golden_formula": "=G14/'Balance Sheet'!H21",
+                    "output_formula": "=G14/'Balance Sheet'!H21"
+                },
+                {
+                    "cell": "Equity_Table!U28",
+                    "criterion": "value",
+                    "answer": 0.0206161389738689,
+                    "output": 0.0199978220817719,
+                    "datatable": false,
+                    "input_formula": "=J14/AVERAGE(J25,G25)",
+                    "golden_formula": "=J14/AVERAGE(J25,G25)",
+                    "output_formula": "=J14/AVERAGE(J25,G25)"
+                },
+                {
+                    "cell": "Equity_Table!U30",
+                    "criterion": "value",
+                    "answer": 0.147385140661503,
+                    "output": 0.142964782308728,
+                    "datatable": false,
+                    "input_formula": "=J14/'Balance Sheet'!I21",
+                    "golden_formula": "=J14/'Balance Sheet'!I21",
+                    "output_formula": "=J14/'Balance Sheet'!I21"
+                },
+                {
+                    "cell": "Equity_Table!V28",
+                    "criterion": "value",
+                    "answer": 0.0207642473659225,
+                    "output": 0.0201091110446898,
+                    "datatable": false,
+                    "input_formula": "=K14/AVERAGE(J25:K25)",
+                    "golden_formula": "=K14/AVERAGE(J25:K25)",
+                    "output_formula": "=K14/AVERAGE(J25:K25)"
+                },
+                {
+                    "cell": "Equity_Table!V30",
+                    "criterion": "value",
+                    "answer": 0.160480955262016,
+                    "output": 0.155417593185584,
+                    "datatable": false,
+                    "input_formula": "=K14/'Balance Sheet'!J21",
+                    "golden_formula": "=K14/'Balance Sheet'!J21",
+                    "output_formula": "=K14/'Balance Sheet'!J21"
+                },
+                {
+                    "cell": "Equity_Table!W28",
+                    "criterion": "value",
+                    "answer": 0.0207404553423681,
+                    "output": 0.0200419443579823,
+                    "datatable": false,
+                    "input_formula": "=L14/AVERAGE(K25:L25)",
+                    "golden_formula": "=L14/AVERAGE(K25:L25)",
+                    "output_formula": "=L14/AVERAGE(K25:L25)"
+                },
+                {
+                    "cell": "Equity_Table!W30",
+                    "criterion": "value",
+                    "answer": 0.171022831722572,
+                    "output": 0.16526300993626,
+                    "datatable": false,
+                    "input_formula": "=L14/'Balance Sheet'!K21",
+                    "golden_formula": "=L14/'Balance Sheet'!K21",
+                    "output_formula": "=L14/'Balance Sheet'!K21"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

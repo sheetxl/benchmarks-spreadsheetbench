@@ -1,0 +1,74 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9971,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0406,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0406,
+    "empty_filled_total": 64,
+    "empty_total": 64,
+    "nonempty_touched_total": 25,
+    "nonempty_total": 616,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "14_03",
+            "error_message": "Modification error at DCF_Income Approach!D42: answer=-0.0836357239255545, output=NA",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9971,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0406,
+            "empty_filled": 64,
+            "empty_total": 64,
+            "nonempty_touched": 25,
+            "nonempty_total": 616,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Cash Flow!D48",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 5.1000000000019,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=D45-D47"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "DCF_Income Approach!D42",
+                    "criterion": "value",
+                    "answer": -0.0836357239255545,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": "='Profit & Loss'!J35",
+                    "golden_formula": "='Profit & Loss'!J35",
+                    "output_formula": "='Profit & Loss'!J35"
+                },
+                {
+                    "cell": "Profit & Loss!J35",
+                    "criterion": "value",
+                    "answer": -0.0836357239255545,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=K35",
+                    "output_formula": null
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

@@ -1,0 +1,253 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.0455,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 22,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "03_04",
+            "error_message": "Modification error at LBO!F11: answer=100, output=100",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.0455,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 0,
+            "nonempty_total": 22,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "LBO!F11",
+                    "criterion": "font_color",
+                    "answer": 100,
+                    "output": 100,
+                    "datatable": false,
+                    "input_formula": "=+C32",
+                    "golden_formula": "=+C32",
+                    "output_formula": "=+C32"
+                },
+                {
+                    "cell": "LBO!F12",
+                    "criterion": "font_color",
+                    "answer": 1575,
+                    "output": 1575,
+                    "datatable": false,
+                    "input_formula": "=+C35",
+                    "golden_formula": "=+C35",
+                    "output_formula": "=+C35"
+                },
+                {
+                    "cell": "LBO!F13",
+                    "criterion": "font_color",
+                    "answer": 485,
+                    "output": 485,
+                    "datatable": false,
+                    "input_formula": "=+C39",
+                    "golden_formula": "=+C39",
+                    "output_formula": "=+C39"
+                },
+                {
+                    "cell": "LBO!F20",
+                    "criterion": "font_color",
+                    "answer": 110,
+                    "output": 110,
+                    "datatable": false,
+                    "input_formula": "=+C13",
+                    "golden_formula": "=+C13",
+                    "output_formula": "=+C13"
+                },
+                {
+                    "cell": "LBO!Q15",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!R15",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!S15",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!T15",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!U15",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!V15",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!J27",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!J62",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=I62",
+                    "golden_formula": "=I62",
+                    "output_formula": "=I62"
+                },
+                {
+                    "cell": "LBO!K27",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!K62",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=J62",
+                    "golden_formula": "=J62",
+                    "output_formula": "=J62"
+                },
+                {
+                    "cell": "LBO!L27",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!L62",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=K62",
+                    "golden_formula": "=K62",
+                    "output_formula": "=K62"
+                },
+                {
+                    "cell": "LBO!M27",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!M62",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=L62",
+                    "golden_formula": "=L62",
+                    "output_formula": "=L62"
+                },
+                {
+                    "cell": "LBO!N27",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LBO!N62",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=M62",
+                    "golden_formula": "=M62",
+                    "output_formula": "=M62"
+                },
+                {
+                    "cell": "Valuation Bridge!C3",
+                    "criterion": "font_color",
+                    "answer": 803.62,
+                    "output": 803.62,
+                    "datatable": false,
+                    "input_formula": "=LBO!F15",
+                    "golden_formula": "=LBO!F15",
+                    "output_formula": "=LBO!F15"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

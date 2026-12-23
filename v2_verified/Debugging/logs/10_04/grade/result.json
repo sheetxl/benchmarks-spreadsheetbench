@@ -1,0 +1,93 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 18,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "10_04",
+            "error_message": "Regression error at Model!D11: answer=1, output=1",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 0,
+            "nonempty_total": 18,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Model!D11",
+                    "criterion": "font_color",
+                    "answer": 1,
+                    "output": 1,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Model!D17",
+                    "criterion": "font_color",
+                    "answer": 169.937311684925,
+                    "output": 169.937311684925,
+                    "datatable": false,
+                    "input_formula": "=I48",
+                    "golden_formula": "=I48",
+                    "output_formula": "=I48"
+                },
+                {
+                    "cell": "Model!D18",
+                    "criterion": "font_color",
+                    "answer": -2.52427249398703,
+                    "output": -2.52427249398703,
+                    "datatable": false,
+                    "input_formula": "=I112",
+                    "golden_formula": "=I112",
+                    "output_formula": "=I112"
+                },
+                {
+                    "cell": "Model!D110",
+                    "criterion": "font_color",
+                    "answer": -11.85956309,
+                    "output": -11.85956309,
+                    "datatable": false,
+                    "input_formula": "=-'FY2024A (Earnings)'!O20/Mil",
+                    "golden_formula": "=-'FY2024A (Earnings)'!O20/Mil",
+                    "output_formula": "=-'FY2024A (Earnings)'!O20/Mil"
+                },
+                {
+                    "cell": "Model!E110",
+                    "criterion": "font_color",
+                    "answer": -11.23410339,
+                    "output": -11.23410339,
+                    "datatable": false,
+                    "input_formula": "=-'FY2025A (Earnings)'!O20/Mil",
+                    "golden_formula": "=-'FY2025A (Earnings)'!O20/Mil",
+                    "output_formula": "=-'FY2025A (Earnings)'!O20/Mil"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

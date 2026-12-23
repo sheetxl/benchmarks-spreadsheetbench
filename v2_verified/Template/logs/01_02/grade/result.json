@@ -1,0 +1,74 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 0.9956,
+    "modification_accuracy": 0.9615,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 52,
+    "empty_total": 52,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "01_02",
+            "error_message": "Regression error at OID_Bond!F22: answer=0, output=18000",
+            "regression_accuracy": 0.9956,
+            "modification_accuracy": 0.9615,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 52,
+            "empty_total": 52,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "OID_Bond!F22",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 18000,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F20+F21",
+                    "output_formula": "=F20+F21"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "OID_Bond!F21",
+                    "criterion": "value",
+                    "answer": -17512.3166226696,
+                    "output": 487.683377330361,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F9+$I$9",
+                    "output_formula": "=F9"
+                },
+                {
+                    "cell": "OID_Bond!F35",
+                    "criterion": "value",
+                    "answer": -1800,
+                    "output": 1800,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=$I$7+$I$9",
+                    "output_formula": "=F31-$I$7"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

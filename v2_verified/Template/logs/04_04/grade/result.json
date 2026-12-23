@@ -1,0 +1,254 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 0.9928,
+    "modification_accuracy": 0.4444,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 36,
+    "empty_total": 36,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "04_04",
+            "error_message": "Regression error at FCF_Calc!C16: answer=None, output=93.8",
+            "regression_accuracy": 0.9928,
+            "modification_accuracy": 0.4444,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 36,
+            "empty_total": 36,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "FCF_Calc!C16",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 93.8,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=C13+C14-C13*C15"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "FCF_Calc!D13",
+                    "criterion": "value",
+                    "answer": 82,
+                    "output": 93.8,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C13",
+                    "output_formula": "=C16"
+                },
+                {
+                    "cell": "FCF_Calc!D16",
+                    "criterion": "value",
+                    "answer": 85.47,
+                    "output": 95.913,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C13+D14-D25",
+                    "output_formula": "=D13+D14-D13*D15"
+                },
+                {
+                    "cell": "FCF_Calc!D23",
+                    "criterion": "value",
+                    "answer": 10.22472,
+                    "output": -10.22472,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D22*D10",
+                    "output_formula": "=-D22*D10"
+                },
+                {
+                    "cell": "FCF_Calc!D25",
+                    "criterion": "value",
+                    "answer": 9.43,
+                    "output": 10.787,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C13*D15",
+                    "output_formula": "=D13*D15"
+                },
+                {
+                    "cell": "FCF_Calc!D28",
+                    "criterion": "value",
+                    "answer": 27.90828,
+                    "output": 29.26528,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D24+D25+D26+D27",
+                    "output_formula": "=SUM(D24:D27)"
+                },
+                {
+                    "cell": "FCF_Calc!E13",
+                    "criterion": "value",
+                    "answer": 85.47,
+                    "output": 95.913,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D16",
+                    "output_formula": "=D16"
+                },
+                {
+                    "cell": "FCF_Calc!E16",
+                    "criterion": "value",
+                    "answer": 88.98454,
+                    "output": 98.195266,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D16+E14-E25",
+                    "output_formula": "=E13+E14-E13*E15"
+                },
+                {
+                    "cell": "FCF_Calc!E23",
+                    "criterion": "value",
+                    "answer": 10.930752,
+                    "output": -10.930752,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E22*E10",
+                    "output_formula": "=-E22*E10"
+                },
+                {
+                    "cell": "FCF_Calc!E25",
+                    "criterion": "value",
+                    "answer": 10.08546,
+                    "output": 11.317734,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D16*E15",
+                    "output_formula": "=E13*E15"
+                },
+                {
+                    "cell": "FCF_Calc!E28",
+                    "criterion": "value",
+                    "answer": 30.199508,
+                    "output": 31.431782,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E24+E25+E26+E27",
+                    "output_formula": "=SUM(E24:E27)"
+                },
+                {
+                    "cell": "FCF_Calc!F13",
+                    "criterion": "value",
+                    "answer": 88.98454,
+                    "output": 98.195266,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E16",
+                    "output_formula": "=E16"
+                },
+                {
+                    "cell": "FCF_Calc!F16",
+                    "criterion": "value",
+                    "answer": 92.4063952,
+                    "output": 100.51183408,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E16+F14-F25",
+                    "output_formula": "=F13+F14-F13*F15"
+                },
+                {
+                    "cell": "FCF_Calc!F23",
+                    "criterion": "value",
+                    "answer": 11.4852,
+                    "output": -11.4852,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F22*F10",
+                    "output_formula": "=-F22*F10"
+                },
+                {
+                    "cell": "FCF_Calc!F25",
+                    "criterion": "value",
+                    "answer": 10.6781448,
+                    "output": 11.78343192,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E16*F15",
+                    "output_formula": "=F13*F15"
+                },
+                {
+                    "cell": "FCF_Calc!F28",
+                    "criterion": "value",
+                    "answer": 32.1479448,
+                    "output": 33.25323192,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F24+F25+F26+F27",
+                    "output_formula": "=SUM(F24:F27)"
+                },
+                {
+                    "cell": "FCF_Calc!G13",
+                    "criterion": "value",
+                    "answer": 92.4063952,
+                    "output": 100.51183408,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F16",
+                    "output_formula": "=F16"
+                },
+                {
+                    "cell": "FCF_Calc!G16",
+                    "criterion": "value",
+                    "answer": 95.717627776,
+                    "output": 102.8504139904,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F16+G14-G25",
+                    "output_formula": "=G13+G14-G13*G15"
+                },
+                {
+                    "cell": "FCF_Calc!G23",
+                    "criterion": "value",
+                    "answer": 11.917536,
+                    "output": -11.917536,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G22*G10",
+                    "output_formula": "=-G22*G10"
+                },
+                {
+                    "cell": "FCF_Calc!G25",
+                    "criterion": "value",
+                    "answer": 11.088767424,
+                    "output": 12.0614200896,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F16*G15",
+                    "output_formula": "=G13*G15"
+                },
+                {
+                    "cell": "FCF_Calc!G28",
+                    "criterion": "value",
+                    "answer": 33.827631424,
+                    "output": 34.8002840896,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G24+G25+G26+G27",
+                    "output_formula": "=SUM(G24:G27)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

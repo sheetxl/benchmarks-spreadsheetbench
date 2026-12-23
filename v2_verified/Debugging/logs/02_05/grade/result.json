@@ -1,0 +1,63 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.5,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.25,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.25,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 1,
+    "nonempty_total": 4,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "02_05",
+            "error_message": "Modification error at WACC!D14: answer=0.0829606666666667, output=0.0739787894736842",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.5,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.25,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 1,
+            "nonempty_total": 4,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "WACC!D14",
+                    "criterion": "value",
+                    "answer": 0.0829606666666667,
+                    "output": 0.0739787894736842,
+                    "datatable": false,
+                    "input_formula": "=AVERAGE('Exhibit 9'!M8:M26/100)",
+                    "golden_formula": "=AVERAGE('Exhibit 9'!M8:M22/100)",
+                    "output_formula": "=AVERAGE('Exhibit 9'!M8:M26/100)"
+                },
+                {
+                    "cell": "WACC!D22",
+                    "criterion": "value",
+                    "answer": 0.0859002596737122,
+                    "output": 0.0840590737804831,
+                    "datatable": false,
+                    "input_formula": "=D21*(1-D7)+D14*(1-$C17)*D7",
+                    "golden_formula": "=D21*(1-D7)+D14*(1-$C17)*D7",
+                    "output_formula": "=D21*(1-D7)+D14*(1-$C17)*D7"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

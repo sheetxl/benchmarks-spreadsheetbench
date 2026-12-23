@@ -1,0 +1,274 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9945,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 56,
+    "empty_total": 56,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 2129,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "03_04",
+            "error_message": "Modification error at Introduction!P13: answer=23.5587340712451, output=24.5205158823371",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9945,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 56,
+            "empty_total": 56,
+            "nonempty_touched": 0,
+            "nonempty_total": 2129,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Balance Sheet!C38",
+                    "criterion": "value",
+                    "answer": 1.16655702116468,
+                    "output": 1.11520035206856,
+                    "datatable": false,
+                    "input_formula": "=C36/C34",
+                    "golden_formula": "=C36/C34",
+                    "output_formula": "=C36/C34"
+                },
+                {
+                    "cell": "Balance Sheet!D38",
+                    "criterion": "value",
+                    "answer": 1.05717825139691,
+                    "output": 1.01468211372911,
+                    "datatable": false,
+                    "input_formula": "=D36/D34",
+                    "golden_formula": "=D36/D34",
+                    "output_formula": "=D36/D34"
+                },
+                {
+                    "cell": "Balance Sheet!E38",
+                    "criterion": "value",
+                    "answer": 1.01912983173366,
+                    "output": 0.980049476592006,
+                    "datatable": false,
+                    "input_formula": "=E36/E34",
+                    "golden_formula": "=E36/E34",
+                    "output_formula": "=E36/E34"
+                },
+                {
+                    "cell": "Balance Sheet!F38",
+                    "criterion": "value",
+                    "answer": 0.991920779286202,
+                    "output": 0.949985501530173,
+                    "datatable": false,
+                    "input_formula": "=F36/F34",
+                    "golden_formula": "=F36/F34",
+                    "output_formula": "=F36/F34"
+                },
+                {
+                    "cell": "Balance Sheet!G38",
+                    "criterion": "value",
+                    "answer": 0.929033212045589,
+                    "output": 0.896334601550331,
+                    "datatable": false,
+                    "input_formula": "=G36/G34",
+                    "golden_formula": "=G36/G34",
+                    "output_formula": "=G36/G34"
+                },
+                {
+                    "cell": "Balance Sheet!H38",
+                    "criterion": "value",
+                    "answer": 0.882344136756997,
+                    "output": 0.845873219281871,
+                    "datatable": false,
+                    "input_formula": "=H36/H34",
+                    "golden_formula": "=H36/H34",
+                    "output_formula": "=H36/H34"
+                },
+                {
+                    "cell": "Balance Sheet!I38",
+                    "criterion": "value",
+                    "answer": 1.67090283522607,
+                    "output": 1.60536408544063,
+                    "datatable": false,
+                    "input_formula": "=I36/I34",
+                    "golden_formula": "=I36/I34",
+                    "output_formula": "=I36/I34"
+                },
+                {
+                    "cell": "Balance Sheet!J38",
+                    "criterion": "value",
+                    "answer": 1.57036556589364,
+                    "output": 1.51233945547903,
+                    "datatable": false,
+                    "input_formula": "=J36/J34",
+                    "golden_formula": "=J36/J34",
+                    "output_formula": "=J36/J34"
+                },
+                {
+                    "cell": "Balance Sheet!K38",
+                    "criterion": "value",
+                    "answer": 1.46983256842568,
+                    "output": 1.41887763674103,
+                    "datatable": false,
+                    "input_formula": "=K36/K34",
+                    "golden_formula": "=K36/K34",
+                    "output_formula": "=K36/K34"
+                },
+                {
+                    "cell": "Balance Sheet!L38",
+                    "criterion": "value",
+                    "answer": 1.3731800105968,
+                    "output": 1.32860447229517,
+                    "datatable": false,
+                    "input_formula": "=L36/L34",
+                    "golden_formula": "=L36/L34",
+                    "output_formula": "=L36/L34"
+                },
+                {
+                    "cell": "Balance Sheet!M38",
+                    "criterion": "value",
+                    "answer": 1.28032251351131,
+                    "output": 1.24148648665751,
+                    "datatable": false,
+                    "input_formula": "=M36/M34",
+                    "golden_formula": "=M36/M34",
+                    "output_formula": "=M36/M34"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Introduction!P13",
+                    "criterion": "value",
+                    "answer": 23.5587340712451,
+                    "output": 24.5205158823371,
+                    "datatable": false,
+                    "input_formula": "=+P12*'Balance Sheet'!I34",
+                    "golden_formula": "=+P12*'Balance Sheet'!I34",
+                    "output_formula": "=+P12*'Balance Sheet'!I34"
+                },
+                {
+                    "cell": "Balance Sheet!C34",
+                    "criterion": "value",
+                    "answer": 16.3729673333333,
+                    "output": 17.1269673333333,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(C26-C25)/C32",
+                    "output_formula": "=C26/C32"
+                },
+                {
+                    "cell": "Balance Sheet!D34",
+                    "criterion": "value",
+                    "answer": 18.0669626666667,
+                    "output": 18.8236293333333,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(D26-D25)/D32",
+                    "output_formula": "=D26/D32"
+                },
+                {
+                    "cell": "Balance Sheet!E34",
+                    "criterion": "value",
+                    "answer": 18.7414786666667,
+                    "output": 19.488812,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(E26-E25)/E32",
+                    "output_formula": "=E26/E32"
+                },
+                {
+                    "cell": "Balance Sheet!F34",
+                    "criterion": "value",
+                    "answer": 19.25557,
+                    "output": 20.10557,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(F26-F25)/F32",
+                    "output_formula": "=F26/F32"
+                },
+                {
+                    "cell": "Balance Sheet!G34",
+                    "criterion": "value",
+                    "answer": 20.5590066666667,
+                    "output": 21.3090066666667,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(G26-G25)/G32",
+                    "output_formula": "=G26/G32"
+                },
+                {
+                    "cell": "Balance Sheet!H34",
+                    "criterion": "value",
+                    "answer": 21.6468826666667,
+                    "output": 22.580216,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(H26-H25)/H32",
+                    "output_formula": "=H26/H32"
+                },
+                {
+                    "cell": "Balance Sheet!I34",
+                    "criterion": "value",
+                    "answer": 11.4309459516931,
+                    "output": 11.8976126183598,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(I26-I25)/I32",
+                    "output_formula": "=I26/I32"
+                },
+                {
+                    "cell": "Balance Sheet!J34",
+                    "criterion": "value",
+                    "answer": 12.1627730605076,
+                    "output": 12.6294397271743,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(J26-J25)/J32",
+                    "output_formula": "=J26/J32"
+                },
+                {
+                    "cell": "Balance Sheet!K34",
+                    "criterion": "value",
+                    "answer": 12.99467736006,
+                    "output": 13.4613440267267,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(K26-K25)/K32",
+                    "output_formula": "=K26/K32"
+                },
+                {
+                    "cell": "Balance Sheet!L34",
+                    "criterion": "value",
+                    "answer": 13.9093198652804,
+                    "output": 14.375986531947,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(L26-L25)/L32",
+                    "output_formula": "=L26/L32"
+                },
+                {
+                    "cell": "Balance Sheet!M34",
+                    "criterion": "value",
+                    "answer": 14.9181161765388,
+                    "output": 15.3847828432055,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(M26-M25)/M32",
+                    "output_formula": "=M26/M32"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

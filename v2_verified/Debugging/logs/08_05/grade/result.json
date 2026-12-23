@@ -1,0 +1,594 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.45,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.05,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.05,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 3,
+    "nonempty_total": 60,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "08_05",
+            "error_message": "Regression error at Operating Model + DCF!C137: answer=109254.666740593, output=110454.387853659",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.45,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.05,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 3,
+            "nonempty_total": 60,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Operating Model + DCF!C137",
+                    "criterion": "value",
+                    "answer": 109254.666740593,
+                    "output": 110454.387853659,
+                    "datatable": false,
+                    "input_formula": "=(1+C136)/(C98-C136)*H95",
+                    "golden_formula": "=(1+C136)/(C98-C136)*H95",
+                    "output_formula": "=(1+C136)/(C98-C136)*H95"
+                },
+                {
+                    "cell": "Operating Model + DCF!C138",
+                    "criterion": "value",
+                    "answer": 68896.8526599618,
+                    "output": 69653.4062354366,
+                    "datatable": false,
+                    "input_formula": "=C137/(1+C98)^5",
+                    "golden_formula": "=C137/(1+C98)^5",
+                    "output_formula": "=C137/(1+C98)^5"
+                },
+                {
+                    "cell": "Operating Model + DCF!C139",
+                    "criterion": "value",
+                    "answer": 72187.0171583996,
+                    "output": 73019.250434292,
+                    "datatable": false,
+                    "input_formula": "=C135+C138",
+                    "golden_formula": "=C135+C138",
+                    "output_formula": "=C135+C138"
+                },
+                {
+                    "cell": "Operating Model + DCF!C141",
+                    "criterion": "value",
+                    "answer": 73884.8271583996,
+                    "output": 74717.060434292,
+                    "datatable": false,
+                    "input_formula": "=C139-C140",
+                    "golden_formula": "=C139-C140",
+                    "output_formula": "=C139-C140"
+                },
+                {
+                    "cell": "Operating Model + DCF!C143",
+                    "criterion": "value",
+                    "answer": 281.28277258776,
+                    "output": 284.451121114596,
+                    "datatable": false,
+                    "input_formula": "=C141*1000000/C142",
+                    "golden_formula": "=C141*1000000/C142",
+                    "output_formula": "=C141*1000000/C142"
+                },
+                {
+                    "cell": "Operating Model + DCF!C145",
+                    "criterion": "value",
+                    "answer": 0.557059355592363,
+                    "output": 0.574597958010493,
+                    "datatable": false,
+                    "input_formula": "=C143/C144-1",
+                    "golden_formula": "=C143/C144-1",
+                    "output_formula": "=C143/C144-1"
+                },
+                {
+                    "cell": "Operating Model + DCF!F95",
+                    "criterion": "value",
+                    "answer": 734.209012634672,
+                    "output": 748.327107511583,
+                    "datatable": false,
+                    "input_formula": "=F91+F92-F93-F94",
+                    "golden_formula": "=F91+F92-F93-F94",
+                    "output_formula": "=F91+F92-F93-F94"
+                },
+                {
+                    "cell": "Operating Model + DCF!F100",
+                    "criterion": "value",
+                    "answer": 556.769380278228,
+                    "output": 567.475490936173,
+                    "datatable": false,
+                    "input_formula": "=F95/F99",
+                    "golden_formula": "=F95/F99",
+                    "output_formula": "=F95/F99"
+                },
+                {
+                    "cell": "Operating Model + DCF!G95",
+                    "criterion": "value",
+                    "answer": 1388.9801646639,
+                    "output": 1407.34551771154,
+                    "datatable": false,
+                    "input_formula": "=G91+G92-G93-G94",
+                    "golden_formula": "=G91+G92-G93-G94",
+                    "output_formula": "=G91+G92-G93-G94"
+                },
+                {
+                    "cell": "Operating Model + DCF!G100",
+                    "criterion": "value",
+                    "answer": 960.513676161777,
+                    "output": 973.213765924446,
+                    "datatable": false,
+                    "input_formula": "=G95/G99",
+                    "golden_formula": "=G95/G99",
+                    "output_formula": "=G95/G99"
+                },
+                {
+                    "cell": "Operating Model + DCF!H95",
+                    "criterion": "value",
+                    "answer": 2195.22606995051,
+                    "output": 2219.33175936993,
+                    "datatable": false,
+                    "input_formula": "=H91+H92-H93-H94",
+                    "golden_formula": "=H91+H92-H93-H94",
+                    "output_formula": "=H91+H92-H93-H94"
+                },
+                {
+                    "cell": "Operating Model + DCF!H100",
+                    "criterion": "value",
+                    "answer": 1384.32683572035,
+                    "output": 1399.5280731754,
+                    "datatable": false,
+                    "input_formula": "=H95/H99",
+                    "golden_formula": "=H95/H99",
+                    "output_formula": "=H95/H99"
+                },
+                {
+                    "cell": "Operating Model + DCF!R80",
+                    "criterion": "value",
+                    "answer": 299.785129016623,
+                    "output": 229.367636899188,
+                    "datatable": false,
+                    "input_formula": "=R81*R69",
+                    "golden_formula": "=R81*R69",
+                    "output_formula": "=R81*R69"
+                },
+                {
+                    "cell": "Operating Model + DCF!R81",
+                    "criterion": "value",
+                    "answer": 0.294441418650656,
+                    "output": 0.225279127829588,
+                    "datatable": false,
+                    "input_formula": "=AVERAGE(M81,H81)",
+                    "golden_formula": "=AVERAGE(M81,H81)",
+                    "output_formula": "=AVERAGE(M81,H81,C81:G81)"
+                },
+                {
+                    "cell": "Operating Model + DCF!S80",
+                    "criterion": "value",
+                    "answer": 335.552889779515,
+                    "output": 256.733793420265,
+                    "datatable": false,
+                    "input_formula": "=S81*S69",
+                    "golden_formula": "=S81*S69",
+                    "output_formula": "=S81*S69"
+                },
+                {
+                    "cell": "Operating Model + DCF!S81",
+                    "criterion": "value",
+                    "answer": 0.294441418650656,
+                    "output": 0.225279127829588,
+                    "datatable": false,
+                    "input_formula": "=R81",
+                    "golden_formula": "=R81",
+                    "output_formula": "=R81"
+                },
+                {
+                    "cell": "Operating Model + DCF!T80",
+                    "criterion": "value",
+                    "answer": 372.380874558635,
+                    "output": 284.911134532064,
+                    "datatable": false,
+                    "input_formula": "=T81*T69",
+                    "golden_formula": "=T81*T69",
+                    "output_formula": "=T81*T69"
+                },
+                {
+                    "cell": "Operating Model + DCF!T81",
+                    "criterion": "value",
+                    "answer": 0.294441418650656,
+                    "output": 0.225279127829588,
+                    "datatable": false,
+                    "input_formula": "=S81",
+                    "golden_formula": "=S81",
+                    "output_formula": "=S81"
+                },
+                {
+                    "cell": "Operating Model + DCF!U80",
+                    "criterion": "value",
+                    "answer": 413.360150268283,
+                    "output": 316.264656510271,
+                    "datatable": false,
+                    "input_formula": "=U81*U69",
+                    "golden_formula": "=U81*U69",
+                    "output_formula": "=U81*U69"
+                },
+                {
+                    "cell": "Operating Model + DCF!U81",
+                    "criterion": "value",
+                    "answer": 0.294441418650656,
+                    "output": 0.225279127829588,
+                    "datatable": false,
+                    "input_formula": "=T81",
+                    "golden_formula": "=T81",
+                    "output_formula": "=T81"
+                },
+                {
+                    "cell": "Operating Model + DCF!V80",
+                    "criterion": "value",
+                    "answer": 459.367521615659,
+                    "output": 351.465208587374,
+                    "datatable": false,
+                    "input_formula": "=V81*V69",
+                    "golden_formula": "=V81*V69",
+                    "output_formula": "=V81*V69"
+                },
+                {
+                    "cell": "Operating Model + DCF!V81",
+                    "criterion": "value",
+                    "answer": 0.294441418650656,
+                    "output": 0.225279127829588,
+                    "datatable": false,
+                    "input_formula": "=U81",
+                    "golden_formula": "=U81",
+                    "output_formula": "=U81"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Operating Model + DCF!C102",
+                    "criterion": "value",
+                    "answer": 3290.16449843787,
+                    "output": 3365.84419885542,
+                    "datatable": false,
+                    "input_formula": "=SUM(D100:H100)",
+                    "golden_formula": "=SUM(D100:H100)",
+                    "output_formula": "=SUM(D100:H100)"
+                },
+                {
+                    "cell": "Operating Model + DCF!C107",
+                    "criterion": "value",
+                    "answer": 3290.16449843787,
+                    "output": 3365.84419885542,
+                    "datatable": false,
+                    "input_formula": "=$C$102",
+                    "golden_formula": "=$C$102",
+                    "output_formula": "=$C$102"
+                },
+                {
+                    "cell": "Operating Model + DCF!C121",
+                    "criterion": "value",
+                    "answer": 3290.16449843787,
+                    "output": 3365.84419885542,
+                    "datatable": false,
+                    "input_formula": "=$C$102",
+                    "golden_formula": "=$C$102",
+                    "output_formula": "=$C$102"
+                },
+                {
+                    "cell": "Operating Model + DCF!C135",
+                    "criterion": "value",
+                    "answer": 3290.16449843787,
+                    "output": 3365.84419885542,
+                    "datatable": false,
+                    "input_formula": "=C102",
+                    "golden_formula": "=C102",
+                    "output_formula": "=C102"
+                },
+                {
+                    "cell": "Operating Model + DCF!D94",
+                    "criterion": "value",
+                    "answer": -113.905852275882,
+                    "output": -144.378511316015,
+                    "datatable": false,
+                    "input_formula": "=R84",
+                    "golden_formula": "=R84",
+                    "output_formula": "=R84"
+                },
+                {
+                    "cell": "Operating Model + DCF!D95",
+                    "criterion": "value",
+                    "answer": 142.419244815882,
+                    "output": 172.891903856014,
+                    "datatable": false,
+                    "input_formula": "=D91+D92-D93-D94",
+                    "golden_formula": "=D91+D92-D93-D94",
+                    "output_formula": "=D91+D92-D93-D94"
+                },
+                {
+                    "cell": "Operating Model + DCF!D100",
+                    "criterion": "value",
+                    "answer": 129.873503353942,
+                    "output": 157.661819400474,
+                    "datatable": false,
+                    "input_formula": "=D95/D99",
+                    "golden_formula": "=D95/D99",
+                    "output_formula": "=D95/D99"
+                },
+                {
+                    "cell": "Operating Model + DCF!E94",
+                    "criterion": "value",
+                    "answer": 61.2055776469945,
+                    "output": 50.0413450934444,
+                    "datatable": false,
+                    "input_formula": "=S84",
+                    "golden_formula": "=S84",
+                    "output_formula": "=S84"
+                },
+                {
+                    "cell": "Operating Model + DCF!E95",
+                    "criterion": "value",
+                    "answer": 311.072020039405,
+                    "output": 322.236252592955,
+                    "datatable": false,
+                    "input_formula": "=E91+E92-E93-E94",
+                    "golden_formula": "=E91+E92-E93-E94",
+                    "output_formula": "=E91+E92-E93-E94"
+                },
+                {
+                    "cell": "Operating Model + DCF!E100",
+                    "criterion": "value",
+                    "answer": 258.681102923569,
+                    "output": 267.965049418923,
+                    "datatable": false,
+                    "input_formula": "=E95/E99",
+                    "golden_formula": "=E95/E99",
+                    "output_formula": "=E95/E99"
+                },
+                {
+                    "cell": "Operating Model + DCF!F94",
+                    "criterion": "value",
+                    "answer": 87.8477807755439,
+                    "output": 73.729685898633,
+                    "datatable": false,
+                    "input_formula": "=T84",
+                    "golden_formula": "=T84",
+                    "output_formula": "=T84"
+                },
+                {
+                    "cell": "Operating Model + DCF!G94",
+                    "criterion": "value",
+                    "answer": 122.889622352945,
+                    "output": 104.524269305304,
+                    "datatable": false,
+                    "input_formula": "=U84",
+                    "golden_formula": "=U84",
+                    "output_formula": "=U84"
+                },
+                {
+                    "cell": "Operating Model + DCF!H94",
+                    "criterion": "value",
+                    "answer": 170.974347696468,
+                    "output": 146.86865827705,
+                    "datatable": false,
+                    "input_formula": "=V84",
+                    "golden_formula": "=V84",
+                    "output_formula": "=V84"
+                },
+                {
+                    "cell": "Operating Model + DCF!R71",
+                    "criterion": "value",
+                    "answer": 790.895478362883,
+                    "output": 690.005327205316,
+                    "datatable": false,
+                    "input_formula": "=R72*R68/365",
+                    "golden_formula": "=R72*R68/365",
+                    "output_formula": "=R72*R68/365"
+                },
+                {
+                    "cell": "Operating Model + DCF!R72",
+                    "criterion": "value",
+                    "answer": 45.3649833304893,
+                    "output": 39.5780239272727,
+                    "datatable": false,
+                    "input_formula": "=AVERAGE(M72,H72,E72:F72)",
+                    "golden_formula": "=AVERAGE(M72,H72,E72:G72)",
+                    "output_formula": "=AVERAGE(M72,H72,C72:G72)"
+                },
+                {
+                    "cell": "Operating Model + DCF!R83",
+                    "criterion": "value",
+                    "answer": -84.2928522758825,
+                    "output": -114.765511316015,
+                    "datatable": false,
+                    "input_formula": "=R71+R74-SUM(R77,R80)",
+                    "golden_formula": "=R71+R74-SUM(R77,R80)",
+                    "output_formula": "=R71+R74-SUM(R77,R80)"
+                },
+                {
+                    "cell": "Operating Model + DCF!R84",
+                    "criterion": "value",
+                    "answer": -113.905852275882,
+                    "output": -144.378511316015,
+                    "datatable": false,
+                    "input_formula": "=R83-M83",
+                    "golden_formula": "=R83-M83",
+                    "output_formula": "=R83-M83"
+                },
+                {
+                    "cell": "Operating Model + DCF!S71",
+                    "criterion": "value",
+                    "answer": 944.275482994584,
+                    "output": 823.819495041651,
+                    "datatable": false,
+                    "input_formula": "=S72*S68/365",
+                    "golden_formula": "=S72*S68/365",
+                    "output_formula": "=S72*S68/365"
+                },
+                {
+                    "cell": "Operating Model + DCF!S72",
+                    "criterion": "value",
+                    "answer": 45.3649833304893,
+                    "output": 39.5780239272727,
+                    "datatable": false,
+                    "input_formula": "=R72",
+                    "golden_formula": "=R72",
+                    "output_formula": "=R72"
+                },
+                {
+                    "cell": "Operating Model + DCF!S83",
+                    "criterion": "value",
+                    "answer": -23.0872746288881,
+                    "output": -64.7241662225705,
+                    "datatable": false,
+                    "input_formula": "=S71+S74-SUM(S77,S80)",
+                    "golden_formula": "=S71+S74-SUM(S77,S80)",
+                    "output_formula": "=S71+S74-SUM(S77,S80)"
+                },
+                {
+                    "cell": "Operating Model + DCF!S84",
+                    "criterion": "value",
+                    "answer": 61.2055776469945,
+                    "output": 50.0413450934444,
+                    "datatable": false,
+                    "input_formula": "=S83-R83",
+                    "golden_formula": "=S83-R83",
+                    "output_formula": "=S83-R83"
+                },
+                {
+                    "cell": "Operating Model + DCF!T71",
+                    "criterion": "value",
+                    "answer": 1122.76359264699,
+                    "output": 979.538866149829,
+                    "datatable": false,
+                    "input_formula": "=T72*T68/365",
+                    "golden_formula": "=T72*T68/365",
+                    "output_formula": "=T72*T68/365"
+                },
+                {
+                    "cell": "Operating Model + DCF!T72",
+                    "criterion": "value",
+                    "answer": 45.3649833304893,
+                    "output": 39.5780239272727,
+                    "datatable": false,
+                    "input_formula": "=S72",
+                    "golden_formula": "=S72",
+                    "output_formula": "=S72"
+                },
+                {
+                    "cell": "Operating Model + DCF!T83",
+                    "criterion": "value",
+                    "answer": 64.7605061466559,
+                    "output": 9.00551967606248,
+                    "datatable": false,
+                    "input_formula": "=T71+T74-SUM(T77,T80)",
+                    "golden_formula": "=T71+T74-SUM(T77,T80)",
+                    "output_formula": "=T71+T74-SUM(T77,T80)"
+                },
+                {
+                    "cell": "Operating Model + DCF!T84",
+                    "criterion": "value",
+                    "answer": 87.8477807755439,
+                    "output": 73.729685898633,
+                    "datatable": false,
+                    "input_formula": "=T83-S83",
+                    "golden_formula": "=T83-S83",
+                    "output_formula": "=T83-S83"
+                },
+                {
+                    "cell": "Operating Model + DCF!U71",
+                    "criterion": "value",
+                    "answer": 1342.19075706242,
+                    "output": 1170.97492378617,
+                    "datatable": false,
+                    "input_formula": "=U72*U68/365",
+                    "golden_formula": "=U72*U68/365",
+                    "output_formula": "=U72*U68/365"
+                },
+                {
+                    "cell": "Operating Model + DCF!U72",
+                    "criterion": "value",
+                    "answer": 45.3649833304893,
+                    "output": 39.5780239272727,
+                    "datatable": false,
+                    "input_formula": "=T72",
+                    "golden_formula": "=T72",
+                    "output_formula": "=T72"
+                },
+                {
+                    "cell": "Operating Model + DCF!U83",
+                    "criterion": "value",
+                    "answer": 187.650128499601,
+                    "output": 113.529788981367,
+                    "datatable": false,
+                    "input_formula": "=U71+U74-SUM(U77,U80)",
+                    "golden_formula": "=U71+U74-SUM(U77,U80)",
+                    "output_formula": "=U71+U74-SUM(U77,U80)"
+                },
+                {
+                    "cell": "Operating Model + DCF!U84",
+                    "criterion": "value",
+                    "answer": 122.889622352945,
+                    "output": 104.524269305304,
+                    "datatable": false,
+                    "input_formula": "=U83-T83",
+                    "golden_formula": "=U83-T83",
+                    "output_formula": "=U83-T83"
+                },
+                {
+                    "cell": "Operating Model + DCF!V71",
+                    "criterion": "value",
+                    "answer": 1615.87599733783,
+                    "output": 1409.74765537189,
+                    "datatable": false,
+                    "input_formula": "=V72*V68/365",
+                    "golden_formula": "=V72*V68/365",
+                    "output_formula": "=V72*V68/365"
+                },
+                {
+                    "cell": "Operating Model + DCF!V72",
+                    "criterion": "value",
+                    "answer": 45.3649833304893,
+                    "output": 39.5780239272727,
+                    "datatable": false,
+                    "input_formula": "=U72",
+                    "golden_formula": "=U72",
+                    "output_formula": "=U72"
+                },
+                {
+                    "cell": "Operating Model + DCF!V83",
+                    "criterion": "value",
+                    "answer": 358.624476196069,
+                    "output": 260.398447258416,
+                    "datatable": false,
+                    "input_formula": "=V71+V74-SUM(V77,V80)",
+                    "golden_formula": "=V71+V74-SUM(V77,V80)",
+                    "output_formula": "=V71+V74-SUM(V77,V80)"
+                },
+                {
+                    "cell": "Operating Model + DCF!V84",
+                    "criterion": "value",
+                    "answer": 170.974347696468,
+                    "output": 146.86865827705,
+                    "datatable": false,
+                    "input_formula": "=V83-U83",
+                    "golden_formula": "=V83-U83",
+                    "output_formula": "=V83-U83"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

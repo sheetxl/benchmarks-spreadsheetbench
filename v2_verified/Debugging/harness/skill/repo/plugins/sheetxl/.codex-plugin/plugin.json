@@ -1,0 +1,26 @@
+{
+  "name": "sheetxl",
+  "version": "{{version}}",
+  "description": "SheetXL for Codex: read, query, build and check .xlsx, .sxl and .csv workbooks through the SheetXL MCP server, with the sheetxl and build-spreadsheet-app skills.",
+  "author": {
+    "name": "SheetXL",
+    "url": "https://www.sheetxl.com"
+  },
+  "homepage": "https://www.sheetxl.com",
+  "repository": "https://github.com/sheetxl/skills",
+  "keywords": ["spreadsheet", "xlsx", "excel", "csv", "formulas", "mcp", "sheetxl"],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SheetXL",
+    "shortDescription": "Read, query, build and check spreadsheets",
+    "longDescription": "SheetXL is an Excel-grade spreadsheet built for agents and developers. Query a workbook like a database instead of pulling cells into context, and run TypeScript inside the calculation engine to build, check and fix formula models. Bundles the SheetXL MCP server with the sheetxl skill (working on workbooks) and the build-spreadsheet-app skill (building apps with a spreadsheet in them).",
+    "developerName": "SheetXL",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://www.sheetxl.com",
+    "defaultPrompt": [
+      "Open this workbook with SheetXL, describe its structure, and check it for formula errors."
+    ]
+  }
+}

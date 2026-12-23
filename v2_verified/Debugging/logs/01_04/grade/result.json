@@ -1,0 +1,314 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.2188,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 32,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "01_04",
+            "error_message": "Modification error at Ex 1 - LBO!Q41: answer=0.04, output=0.04",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.2188,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 0,
+            "nonempty_total": 32,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Ex 4 - Organic Operating Model!O38",
+                    "criterion": "font_color",
+                    "answer": 0.114589806078215,
+                    "output": 0.114589806078215,
+                    "datatable": false,
+                    "input_formula": "=+N38",
+                    "golden_formula": "=+N38",
+                    "output_formula": "=+N38"
+                },
+                {
+                    "cell": "Ex 4 - Organic Operating Model!P38",
+                    "criterion": "font_color",
+                    "answer": 0.114589806078215,
+                    "output": 0.114589806078215,
+                    "datatable": false,
+                    "input_formula": "=+O38",
+                    "golden_formula": "=+O38",
+                    "output_formula": "=+O38"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Ex 1 - LBO!Q41",
+                    "criterion": "font_color",
+                    "answer": 0.04,
+                    "output": 0.04,
+                    "datatable": false,
+                    "input_formula": "=+I17",
+                    "golden_formula": "=+I17",
+                    "output_formula": "=+I17"
+                },
+                {
+                    "cell": "Ex 1 - LBO!Q42",
+                    "criterion": "font_color",
+                    "answer": 0.359453705606831,
+                    "output": 0.359453705606831,
+                    "datatable": false,
+                    "input_formula": "=+I22",
+                    "golden_formula": "=+I22",
+                    "output_formula": "=+I22"
+                },
+                {
+                    "cell": "Ex 1 - LBO!Q43",
+                    "criterion": "font_color",
+                    "answer": 0.169495157718047,
+                    "output": 0.169495157718047,
+                    "datatable": false,
+                    "input_formula": "=+I27",
+                    "golden_formula": "=+I27",
+                    "output_formula": "=+I27"
+                },
+                {
+                    "cell": "Ex 1 - LBO!Q44",
+                    "criterion": "font_color",
+                    "answer": 0.0431138318994044,
+                    "output": 0.0431138318994044,
+                    "datatable": false,
+                    "input_formula": "=+I32",
+                    "golden_formula": "=+I32",
+                    "output_formula": "=+I32"
+                },
+                {
+                    "cell": "Ex 1 - LBO!Q45",
+                    "criterion": "font_color",
+                    "answer": 0.16,
+                    "output": 0.16,
+                    "datatable": false,
+                    "input_formula": "=+I37",
+                    "golden_formula": "=+I37",
+                    "output_formula": "=+I37"
+                },
+                {
+                    "cell": "Ex 1 - LBO!R41",
+                    "criterion": "font_color",
+                    "answer": 0.0551817950414908,
+                    "output": 0.0551817950414908,
+                    "datatable": false,
+                    "input_formula": "=+J17",
+                    "golden_formula": "=+J17",
+                    "output_formula": "=+J17"
+                },
+                {
+                    "cell": "Ex 1 - LBO!R42",
+                    "criterion": "font_color",
+                    "answer": 0.376432342458876,
+                    "output": 0.376432342458876,
+                    "datatable": false,
+                    "input_formula": "=+J22",
+                    "golden_formula": "=+J22",
+                    "output_formula": "=+J22"
+                },
+                {
+                    "cell": "Ex 1 - LBO!R43",
+                    "criterion": "font_color",
+                    "answer": 0.181006282596448,
+                    "output": 0.181006282596448,
+                    "datatable": false,
+                    "input_formula": "=+J27",
+                    "golden_formula": "=+J27",
+                    "output_formula": "=+J27"
+                },
+                {
+                    "cell": "Ex 1 - LBO!R44",
+                    "criterion": "font_color",
+                    "answer": 0.0431138318994044,
+                    "output": 0.0431138318994044,
+                    "datatable": false,
+                    "input_formula": "=+J32",
+                    "golden_formula": "=+J32",
+                    "output_formula": "=+J32"
+                },
+                {
+                    "cell": "Ex 1 - LBO!R45",
+                    "criterion": "font_color",
+                    "answer": 0.16,
+                    "output": 0.16,
+                    "datatable": false,
+                    "input_formula": "=+J37",
+                    "golden_formula": "=+J37",
+                    "output_formula": "=+J37"
+                },
+                {
+                    "cell": "Ex 1 - LBO!S41",
+                    "criterion": "font_color",
+                    "answer": 0.070199662120827,
+                    "output": 0.070199662120827,
+                    "datatable": false,
+                    "input_formula": "=+K17",
+                    "golden_formula": "=+K17",
+                    "output_formula": "=+K17"
+                },
+                {
+                    "cell": "Ex 1 - LBO!S42",
+                    "criterion": "font_color",
+                    "answer": 0.394166113692819,
+                    "output": 0.394166113692819,
+                    "datatable": false,
+                    "input_formula": "=+K22",
+                    "golden_formula": "=+K22",
+                    "output_formula": "=+K22"
+                },
+                {
+                    "cell": "Ex 1 - LBO!S43",
+                    "criterion": "font_color",
+                    "answer": 0.192888562285486,
+                    "output": 0.192888562285486,
+                    "datatable": false,
+                    "input_formula": "=+K27",
+                    "golden_formula": "=+K27",
+                    "output_formula": "=+K27"
+                },
+                {
+                    "cell": "Ex 1 - LBO!S44",
+                    "criterion": "font_color",
+                    "answer": 0.0431138318994044,
+                    "output": 0.0431138318994044,
+                    "datatable": false,
+                    "input_formula": "=+K32",
+                    "golden_formula": "=+K32",
+                    "output_formula": "=+K32"
+                },
+                {
+                    "cell": "Ex 1 - LBO!S45",
+                    "criterion": "font_color",
+                    "answer": 0.16,
+                    "output": 0.16,
+                    "datatable": false,
+                    "input_formula": "=+K37",
+                    "golden_formula": "=+K37",
+                    "output_formula": "=+K37"
+                },
+                {
+                    "cell": "Ex 1 - LBO!T41",
+                    "criterion": "font_color",
+                    "answer": 0.0836460295006403,
+                    "output": 0.0836460295006403,
+                    "datatable": false,
+                    "input_formula": "=+L17",
+                    "golden_formula": "=+L17",
+                    "output_formula": "=+L17"
+                },
+                {
+                    "cell": "Ex 1 - LBO!T42",
+                    "criterion": "font_color",
+                    "answer": 0.413508378064878,
+                    "output": 0.413508378064878,
+                    "datatable": false,
+                    "input_formula": "=+L22",
+                    "golden_formula": "=+L22",
+                    "output_formula": "=+L22"
+                },
+                {
+                    "cell": "Ex 1 - LBO!T43",
+                    "criterion": "font_color",
+                    "answer": 0.210469905969024,
+                    "output": 0.210469905969024,
+                    "datatable": false,
+                    "input_formula": "=+L27",
+                    "golden_formula": "=+L27",
+                    "output_formula": "=+L27"
+                },
+                {
+                    "cell": "Ex 1 - LBO!T44",
+                    "criterion": "font_color",
+                    "answer": 0.0431138318994044,
+                    "output": 0.0431138318994044,
+                    "datatable": false,
+                    "input_formula": "=+L32",
+                    "golden_formula": "=+L32",
+                    "output_formula": "=+L32"
+                },
+                {
+                    "cell": "Ex 1 - LBO!T45",
+                    "criterion": "font_color",
+                    "answer": 0.16,
+                    "output": 0.16,
+                    "datatable": false,
+                    "input_formula": "=+L37",
+                    "golden_formula": "=+L37",
+                    "output_formula": "=+L37"
+                },
+                {
+                    "cell": "Ex 1 - LBO!U41",
+                    "criterion": "font_color",
+                    "answer": 0.0969096672462464,
+                    "output": 0.0969096672462464,
+                    "datatable": false,
+                    "input_formula": "=+M17",
+                    "golden_formula": "=+M17",
+                    "output_formula": "=+M17"
+                },
+                {
+                    "cell": "Ex 1 - LBO!U42",
+                    "criterion": "font_color",
+                    "answer": 0.432460050186265,
+                    "output": 0.432460050186265,
+                    "datatable": false,
+                    "input_formula": "=+M22",
+                    "golden_formula": "=+M22",
+                    "output_formula": "=+M22"
+                },
+                {
+                    "cell": "Ex 1 - LBO!U43",
+                    "criterion": "font_color",
+                    "answer": 0.227782160532227,
+                    "output": 0.227782160532227,
+                    "datatable": false,
+                    "input_formula": "=+M27",
+                    "golden_formula": "=+M27",
+                    "output_formula": "=+M27"
+                },
+                {
+                    "cell": "Ex 1 - LBO!U44",
+                    "criterion": "font_color",
+                    "answer": 0.0431138318994044,
+                    "output": 0.0431138318994044,
+                    "datatable": false,
+                    "input_formula": "=+M32",
+                    "golden_formula": "=+M32",
+                    "output_formula": "=+M32"
+                },
+                {
+                    "cell": "Ex 1 - LBO!U45",
+                    "criterion": "font_color",
+                    "answer": 0.16,
+                    "output": 0.16,
+                    "datatable": false,
+                    "input_formula": "=+M37",
+                    "golden_formula": "=+M37",
+                    "output_formula": "=+M37"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

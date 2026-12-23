@@ -1,0 +1,103 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.976,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 158,
+    "empty_total": 158,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 92,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "04_01",
+            "error_message": "Modification error at Financials!Q100: answer=-1.69516581312485, output=NA",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.976,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 158,
+            "empty_total": 158,
+            "nonempty_touched": 0,
+            "nonempty_total": 92,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Financials!Q100",
+                    "criterion": "value",
+                    "answer": -1.69516581312485,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(J100=0,\"NA\",((J100/E100)^(1/5)-1))",
+                    "output_formula": "=IF(J100*E100<=0,\"NA\",(J100/E100)^(1/5)-1)"
+                },
+                {
+                    "cell": "Financials!Q112",
+                    "criterion": "value",
+                    "answer": -1.78738730859067,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(J112=0,\"NA\",((J112/E112)^(1/5)-1))",
+                    "output_formula": "=IF(J112*E112<=0,\"NA\",(J112/E112)^(1/5)-1)"
+                },
+                {
+                    "cell": "Financials!Q117",
+                    "criterion": "value",
+                    "answer": -2.35700658517398,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(J117=0,\"NA\",((J117/E117)^(1/5)-1))",
+                    "output_formula": "=IF(J117*E117<=0,\"NA\",(J117/E117)^(1/5)-1)"
+                },
+                {
+                    "cell": "Financials!Q129",
+                    "criterion": "value",
+                    "answer": -1.94163868448025,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(J129=0,\"NA\",((J129/E129)^(1/5)-1))",
+                    "output_formula": "=IF(J129*E129<=0,\"NA\",(J129/E129)^(1/5)-1)"
+                },
+                {
+                    "cell": "Financials!R100",
+                    "criterion": "value",
+                    "answer": -2.94417338075201,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(O100=0,\"NA\",((O100/J100)^(1/5)-1))",
+                    "output_formula": "=IF(O100*J100<=0,\"NA\",(O100/J100)^(1/5)-1)"
+                },
+                {
+                    "cell": "Financials!R112",
+                    "criterion": "value",
+                    "answer": -2.03516049377211,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(O112=0,\"NA\",((O112/J112)^(1/5)-1))",
+                    "output_formula": "=IF(O112*J112<=0,\"NA\",(O112/J112)^(1/5)-1)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

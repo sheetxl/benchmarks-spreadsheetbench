@@ -1,0 +1,154 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9796,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.2118,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.2118,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 104,
+    "nonempty_total": 491,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "01_10",
+            "error_message": "Regression error at Ex 1 - LBO!C41: answer=140.56665, output=226.64565",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9796,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.2118,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 104,
+            "nonempty_total": 491,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Ex 1 - LBO!C41",
+                    "criterion": "value",
+                    "answer": 140.56665,
+                    "output": 226.64565,
+                    "datatable": false,
+                    "input_formula": "=0.05*'Ex 11 - Income Statement'!I8/1000",
+                    "golden_formula": "=0.05*'Ex 11 - Income Statement'!I8/1000",
+                    "output_formula": "=0.05*'Ex 11 - Income Statement'!I6/1000"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Ex 1 - LBO!Q58",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=Q68",
+                    "golden_formula": "=Q68",
+                    "output_formula": "=Q68"
+                },
+                {
+                    "cell": "Ex 1 - LBO!Q68",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=($C$41-Q65)*$C$43",
+                    "golden_formula": "=($C$41-Q65)*$C$43",
+                    "output_formula": "=($C$41-Q65)*$C$43"
+                },
+                {
+                    "cell": "Ex 1 - LBO!R58",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=R68",
+                    "golden_formula": "=R68",
+                    "output_formula": "=R68"
+                },
+                {
+                    "cell": "Ex 1 - LBO!R68",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=($C$41-R65)*$C$43",
+                    "golden_formula": "=($C$41-R65)*$C$43",
+                    "output_formula": "=($C$41-R65)*$C$43"
+                },
+                {
+                    "cell": "Ex 1 - LBO!S58",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=S68",
+                    "golden_formula": "=S68",
+                    "output_formula": "=S68"
+                },
+                {
+                    "cell": "Ex 1 - LBO!S68",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=($C$41-S65)*$C$43",
+                    "golden_formula": "=($C$41-S65)*$C$43",
+                    "output_formula": "=($C$41-S65)*$C$43"
+                },
+                {
+                    "cell": "Ex 1 - LBO!T58",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=T68",
+                    "golden_formula": "=T68",
+                    "output_formula": "=T68"
+                },
+                {
+                    "cell": "Ex 1 - LBO!T68",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=($C$41-T65)*$C$43",
+                    "golden_formula": "=($C$41-T65)*$C$43",
+                    "output_formula": "=($C$41-T65)*$C$43"
+                },
+                {
+                    "cell": "Ex 1 - LBO!U58",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=U68",
+                    "golden_formula": "=U68",
+                    "output_formula": "=U68"
+                },
+                {
+                    "cell": "Ex 1 - LBO!U68",
+                    "criterion": "value",
+                    "answer": 0.70283325,
+                    "output": 1.13322825,
+                    "datatable": false,
+                    "input_formula": "=($C$41-U65)*$C$43",
+                    "golden_formula": "=($C$41-U65)*$C$43",
+                    "output_formula": "=($C$41-U65)*$C$43"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

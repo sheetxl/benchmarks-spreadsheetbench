@@ -1,0 +1,114 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9815,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.1883,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.1883,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 61,
+    "nonempty_total": 324,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "09_09",
+            "error_message": "Regression error at LBO!J107: answer=0.878508204245079, output=0.919762894120239",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9815,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.1883,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 61,
+            "nonempty_total": 324,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "LBO!J107",
+                    "criterion": "value",
+                    "answer": 0.878508204245079,
+                    "output": 0.919762894120239,
+                    "datatable": false,
+                    "input_formula": "=+J106/I106",
+                    "golden_formula": "=+J106/$F$106",
+                    "output_formula": "=+J106/I106"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "LBO!H107",
+                    "criterion": "value",
+                    "answer": 1.01323765086158,
+                    "output": 0.991281994269464,
+                    "datatable": false,
+                    "input_formula": "=+H106/G106",
+                    "golden_formula": "=+H106/$F$106",
+                    "output_formula": "=+H106/G106"
+                },
+                {
+                    "cell": "LBO!I107",
+                    "criterion": "value",
+                    "answer": 0.955146385944803,
+                    "output": 0.942667680314307,
+                    "datatable": false,
+                    "input_formula": "=+I106/H106",
+                    "golden_formula": "=+I106/$F$106",
+                    "output_formula": "=+I106/H106"
+                },
+                {
+                    "cell": "LBO!K107",
+                    "criterion": "value",
+                    "answer": 0.780341147131354,
+                    "output": 0.888257096929354,
+                    "datatable": false,
+                    "input_formula": "=+K106/J106",
+                    "golden_formula": "=+K106/$F$106",
+                    "output_formula": "=+K106/J106"
+                },
+                {
+                    "cell": "LBO!L107",
+                    "criterion": "value",
+                    "answer": 0.658297143376995,
+                    "output": 0.843601732135989,
+                    "datatable": false,
+                    "input_formula": "=+L106/K106",
+                    "golden_formula": "=+L106/$F$106",
+                    "output_formula": "=+L106/K106"
+                },
+                {
+                    "cell": "LBO!M107",
+                    "criterion": "value",
+                    "answer": 0.509295148271362,
+                    "output": 0.773655412901735,
+                    "datatable": false,
+                    "input_formula": "=+M106/L106",
+                    "golden_formula": "=+M106/$F$106",
+                    "output_formula": "=+M106/L106"
+                },
+                {
+                    "cell": "LBO!N107",
+                    "criterion": "value",
+                    "answer": 0.329306501633981,
+                    "output": 0.646592654086154,
+                    "datatable": false,
+                    "input_formula": "=+N106/M106",
+                    "golden_formula": "=+N106/$F$106",
+                    "output_formula": "=+N106/M106"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

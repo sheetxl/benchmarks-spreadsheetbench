@@ -1,0 +1,73 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0263,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0263,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 5,
+    "nonempty_total": 190,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_06",
+            "error_message": "Regression error at Operating Model!F20: answer=2.2, output=-",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0263,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 5,
+            "nonempty_total": 190,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Operating Model!F20",
+                    "criterion": "value",
+                    "answer": 2.2,
+                    "output": "-",
+                    "datatable": false,
+                    "input_formula": "='IS Ann'!C28",
+                    "golden_formula": "='IS Ann'!C28",
+                    "output_formula": "='IS Ann'!C29"
+                },
+                {
+                    "cell": "Operating Model!F23",
+                    "criterion": "value",
+                    "answer": -119.7,
+                    "output": -117.5,
+                    "datatable": false,
+                    "input_formula": "=SUM(F21,F10)",
+                    "golden_formula": "=SUM(F21,F10)",
+                    "output_formula": "=SUM(F21,F10)"
+                },
+                {
+                    "cell": "Operating Model!F27",
+                    "criterion": "value",
+                    "answer": -119.7,
+                    "output": -117.5,
+                    "datatable": false,
+                    "input_formula": "=SUM(F23,F25)",
+                    "golden_formula": "=SUM(F23,F25)",
+                    "output_formula": "=SUM(F23,F25)"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

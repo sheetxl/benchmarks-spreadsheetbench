@@ -1,0 +1,93 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.5,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.5,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.5,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 5,
+    "nonempty_total": 10,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "05_02",
+            "error_message": "Modification error at Model!J91: answer=='3-month Term SOFR'!P21, output=0.0309",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.5,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.5,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 5,
+            "nonempty_total": 10,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Model!J91",
+                    "criterion": "formula",
+                    "answer": "='3-month Term SOFR'!P21",
+                    "output": 0.0309,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='3-month Term SOFR'!P21",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Model!K91",
+                    "criterion": "formula",
+                    "answer": "='3-month Term SOFR'!P33",
+                    "output": 0.032,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='3-month Term SOFR'!P33",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Model!L91",
+                    "criterion": "formula",
+                    "answer": "='3-month Term SOFR'!P45",
+                    "output": 0.034,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='3-month Term SOFR'!P45",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Model!M91",
+                    "criterion": "formula",
+                    "answer": "='3-month Term SOFR'!P57",
+                    "output": 0.0357,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='3-month Term SOFR'!P57",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Model!N91",
+                    "criterion": "formula",
+                    "answer": "='3-month Term SOFR'!P69",
+                    "output": 0.0375,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='3-month Term SOFR'!P69",
+                    "output_formula": null
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

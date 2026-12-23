@@ -1,0 +1,664 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.7987,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 35,
+    "empty_total": 35,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 263,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "02_03",
+            "error_message": "Modification error at IS,BS,CF!F107: answer=-419.316446812137, output=-186.57749962832",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.7987,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 35,
+            "empty_total": 35,
+            "nonempty_touched": 0,
+            "nonempty_total": 263,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "BS schedules!H19",
+                    "criterion": "value",
+                    "answer": 4.59537774459862,
+                    "output": 4.73317317744677,
+                    "datatable": false,
+                    "input_formula": "=('IS,BS,CF'!I22/AVERAGE(G16:H16))*-1",
+                    "golden_formula": "=('IS,BS,CF'!I22/AVERAGE(G16:H16))*-1",
+                    "output_formula": "=('IS,BS,CF'!I22/AVERAGE(G16:H16))*-1"
+                },
+                {
+                    "cell": "BS schedules!J19",
+                    "criterion": "value",
+                    "answer": 4.98519352160616,
+                    "output": 4.84216494688832,
+                    "datatable": false,
+                    "input_formula": "=('IS,BS,CF'!K22/AVERAGE(I16:J16))*-1",
+                    "golden_formula": "=('IS,BS,CF'!K22/AVERAGE(I16:J16))*-1",
+                    "output_formula": "=('IS,BS,CF'!K22/AVERAGE(I16:J16))*-1"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "IS,BS,CF!F107",
+                    "criterion": "value",
+                    "answer": -419.316446812137,
+                    "output": -186.57749962832,
+                    "datatable": false,
+                    "input_formula": "=-'BS schedules'!H15",
+                    "golden_formula": "=-'BS schedules'!H15",
+                    "output_formula": "=-'BS schedules'!H15"
+                },
+                {
+                    "cell": "IS,BS,CF!F108",
+                    "criterion": "value",
+                    "answer": 48.0007980916826,
+                    "output": 150.195223390312,
+                    "datatable": false,
+                    "input_formula": "='BS schedules'!H24",
+                    "golden_formula": "='BS schedules'!H24",
+                    "output_formula": "='BS schedules'!H24"
+                },
+                {
+                    "cell": "IS,BS,CF!F111",
+                    "criterion": "value",
+                    "answer": 2740.55579645641,
+                    "output": 3075.48916893886,
+                    "datatable": false,
+                    "input_formula": "=SUM(F104:F110)",
+                    "golden_formula": "=SUM(F104:F110)",
+                    "output_formula": "=SUM(F104:F110)"
+                },
+                {
+                    "cell": "IS,BS,CF!F119",
+                    "criterion": "value",
+                    "answer": 1584.34154920912,
+                    "output": 1919.27492169157,
+                    "datatable": false,
+                    "input_formula": "=F117+F113+F111",
+                    "golden_formula": "=F117+F113+F111",
+                    "output_formula": "=F117+F113+F111"
+                },
+                {
+                    "cell": "IS,BS,CF!F121",
+                    "criterion": "value",
+                    "answer": 3306.66432381456,
+                    "output": 3641.597696297,
+                    "datatable": false,
+                    "input_formula": "=F119+F120",
+                    "golden_formula": "=F119+F120",
+                    "output_formula": "=F119+F120"
+                },
+                {
+                    "cell": "IS,BS,CF!G107",
+                    "criterion": "value",
+                    "answer": 96.7349284895563,
+                    "output": -397.412629313279,
+                    "datatable": false,
+                    "input_formula": "=-'BS schedules'!I15",
+                    "golden_formula": "=-'BS schedules'!I15",
+                    "output_formula": "=-'BS schedules'!I15"
+                },
+                {
+                    "cell": "IS,BS,CF!G108",
+                    "criterion": "value",
+                    "answer": 261.541132610471,
+                    "output": 319.917882685458,
+                    "datatable": false,
+                    "input_formula": "='BS schedules'!I24",
+                    "golden_formula": "='BS schedules'!I24",
+                    "output_formula": "='BS schedules'!I24"
+                },
+                {
+                    "cell": "IS,BS,CF!G111",
+                    "criterion": "value",
+                    "answer": 3885.42257031899,
+                    "output": 3449.65176259114,
+                    "datatable": false,
+                    "input_formula": "=SUM(G104:G110)",
+                    "golden_formula": "=SUM(G104:G110)",
+                    "output_formula": "=SUM(G104:G110)"
+                },
+                {
+                    "cell": "IS,BS,CF!G119",
+                    "criterion": "value",
+                    "answer": 2406.31407151325,
+                    "output": 1970.5432637854,
+                    "datatable": false,
+                    "input_formula": "=G117+G113+G111",
+                    "golden_formula": "=G117+G113+G111",
+                    "output_formula": "=G117+G113+G111"
+                },
+                {
+                    "cell": "IS,BS,CF!G120",
+                    "criterion": "value",
+                    "answer": 3306.66432381456,
+                    "output": 3641.597696297,
+                    "datatable": false,
+                    "input_formula": "=I63",
+                    "golden_formula": "=I63",
+                    "output_formula": "=I63"
+                },
+                {
+                    "cell": "IS,BS,CF!G121",
+                    "criterion": "value",
+                    "answer": 5712.97839532781,
+                    "output": 5612.1409600824,
+                    "datatable": false,
+                    "input_formula": "=G119+G120",
+                    "golden_formula": "=G119+G120",
+                    "output_formula": "=G119+G120"
+                },
+                {
+                    "cell": "IS,BS,CF!H107",
+                    "criterion": "value",
+                    "answer": -696.584054334126,
+                    "output": -437.153892244609,
+                    "datatable": false,
+                    "input_formula": "=-'BS schedules'!J15",
+                    "golden_formula": "=-'BS schedules'!J15",
+                    "output_formula": "=-'BS schedules'!J15"
+                },
+                {
+                    "cell": "IS,BS,CF!H108",
+                    "criterion": "value",
+                    "answer": 412.386330486847,
+                    "output": 351.909670954004,
+                    "datatable": false,
+                    "input_formula": "='BS schedules'!J24",
+                    "golden_formula": "='BS schedules'!J24",
+                    "output_formula": "='BS schedules'!J24"
+                },
+                {
+                    "cell": "IS,BS,CF!H111",
+                    "criterion": "value",
+                    "answer": 3242.07278638257,
+                    "output": 3441.02628893924,
+                    "datatable": false,
+                    "input_formula": "=SUM(H104:H110)",
+                    "golden_formula": "=SUM(H104:H110)",
+                    "output_formula": "=SUM(H104:H110)"
+                },
+                {
+                    "cell": "IS,BS,CF!H119",
+                    "criterion": "value",
+                    "answer": 1562.75449071348,
+                    "output": 1761.70799327015,
+                    "datatable": false,
+                    "input_formula": "=H117+H113+H111",
+                    "golden_formula": "=H117+H113+H111",
+                    "output_formula": "=H117+H113+H111"
+                },
+                {
+                    "cell": "IS,BS,CF!H120",
+                    "criterion": "value",
+                    "answer": 5712.97839532781,
+                    "output": 5612.1409600824,
+                    "datatable": false,
+                    "input_formula": "=J63",
+                    "golden_formula": "=J63",
+                    "output_formula": "=J63"
+                },
+                {
+                    "cell": "IS,BS,CF!H121",
+                    "criterion": "value",
+                    "answer": 7275.73288604128,
+                    "output": 7373.84895335255,
+                    "datatable": false,
+                    "input_formula": "=H119+H120",
+                    "golden_formula": "=H119+H120",
+                    "output_formula": "=H119+H120"
+                },
+                {
+                    "cell": "IS,BS,CF!I60",
+                    "criterion": "value",
+                    "answer": 4206.86524031661,
+                    "output": 3974.1262931328,
+                    "datatable": false,
+                    "input_formula": "='BS schedules'!H16",
+                    "golden_formula": "='BS schedules'!H16",
+                    "output_formula": "='BS schedules'!H16"
+                },
+                {
+                    "cell": "IS,BS,CF!I63",
+                    "criterion": "value",
+                    "answer": 3306.66432381456,
+                    "output": 3641.597696297,
+                    "datatable": false,
+                    "input_formula": "=F121",
+                    "golden_formula": "=F121",
+                    "output_formula": "=F121"
+                },
+                {
+                    "cell": "IS,BS,CF!I86",
+                    "criterion": "value",
+                    "answer": 3096.98440155595,
+                    "output": 3199.17882685458,
+                    "datatable": false,
+                    "input_formula": "='BS schedules'!H25",
+                    "golden_formula": "='BS schedules'!H25",
+                    "output_formula": "='BS schedules'!H25"
+                },
+                {
+                    "cell": "IS,BS,CF!I91",
+                    "criterion": "value",
+                    "answer": 5823.42440155595,
+                    "output": 5925.61882685458,
+                    "datatable": false,
+                    "input_formula": "=SUM(I85:I90)",
+                    "golden_formula": "=SUM(I85:I90)",
+                    "output_formula": "=SUM(I85:I90)"
+                },
+                {
+                    "cell": "IS,BS,CF!I92",
+                    "criterion": "value",
+                    "answer": 6231.87440155595,
+                    "output": 6334.06882685458,
+                    "datatable": false,
+                    "input_formula": "=I91+I82",
+                    "golden_formula": "=I91+I82",
+                    "output_formula": "=I91+I82"
+                },
+                {
+                    "cell": "IS,BS,CF!J60",
+                    "criterion": "value",
+                    "answer": 4110.13031182706,
+                    "output": 4371.53892244608,
+                    "datatable": false,
+                    "input_formula": "='BS schedules'!I16",
+                    "golden_formula": "='BS schedules'!I16",
+                    "output_formula": "='BS schedules'!I16"
+                },
+                {
+                    "cell": "IS,BS,CF!J63",
+                    "criterion": "value",
+                    "answer": 5712.97839532781,
+                    "output": 5612.1409600824,
+                    "datatable": false,
+                    "input_formula": "=G121",
+                    "golden_formula": "=G121",
+                    "output_formula": "=G121"
+                },
+                {
+                    "cell": "IS,BS,CF!J67",
+                    "criterion": "value",
+                    "answer": 15843.5916694097,
+                    "output": 16004.1628447833,
+                    "datatable": false,
+                    "input_formula": "=SUM(J60:J66)",
+                    "golden_formula": "=SUM(J60:J66)",
+                    "output_formula": "=SUM(J60:J66)"
+                },
+                {
+                    "cell": "IS,BS,CF!J86",
+                    "criterion": "value",
+                    "answer": 3358.52553416642,
+                    "output": 3519.09670954004,
+                    "datatable": false,
+                    "input_formula": "='BS schedules'!I25",
+                    "golden_formula": "='BS schedules'!I25",
+                    "output_formula": "='BS schedules'!I25"
+                },
+                {
+                    "cell": "IS,BS,CF!J91",
+                    "criterion": "value",
+                    "answer": 6084.96553416642,
+                    "output": 6245.53670954004,
+                    "datatable": false,
+                    "input_formula": "=SUM(J85:J90)",
+                    "golden_formula": "=SUM(J85:J90)",
+                    "output_formula": "=SUM(J85:J90)"
+                },
+                {
+                    "cell": "IS,BS,CF!J92",
+                    "criterion": "value",
+                    "answer": 6493.41553416642,
+                    "output": 6653.98670954004,
+                    "datatable": false,
+                    "input_formula": "=J91+J82",
+                    "golden_formula": "=J91+J82",
+                    "output_formula": "=J91+J82"
+                },
+                {
+                    "cell": "IS,BS,CF!K63",
+                    "criterion": "value",
+                    "answer": 7275.73288604128,
+                    "output": 7373.84895335255,
+                    "datatable": false,
+                    "input_formula": "=H121",
+                    "golden_formula": "=H121",
+                    "output_formula": "=H121"
+                },
+                {
+                    "cell": "IS,BS,CF!K86",
+                    "criterion": "value",
+                    "answer": 3770.91186465327,
+                    "output": 3871.00638049404,
+                    "datatable": false,
+                    "input_formula": "='BS schedules'!J25",
+                    "golden_formula": "='BS schedules'!J25",
+                    "output_formula": "='BS schedules'!J25"
+                },
+                {
+                    "cell": "IS,BS,CF!K91",
+                    "criterion": "value",
+                    "answer": 6497.35186465327,
+                    "output": 6597.44638049404,
+                    "datatable": false,
+                    "input_formula": "=SUM(K85:K90)",
+                    "golden_formula": "=SUM(K85:K90)",
+                    "output_formula": "=SUM(K85:K90)"
+                },
+                {
+                    "cell": "IS,BS,CF!K92",
+                    "criterion": "value",
+                    "answer": 6905.80186465327,
+                    "output": 7005.89638049404,
+                    "datatable": false,
+                    "input_formula": "=K91+K82",
+                    "golden_formula": "=K91+K82",
+                    "output_formula": "=K91+K82"
+                },
+                {
+                    "cell": "BS schedules!H15",
+                    "criterion": "value",
+                    "answer": 419.316446812137,
+                    "output": 186.57749962832,
+                    "datatable": false,
+                    "input_formula": "=H16-H14",
+                    "golden_formula": "=H16-H14",
+                    "output_formula": "=H16-H14"
+                },
+                {
+                    "cell": "BS schedules!H16",
+                    "criterion": "value",
+                    "answer": 4206.86524031661,
+                    "output": 3974.1262931328,
+                    "datatable": false,
+                    "input_formula": "=(H18*'IS,BS,CF'!I22)*-1",
+                    "golden_formula": "=(H18*'IS,BS,CF'!I22)*-1",
+                    "output_formula": "=(H18*'IS,BS,CF'!I22)*-1"
+                },
+                {
+                    "cell": "BS schedules!H18",
+                    "criterion": "value",
+                    "answer": 0.229023866624026,
+                    "output": 0.216353440890581,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AVERAGE(E18:G18)",
+                    "output_formula": "=G18"
+                },
+                {
+                    "cell": "BS schedules!H20",
+                    "criterion": "value",
+                    "answer": 79.4276380062593,
+                    "output": 77.1152853099057,
+                    "datatable": false,
+                    "input_formula": "=(AVERAGE(G16:H16)/'IS,BS,CF'!I22)*'IS,BS,CF'!$C$9*-1",
+                    "golden_formula": "=(AVERAGE(G16:H16)/'IS,BS,CF'!I22)*'IS,BS,CF'!$C$9*-1",
+                    "output_formula": "=(AVERAGE(G16:H16)/'IS,BS,CF'!I22)*'IS,BS,CF'!$C$9*-1"
+                },
+                {
+                    "cell": "BS schedules!H24",
+                    "criterion": "value",
+                    "answer": 48.0007980916826,
+                    "output": 150.195223390312,
+                    "datatable": false,
+                    "input_formula": "=H25-H23",
+                    "golden_formula": "=H25-H23",
+                    "output_formula": "=H25-H23"
+                },
+                {
+                    "cell": "BS schedules!H25",
+                    "criterion": "value",
+                    "answer": 3096.98440155595,
+                    "output": 3199.17882685458,
+                    "datatable": false,
+                    "input_formula": "=(H27*'IS,BS,CF'!I22)*-1",
+                    "golden_formula": "=(H27*'IS,BS,CF'!I22)*-1",
+                    "output_formula": "=(H27*'IS,BS,CF'!I22)*-1"
+                },
+                {
+                    "cell": "BS schedules!H27",
+                    "criterion": "value",
+                    "answer": 0.168601393674607,
+                    "output": 0.174164909758985,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AVERAGE(E27:G27)",
+                    "output_formula": "=G27"
+                },
+                {
+                    "cell": "BS schedules!H28",
+                    "criterion": "value",
+                    "answer": 61.0626019412547,
+                    "output": 62.0779436266537,
+                    "datatable": false,
+                    "input_formula": "=((G25+H25)/2/'IS,BS,CF'!I22)*'IS,BS,CF'!$C$9*-1",
+                    "golden_formula": "=((G25+H25)/2/'IS,BS,CF'!I22)*'IS,BS,CF'!$C$9*-1",
+                    "output_formula": "=((G25+H25)/2/'IS,BS,CF'!I22)*'IS,BS,CF'!$C$9*-1"
+                },
+                {
+                    "cell": "BS schedules!I14",
+                    "criterion": "value",
+                    "answer": 4206.86524031661,
+                    "output": 3974.1262931328,
+                    "datatable": false,
+                    "input_formula": "=H16",
+                    "golden_formula": "=H16",
+                    "output_formula": "=H16"
+                },
+                {
+                    "cell": "BS schedules!I15",
+                    "criterion": "value",
+                    "answer": -96.7349284895563,
+                    "output": 397.412629313279,
+                    "datatable": false,
+                    "input_formula": "=I16-I14",
+                    "golden_formula": "=I16-I14",
+                    "output_formula": "=I16-I14"
+                },
+                {
+                    "cell": "BS schedules!I16",
+                    "criterion": "value",
+                    "answer": 4110.13031182706,
+                    "output": 4371.53892244608,
+                    "datatable": false,
+                    "input_formula": "=(I18*'IS,BS,CF'!J22)*-1",
+                    "golden_formula": "=(I18*'IS,BS,CF'!J22)*-1",
+                    "output_formula": "=(I18*'IS,BS,CF'!J22)*-1"
+                },
+                {
+                    "cell": "BS schedules!I18",
+                    "criterion": "value",
+                    "answer": 0.203415971182727,
+                    "output": 0.216353440890581,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AVERAGE(F18:H18)",
+                    "output_formula": "=H18"
+                },
+                {
+                    "cell": "BS schedules!I23",
+                    "criterion": "value",
+                    "answer": 3096.98440155595,
+                    "output": 3199.17882685458,
+                    "datatable": false,
+                    "input_formula": "=H25",
+                    "golden_formula": "=H25",
+                    "output_formula": "=H25"
+                },
+                {
+                    "cell": "BS schedules!I24",
+                    "criterion": "value",
+                    "answer": 261.541132610471,
+                    "output": 319.917882685458,
+                    "datatable": false,
+                    "input_formula": "=I25-I23",
+                    "golden_formula": "=I25-I23",
+                    "output_formula": "=I25-I23"
+                },
+                {
+                    "cell": "BS schedules!I25",
+                    "criterion": "value",
+                    "answer": 3358.52553416642,
+                    "output": 3519.09670954004,
+                    "datatable": false,
+                    "input_formula": "=(I27*'IS,BS,CF'!J22)*-1",
+                    "golden_formula": "=(I27*'IS,BS,CF'!J22)*-1",
+                    "output_formula": "=(I27*'IS,BS,CF'!J22)*-1"
+                },
+                {
+                    "cell": "BS schedules!I27",
+                    "criterion": "value",
+                    "answer": 0.166218022652124,
+                    "output": 0.174164909758985,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AVERAGE(F27:H27)",
+                    "output_formula": "=H27"
+                },
+                {
+                    "cell": "BS schedules!I28",
+                    "criterion": "value",
+                    "answer": 58.3072930845723,
+                    "output": 60.6806378773917,
+                    "datatable": false,
+                    "input_formula": "=((H25+I25)/2/'IS,BS,CF'!J22)*'IS,BS,CF'!$C$9*-1",
+                    "golden_formula": "=((H25+I25)/2/'IS,BS,CF'!J22)*'IS,BS,CF'!$C$9*-1",
+                    "output_formula": "=((H25+I25)/2/'IS,BS,CF'!J22)*'IS,BS,CF'!$C$9*-1"
+                },
+                {
+                    "cell": "BS schedules!J14",
+                    "criterion": "value",
+                    "answer": 4110.13031182706,
+                    "output": 4371.53892244608,
+                    "datatable": false,
+                    "input_formula": "=I16",
+                    "golden_formula": "=I16",
+                    "output_formula": "=I16"
+                },
+                {
+                    "cell": "BS schedules!J15",
+                    "criterion": "value",
+                    "answer": 696.584054334126,
+                    "output": 437.153892244609,
+                    "datatable": false,
+                    "input_formula": "=J16-J14",
+                    "golden_formula": "=J16-J14",
+                    "output_formula": "=J16-J14"
+                },
+                {
+                    "cell": "BS schedules!J20",
+                    "criterion": "value",
+                    "answer": 73.2168166427374,
+                    "output": 75.3795056557412,
+                    "datatable": false,
+                    "input_formula": "=(AVERAGE(I16:J16)/'IS,BS,CF'!K22)*'IS,BS,CF'!$C$9*-1",
+                    "golden_formula": "=(AVERAGE(I16:J16)/'IS,BS,CF'!K22)*'IS,BS,CF'!$C$9*-1",
+                    "output_formula": "=(AVERAGE(I16:J16)/'IS,BS,CF'!K22)*'IS,BS,CF'!$C$9*-1"
+                },
+                {
+                    "cell": "BS schedules!J23",
+                    "criterion": "value",
+                    "answer": 3358.52553416642,
+                    "output": 3519.09670954004,
+                    "datatable": false,
+                    "input_formula": "=I25",
+                    "golden_formula": "=I25",
+                    "output_formula": "=I25"
+                },
+                {
+                    "cell": "BS schedules!J24",
+                    "criterion": "value",
+                    "answer": 412.386330486847,
+                    "output": 351.909670954004,
+                    "datatable": false,
+                    "input_formula": "=J25-J23",
+                    "golden_formula": "=J25-J23",
+                    "output_formula": "=J25-J23"
+                },
+                {
+                    "cell": "BS schedules!J25",
+                    "criterion": "value",
+                    "answer": 3770.91186465327,
+                    "output": 3871.00638049404,
+                    "datatable": false,
+                    "input_formula": "=(J27*'IS,BS,CF'!K22)*-1",
+                    "golden_formula": "=(J27*'IS,BS,CF'!K22)*-1",
+                    "output_formula": "=(J27*'IS,BS,CF'!K22)*-1"
+                },
+                {
+                    "cell": "BS schedules!J27",
+                    "criterion": "value",
+                    "answer": 0.169661442028572,
+                    "output": 0.174164909758985,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AVERAGE(G27:I27)",
+                    "output_formula": "=I27"
+                },
+                {
+                    "cell": "BS schedules!J28",
+                    "criterion": "value",
+                    "answer": 58.5402942011349,
+                    "output": 60.6806378773917,
+                    "datatable": false,
+                    "input_formula": "=((I25+J25)/2/'IS,BS,CF'!K22)*'IS,BS,CF'!$C$9*-1",
+                    "golden_formula": "=((I25+J25)/2/'IS,BS,CF'!K22)*'IS,BS,CF'!$C$9*-1",
+                    "output_formula": "=((I25+J25)/2/'IS,BS,CF'!K22)*'IS,BS,CF'!$C$9*-1"
+                },
+                {
+                    "cell": "Ratios!G5",
+                    "criterion": "value",
+                    "answer": 1.54976383549858,
+                    "output": 1.57955922955345,
+                    "datatable": false,
+                    "input_formula": "=('IS,BS,CF'!I67-'IS,BS,CF'!I60)/'IS,BS,CF'!I91",
+                    "golden_formula": "=('IS,BS,CF'!I67-'IS,BS,CF'!I60)/'IS,BS,CF'!I91",
+                    "output_formula": "=('IS,BS,CF'!I67-'IS,BS,CF'!I60)/'IS,BS,CF'!I91"
+                },
+                {
+                    "cell": "Ratios!H4",
+                    "criterion": "value",
+                    "answer": 2.6037274295885,
+                    "output": 2.56249600139841,
+                    "datatable": false,
+                    "input_formula": "='IS,BS,CF'!J67/'IS,BS,CF'!J91",
+                    "golden_formula": "='IS,BS,CF'!J67/'IS,BS,CF'!J91",
+                    "output_formula": "='IS,BS,CF'!J67/'IS,BS,CF'!J91"
+                },
+                {
+                    "cell": "Ratios!H5",
+                    "criterion": "value",
+                    "answer": 1.92827079984275,
+                    "output": 1.86254992378293,
+                    "datatable": false,
+                    "input_formula": "=('IS,BS,CF'!J67-'IS,BS,CF'!J60)/'IS,BS,CF'!J91",
+                    "golden_formula": "=('IS,BS,CF'!J67-'IS,BS,CF'!J60)/'IS,BS,CF'!J91",
+                    "output_formula": "=('IS,BS,CF'!J67-'IS,BS,CF'!J60)/'IS,BS,CF'!J91"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

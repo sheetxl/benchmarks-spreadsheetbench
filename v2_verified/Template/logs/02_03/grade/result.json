@@ -1,0 +1,83 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.8947,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 38,
+    "empty_total": 38,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "02_03",
+            "error_message": "Modification error at DebtWaterfall!C31: answer=538.6, output=-538.6",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.8947,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 38,
+            "empty_total": 38,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "DebtWaterfall!C31",
+                    "criterion": "value",
+                    "answer": 538.6,
+                    "output": -538.6,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-(C15+C16+C23+C24)",
+                    "output_formula": "=C15+C16+C23+C24"
+                },
+                {
+                    "cell": "DebtWaterfall!D31",
+                    "criterion": "value",
+                    "answer": 181.1308,
+                    "output": -181.1308,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-(D15+D16+D23+D24)",
+                    "output_formula": "=D15+D16+D23+D24"
+                },
+                {
+                    "cell": "DebtWaterfall!E31",
+                    "criterion": "value",
+                    "answer": 198.1208274,
+                    "output": -198.1208274,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-(E15+E16+E23+E24)",
+                    "output_formula": "=E15+E16+E23+E24"
+                },
+                {
+                    "cell": "DebtWaterfall!F31",
+                    "criterion": "value",
+                    "answer": 215.3742002247,
+                    "output": -215.3742002247,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-(F15+F16+F23+F24)",
+                    "output_formula": "=F15+F16+F23+F24"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

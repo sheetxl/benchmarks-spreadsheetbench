@@ -1,0 +1,53 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 19,
+    "empty_total": 19,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 245,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "02_02",
+            "error_message": "Regression error at IS,BS,CF!F95: answer=0, output=0.0100000000020373",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 19,
+            "empty_total": 19,
+            "nonempty_touched": 0,
+            "nonempty_total": 245,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "IS,BS,CF!F95",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 0.0100000000020373,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(ABS(F93-F68)<0.05,0,ROUND(F93-F68,2))",
+                    "output_formula": "=F68-F93"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

@@ -1,0 +1,73 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9811,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0881,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0881,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 14,
+    "nonempty_total": 159,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "05_07",
+            "error_message": "Modification error at Financial Overview!F16: answer=135.874, output=174.474",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9811,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0881,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 14,
+            "nonempty_total": 159,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Financial Overview!F16",
+                    "criterion": "value",
+                    "answer": 135.874,
+                    "output": 174.474,
+                    "datatable": false,
+                    "input_formula": "=F8+179.281",
+                    "golden_formula": "=F8-217.881",
+                    "output_formula": "=F8-179.281"
+                },
+                {
+                    "cell": "Financial Overview!F17",
+                    "criterion": "value",
+                    "answer": 0.384090684230612,
+                    "output": 0.493205749742053,
+                    "datatable": false,
+                    "input_formula": "=F16/F8",
+                    "golden_formula": "=F16/F8",
+                    "output_formula": "=F16/F8"
+                },
+                {
+                    "cell": "Financial Overview!F18",
+                    "criterion": "value",
+                    "answer": 0.67423904089876,
+                    "output": 0.865781403519219,
+                    "datatable": false,
+                    "input_formula": "=F16/F12",
+                    "golden_formula": "=F16/F12",
+                    "output_formula": "=F16/F12"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

@@ -1,12 +1,36 @@
 # SheetXL on SpreadsheetBench
 
-The complete results of SheetXL's run on [SpreadsheetBench](https://spreadsheetbench.github.io/) Verified-400: every output workbook, every prompt, every model turn and tool call, and the evaluator's result file.
-
-**388/400 = 97.00%** as the leaderboard grades it. **384/400 = 96.00%** under the benchmark's public evaluator, unmodified.
+The complete results of SheetXL's runs on [SpreadsheetBench](https://spreadsheetbench.github.io/): every output workbook, every prompt, every model turn and tool call, and the evaluator's results.
 
 Write-up: <https://www.sheetxl.com/benchmarks/spreadsheetbench>
 
-## The run
+| Benchmark | Model | Score | Folder |
+| --- | --- | --- | --- |
+| SpreadsheetBench 2 Verified, 247 tasks | Claude Opus 5.5 (`claude-opus-5-5`) | **178/247 = 72.06%**, $2.72 a task | [`v2_verified/`](v2_verified/) |
+| SpreadsheetBench Verified-400 | Claude Opus 5.5 (`claude-opus-5-5`) | **388/400 = 97.00%** | [`verified_400/`](verified_400/) |
+
+Both runs are Claude Code with SheetXL as the agent's spreadsheet engine.
+
+## SpreadsheetBench 2 Verified
+
+**178/247 = 72.06%** with Claude Opus 5.5, higher than every entry on the [leaderboard](https://spreadsheetbench.github.io/leaderboard/?dataset=v2-verified) (Fable 5.2, 173/247 = 70.04%), at $2.72 a task against its $16.42.
+
+**Same model, same agent, 19 more tasks.** The benchmark authors ran Opus 5.5 in Claude Code without SheetXL and passed 159. With SheetXL it passes 178.
+
+| Category | Tasks | SheetXL + Opus 5.5 | Opus 5.5, Claude Code (leaderboard) | Fable 5.2 (leaderboard) |
+| --- | --- | --- | --- | --- |
+| Debugging | 99 | 72 | 60 | 76 |
+| Financial Model | 67 | 47 | 48 | 49 |
+| Template | 81 | 59 | 51 | 48 |
+| **Overall** | **247** | **178 (72.06%)** | 159 (64.37%) | 173 (70.04%) |
+
+The run, the files and how to re-grade them: [`v2_verified/README.md`](v2_verified/README.md).
+
+## SpreadsheetBench Verified-400
+
+**388/400 = 97.00%** as the leaderboard grades it. **384/400 = 96.00%** under the benchmark's public evaluator, unmodified.
+
+### The run
 
 | | |
 | --- | --- |
@@ -22,7 +46,7 @@ Write-up: <https://www.sheetxl.com/benchmarks/spreadsheetbench>
 
 The logs are exactly as submitted to the benchmark's maintainers, unedited. Paths in them are that machine's.
 
-## What is here
+### What is here
 
 ```text
 verified_400/
@@ -39,7 +63,7 @@ verified_400/
 
 To check the score, run the benchmark's `evaluation/evaluation.py` over `verified_400/outputs/` and compare with `eval_single_sheetxl.json`.
 
-## Two numbers
+### Two numbers
 
 The public evaluator raises an exception on four tasks for every submission, because it cannot parse their `answer_position`:
 
@@ -54,7 +78,7 @@ With the position read correctly, our outputs pass all four. That is the differe
 
 These four tasks put the public evaluator's ceiling at 396/400. One more, 13284, cannot be passed by any output as shipped: its expected answer was computed from data that is not in the input.
 
-## Published results compared
+### Published results compared
 
 | Agent | Score | Published |
 | --- | --- | --- |
@@ -66,7 +90,7 @@ These four tasks put the public evaluator's ceiling at 396/400. One more, 13284,
 
 Thank you to each of them for publishing. If we have missed a published result, open an issue and we will add it.
 
-## Tokens and time
+### Tokens and time
 
 Per task, averaged over the 400 tasks, against GRID's published `results.json`:
 
@@ -80,7 +104,7 @@ Per task, averaged over the 400 tasks, against GRID's published `results.json`:
 
 Medians: 2,606 output tokens, 8 tool calls and 27 seconds for SheetXL; 7,262, 23 and 97 for GRID. The full run took 76 minutes at three tasks at a time and about $140 at list price.
 
-## The twelve misses
+### The twelve misses
 
 Five are ours:
 
@@ -106,6 +130,6 @@ In the other seven, the task and its expected answer point in different directio
 
 GRID's [task notes](https://github.com/GRID-is/spreadsheetbench-results) record 0 passes in 87 attempts on 44017, 0 in 86 on 45738 and 0 in 36 on 118-50, across every model it ran.
 
-## Every full run
+### Every full run
 
 This was the ninth full run of the 400 with this harness. The prompt and the skill changed between runs. All nine are listed with their scores, builds and prompt hashes in [verified_400/README.md](verified_400/README.md).

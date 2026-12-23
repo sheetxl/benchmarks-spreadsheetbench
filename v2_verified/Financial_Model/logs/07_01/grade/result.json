@@ -1,0 +1,194 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9791,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 38,
+    "empty_total": 38,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 583,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "07_01",
+            "error_message": "Regression error at Executive Summary!I33: answer=0, output=-3.29989393055286e-06",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9791,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 38,
+            "empty_total": 38,
+            "nonempty_touched": 0,
+            "nonempty_total": 583,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Executive Summary!I33",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": -3.29989393055286e-06,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=ROUND(I20+I27+SUM(I29:I32),0)",
+                    "output_formula": "=I20+I27+SUM(I29:I32)"
+                },
+                {
+                    "cell": "Executive Summary!J20",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": -3.29989393055286e-06,
+                    "datatable": false,
+                    "input_formula": "=I33",
+                    "golden_formula": "=I33",
+                    "output_formula": "=I33"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Executive Summary!F17",
+                    "criterion": "value",
+                    "answer": 2025,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!J4)",
+                    "output_formula": "='Cashflow (Quaterly)'!J2"
+                },
+                {
+                    "cell": "Executive Summary!G17",
+                    "criterion": "value",
+                    "answer": 2026,
+                    "output": 1,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!K4)",
+                    "output_formula": "='Cashflow (Quaterly)'!K2"
+                },
+                {
+                    "cell": "Executive Summary!H17",
+                    "criterion": "value",
+                    "answer": 2026,
+                    "output": 1,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!L4)",
+                    "output_formula": "='Cashflow (Quaterly)'!L2"
+                },
+                {
+                    "cell": "Executive Summary!I17",
+                    "criterion": "value",
+                    "answer": 2026,
+                    "output": 1,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!M4)",
+                    "output_formula": "='Cashflow (Quaterly)'!M2"
+                },
+                {
+                    "cell": "Executive Summary!J17",
+                    "criterion": "value",
+                    "answer": 2026,
+                    "output": 1,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!N4)",
+                    "output_formula": "='Cashflow (Quaterly)'!N2"
+                },
+                {
+                    "cell": "Executive Summary!K17",
+                    "criterion": "value",
+                    "answer": 2027,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!O4)",
+                    "output_formula": "='Cashflow (Quaterly)'!O2"
+                },
+                {
+                    "cell": "Executive Summary!L17",
+                    "criterion": "value",
+                    "answer": 2027,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!P4)",
+                    "output_formula": "='Cashflow (Quaterly)'!P2"
+                },
+                {
+                    "cell": "Executive Summary!M17",
+                    "criterion": "value",
+                    "answer": 2027,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!Q4)",
+                    "output_formula": "='Cashflow (Quaterly)'!Q2"
+                },
+                {
+                    "cell": "Executive Summary!N17",
+                    "criterion": "value",
+                    "answer": 2027,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!R4)",
+                    "output_formula": "='Cashflow (Quaterly)'!R2"
+                },
+                {
+                    "cell": "Executive Summary!O17",
+                    "criterion": "value",
+                    "answer": 2028,
+                    "output": 3,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!S4)",
+                    "output_formula": "='Cashflow (Quaterly)'!S2"
+                },
+                {
+                    "cell": "Executive Summary!P17",
+                    "criterion": "value",
+                    "answer": 2028,
+                    "output": 3,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!T4)",
+                    "output_formula": "='Cashflow (Quaterly)'!T2"
+                },
+                {
+                    "cell": "Executive Summary!Q17",
+                    "criterion": "value",
+                    "answer": 2028,
+                    "output": 3,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!U4)",
+                    "output_formula": "='Cashflow (Quaterly)'!U2"
+                },
+                {
+                    "cell": "Executive Summary!R17",
+                    "criterion": "value",
+                    "answer": 2028,
+                    "output": 3,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=YEAR('Cashflow (Quaterly)'!V4)",
+                    "output_formula": "='Cashflow (Quaterly)'!V2"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

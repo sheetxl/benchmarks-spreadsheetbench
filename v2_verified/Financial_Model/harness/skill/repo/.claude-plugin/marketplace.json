@@ -1,0 +1,17 @@
+{
+  "name": "sheetxl",
+  "description": "SheetXL — an Excel-grade spreadsheet built for agents and developers.",
+  "owner": {
+    "name": "SheetXL",
+    "url": "https://www.sheetxl.com"
+  },
+  "plugins": [
+    {
+      "name": "sheetxl",
+      "description": "Read, query, build and check .xlsx, .sxl and .csv workbooks through the SheetXL MCP server, with the sheetxl and build-spreadsheet-app skills.",
+      "source": "./plugins/sheetxl",
+      "version": "{{version}}",
+      "keywords": ["spreadsheet", "xlsx", "excel", "csv", "formulas", "mcp", "sheetxl"]
+    }
+  ]
+}

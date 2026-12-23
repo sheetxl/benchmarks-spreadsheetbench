@@ -1,0 +1,93 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9107,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 46,
+    "empty_total": 46,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 10,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "04_02",
+            "error_message": "Modification error at Ratio_Analysis!K41: answer=16.4580354731418, output=15.1756725645968",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9107,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 46,
+            "empty_total": 46,
+            "nonempty_touched": 0,
+            "nonempty_total": 10,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Ratio_Analysis!K41",
+                    "criterion": "value",
+                    "answer": 16.4580354731418,
+                    "output": 15.1756725645968,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!K17",
+                    "output_formula": "=+((K34*Financials!K61)+Financials!K101+Financials!K90+Financials!K95-Financials!K73-Financials!K74)/Financials!K17"
+                },
+                {
+                    "cell": "Ratio_Analysis!L41",
+                    "criterion": "value",
+                    "answer": 16.3235877044873,
+                    "output": 14.9111689051238,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!L17",
+                    "output_formula": "=+((L34*Financials!L61)+Financials!L101+Financials!L90+Financials!L95-Financials!L73-Financials!L74)/Financials!L17"
+                },
+                {
+                    "cell": "Ratio_Analysis!M41",
+                    "criterion": "value",
+                    "answer": 15.9805107849239,
+                    "output": 14.3532254472135,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!M17",
+                    "output_formula": "=+((M34*Financials!M61)+Financials!M101+Financials!M90+Financials!M95-Financials!M73-Financials!M74)/Financials!M17"
+                },
+                {
+                    "cell": "Ratio_Analysis!N41",
+                    "criterion": "value",
+                    "answer": 15.7517454342128,
+                    "output": 13.9707597572156,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!N17",
+                    "output_formula": "=+((N34*Financials!N61)+Financials!N101+Financials!N90+Financials!N95-Financials!N73-Financials!N74)/Financials!N17"
+                },
+                {
+                    "cell": "Ratio_Analysis!O41",
+                    "criterion": "value",
+                    "answer": 15.4551458252721,
+                    "output": 13.5606819305145,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!O17",
+                    "output_formula": "=+((O34*Financials!O61)+Financials!O101+Financials!O90+Financials!O95-Financials!O73-Financials!O74)/Financials!O17"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

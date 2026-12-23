@@ -1,0 +1,1473 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.6082,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.1589,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.1589,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 58,
+    "nonempty_total": 365,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "04_07",
+            "error_message": "Modification error at Income Statement!J26: answer=-161.996818046479, output=-158.887978370143",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.6082,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.1589,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 58,
+            "nonempty_total": 365,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Income Statement!J26",
+                    "criterion": "value",
+                    "answer": -161.996818046479,
+                    "output": -158.887978370143,
+                    "datatable": false,
+                    "input_formula": "=-'PP&E, Debt, NWC'!D73",
+                    "golden_formula": "=-'PP&E, Debt, NWC'!D73",
+                    "output_formula": "=-'PP&E, Debt, NWC'!D73"
+                },
+                {
+                    "cell": "Income Statement!J28",
+                    "criterion": "value",
+                    "answer": 16.5981708761683,
+                    "output": 19.7070105525036,
+                    "datatable": false,
+                    "input_formula": "=SUM(J25:J27)",
+                    "golden_formula": "=SUM(J25:J27)",
+                    "output_formula": "=SUM(J25:J27)"
+                },
+                {
+                    "cell": "Income Statement!J35",
+                    "criterion": "value",
+                    "answer": 16.5981708761683,
+                    "output": 19.7070105525036,
+                    "datatable": false,
+                    "input_formula": "=SUM(J28:J34)",
+                    "golden_formula": "=SUM(J28:J34)",
+                    "output_formula": "=SUM(J28:J34)"
+                },
+                {
+                    "cell": "Income Statement!J36",
+                    "criterion": "value",
+                    "answer": -3.48561588399534,
+                    "output": -4.13847221602576,
+                    "datatable": false,
+                    "input_formula": "=(-J57*J35)",
+                    "golden_formula": "=(-J57*J35)",
+                    "output_formula": "=(-J57*J35)"
+                },
+                {
+                    "cell": "Income Statement!J37",
+                    "criterion": "value",
+                    "answer": 13.112554992173,
+                    "output": 15.5685383364778,
+                    "datatable": false,
+                    "input_formula": "=SUM(J35:J36)",
+                    "golden_formula": "=SUM(J35:J36)",
+                    "output_formula": "=SUM(J35:J36)"
+                },
+                {
+                    "cell": "Income Statement!J39",
+                    "criterion": "value",
+                    "answer": 12.663554992173,
+                    "output": 15.1195383364778,
+                    "datatable": false,
+                    "input_formula": "=SUM(J37:J38)",
+                    "golden_formula": "=SUM(J37:J38)",
+                    "output_formula": "=SUM(J37:J38)"
+                },
+                {
+                    "cell": "Balance Sheet!J14",
+                    "criterion": "value",
+                    "answer": 876.293094934137,
+                    "output": 778.946841477952,
+                    "datatable": false,
+                    "input_formula": "=IF('Cash Flow Statement'!D43>0,'Cash Flow Statement'!D43,0)",
+                    "golden_formula": "=IF('Cash Flow Statement'!D43>0,'Cash Flow Statement'!D43,0)",
+                    "output_formula": "=IF('Cash Flow Statement'!D43>0,'Cash Flow Statement'!D43,0)"
+                },
+                {
+                    "cell": "Balance Sheet!J20",
+                    "criterion": "value",
+                    "answer": 1119.61242892667,
+                    "output": 1022.26617547048,
+                    "datatable": false,
+                    "input_formula": "=SUM(J14:J19)",
+                    "golden_formula": "=SUM(J14:J19)",
+                    "output_formula": "=SUM(J14:J19)"
+                },
+                {
+                    "cell": "Balance Sheet!J27",
+                    "criterion": "value",
+                    "answer": 2564.41025902699,
+                    "output": 2467.06400557081,
+                    "datatable": false,
+                    "input_formula": "=SUM(J20,SUM(J22:J26))",
+                    "golden_formula": "=SUM(J20,SUM(J22:J26))",
+                    "output_formula": "=SUM(J20,SUM(J22:J26))"
+                },
+                {
+                    "cell": "Balance Sheet!J41",
+                    "criterion": "value",
+                    "answer": 250.654211891596,
+                    "output": 150.851975091106,
+                    "datatable": false,
+                    "input_formula": "='PP&E, Debt, NWC'!L41",
+                    "golden_formula": "='PP&E, Debt, NWC'!L41",
+                    "output_formula": "='PP&E, Debt, NWC'!L41"
+                },
+                {
+                    "cell": "Balance Sheet!J46",
+                    "criterion": "value",
+                    "answer": 1816.85770403482,
+                    "output": 1717.05546723433,
+                    "datatable": false,
+                    "input_formula": "=J36+SUM(J38:J45)",
+                    "golden_formula": "=J36+SUM(J38:J45)",
+                    "output_formula": "=J36+SUM(J38:J45)"
+                },
+                {
+                    "cell": "Balance Sheet!J59",
+                    "criterion": "value",
+                    "answer": 2564.41025902699,
+                    "output": 2467.06400557081,
+                    "datatable": false,
+                    "input_formula": "=J46+J58",
+                    "golden_formula": "=J46+J58",
+                    "output_formula": "=J46+J58"
+                },
+                {
+                    "cell": "Cash Flow Statement!D14",
+                    "criterion": "value",
+                    "answer": 13.112554992173,
+                    "output": 15.5685383364778,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!J37",
+                    "golden_formula": "='Income Statement'!J37",
+                    "output_formula": "='Income Statement'!J37"
+                },
+                {
+                    "cell": "Cash Flow Statement!D22",
+                    "criterion": "value",
+                    "answer": 96.7103558246146,
+                    "output": 99.1663391689195,
+                    "datatable": false,
+                    "input_formula": "=SUM(D14:D21)",
+                    "golden_formula": "=SUM(D14:D21)",
+                    "output_formula": "=SUM(D14:D21)"
+                },
+                {
+                    "cell": "Cash Flow Statement!D31",
+                    "criterion": "value",
+                    "answer": -150.693628932704,
+                    "output": -250.495865733194,
+                    "datatable": false,
+                    "input_formula": "=-'PP&E, Debt, NWC'!L40",
+                    "golden_formula": "=-'PP&E, Debt, NWC'!L40",
+                    "output_formula": "=-'PP&E, Debt, NWC'!L40"
+                },
+                {
+                    "cell": "Cash Flow Statement!D37",
+                    "criterion": "value",
+                    "answer": 484.007857509767,
+                    "output": 384.205620709277,
+                    "datatable": false,
+                    "input_formula": "=SUM(D28:D36)",
+                    "golden_formula": "=SUM(D28:D36)",
+                    "output_formula": "=SUM(D28:D36)"
+                },
+                {
+                    "cell": "Cash Flow Statement!D39",
+                    "criterion": "value",
+                    "answer": 530.817094934137,
+                    "output": 433.470841477952,
+                    "datatable": false,
+                    "input_formula": "=D22+D25+D37",
+                    "golden_formula": "=D22+D25+D37",
+                    "output_formula": "=D22+D25+D37"
+                },
+                {
+                    "cell": "Cash Flow Statement!D42",
+                    "criterion": "value",
+                    "answer": 530.817094934137,
+                    "output": 433.470841477952,
+                    "datatable": false,
+                    "input_formula": "=D39",
+                    "golden_formula": "=D39",
+                    "output_formula": "=D39"
+                },
+                {
+                    "cell": "Cash Flow Statement!D43",
+                    "criterion": "value",
+                    "answer": 876.293094934137,
+                    "output": 778.946841477952,
+                    "datatable": false,
+                    "input_formula": "=SUM(D41:D42)",
+                    "golden_formula": "=SUM(D41:D42)",
+                    "output_formula": "=SUM(D41:D42)"
+                },
+                {
+                    "cell": "Cash Flow Statement!E14",
+                    "criterion": "value",
+                    "answer": 64.2376821998943,
+                    "output": 69.5237301579141,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!K37",
+                    "golden_formula": "='Income Statement'!K37",
+                    "output_formula": "='Income Statement'!K37"
+                },
+                {
+                    "cell": "Cash Flow Statement!E22",
+                    "criterion": "value",
+                    "answer": 126.485210541438,
+                    "output": 131.771258499458,
+                    "datatable": false,
+                    "input_formula": "=SUM(E14:E21)",
+                    "golden_formula": "=SUM(E14:E21)",
+                    "output_formula": "=SUM(E14:E21)"
+                },
+                {
+                    "cell": "Cash Flow Statement!E31",
+                    "criterion": "value",
+                    "answer": -135.650671906838,
+                    "output": -150.851975091106,
+                    "datatable": false,
+                    "input_formula": "=-'PP&E, Debt, NWC'!M40",
+                    "golden_formula": "=-'PP&E, Debt, NWC'!M40",
+                    "output_formula": "=-'PP&E, Debt, NWC'!M40"
+                },
+                {
+                    "cell": "Cash Flow Statement!E37",
+                    "criterion": "value",
+                    "answer": -154.284807988515,
+                    "output": -169.486111172784,
+                    "datatable": false,
+                    "input_formula": "=SUM(E28:E36)",
+                    "golden_formula": "=SUM(E28:E36)",
+                    "output_formula": "=SUM(E28:E36)"
+                },
+                {
+                    "cell": "Cash Flow Statement!E39",
+                    "criterion": "value",
+                    "answer": -80.1957717673347,
+                    "output": -90.1110269935836,
+                    "datatable": false,
+                    "input_formula": "=E22+E25+E37",
+                    "golden_formula": "=E22+E25+E37",
+                    "output_formula": "=E22+E25+E37"
+                },
+                {
+                    "cell": "Cash Flow Statement!E41",
+                    "criterion": "value",
+                    "answer": 876.293094934137,
+                    "output": 778.946841477952,
+                    "datatable": false,
+                    "input_formula": "=D43",
+                    "golden_formula": "=D43",
+                    "output_formula": "=D43"
+                },
+                {
+                    "cell": "Cash Flow Statement!E42",
+                    "criterion": "value",
+                    "answer": -80.1957717673347,
+                    "output": -90.1110269935836,
+                    "datatable": false,
+                    "input_formula": "=E39",
+                    "golden_formula": "=E39",
+                    "output_formula": "=E39"
+                },
+                {
+                    "cell": "Cash Flow Statement!E43",
+                    "criterion": "value",
+                    "answer": 796.097323166802,
+                    "output": 688.835814484368,
+                    "datatable": false,
+                    "input_formula": "=SUM(E41:E42)",
+                    "golden_formula": "=SUM(E41:E42)",
+                    "output_formula": "=SUM(E41:E42)"
+                },
+                {
+                    "cell": "Cash Flow Statement!F14",
+                    "criterion": "value",
+                    "answer": 79.6774848402181,
+                    "output": 82.507549453933,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!L37",
+                    "golden_formula": "='Income Statement'!L37",
+                    "output_formula": "='Income Statement'!L37"
+                },
+                {
+                    "cell": "Cash Flow Statement!F22",
+                    "criterion": "value",
+                    "answer": 145.426649803209,
+                    "output": 148.256714416924,
+                    "datatable": false,
+                    "input_formula": "=SUM(F14:F21)",
+                    "golden_formula": "=SUM(F14:F21)",
+                    "output_formula": "=SUM(F14:F21)"
+                },
+                {
+                    "cell": "Cash Flow Statement!F31",
+                    "criterion": "value",
+                    "answer": -115.003539984759,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=-'PP&E, Debt, NWC'!N40",
+                    "golden_formula": "=-'PP&E, Debt, NWC'!N40",
+                    "output_formula": "=-'PP&E, Debt, NWC'!N40"
+                },
+                {
+                    "cell": "Cash Flow Statement!F37",
+                    "criterion": "value",
+                    "answer": -133.165682361795,
+                    "output": -18.1621423770361,
+                    "datatable": false,
+                    "input_formula": "=SUM(F28:F36)",
+                    "golden_formula": "=SUM(F28:F36)",
+                    "output_formula": "=SUM(F28:F36)"
+                },
+                {
+                    "cell": "Cash Flow Statement!F39",
+                    "criterion": "value",
+                    "answer": -43.0169964664571,
+                    "output": 74.8166081320165,
+                    "datatable": false,
+                    "input_formula": "=F22+F25+F37",
+                    "golden_formula": "=F22+F25+F37",
+                    "output_formula": "=F22+F25+F37"
+                },
+                {
+                    "cell": "Cash Flow Statement!F41",
+                    "criterion": "value",
+                    "answer": 796.097323166802,
+                    "output": 688.835814484368,
+                    "datatable": false,
+                    "input_formula": "=E43",
+                    "golden_formula": "=E43",
+                    "output_formula": "=E43"
+                },
+                {
+                    "cell": "Cash Flow Statement!F42",
+                    "criterion": "value",
+                    "answer": -43.0169964664571,
+                    "output": 74.8166081320165,
+                    "datatable": false,
+                    "input_formula": "=F39",
+                    "golden_formula": "=F39",
+                    "output_formula": "=F39"
+                },
+                {
+                    "cell": "Cash Flow Statement!F43",
+                    "criterion": "value",
+                    "answer": 753.080326700345,
+                    "output": 763.652422616384,
+                    "datatable": false,
+                    "input_formula": "=SUM(F41:F42)",
+                    "golden_formula": "=SUM(F41:F42)",
+                    "output_formula": "=SUM(F41:F42)"
+                },
+                {
+                    "cell": "Cash Flow Statement!G41",
+                    "criterion": "value",
+                    "answer": 753.080326700345,
+                    "output": 763.652422616384,
+                    "datatable": false,
+                    "input_formula": "=F43",
+                    "golden_formula": "=F43",
+                    "output_formula": "=F43"
+                },
+                {
+                    "cell": "Cash Flow Statement!G43",
+                    "criterion": "value",
+                    "answer": 839.580852933068,
+                    "output": 850.152948849108,
+                    "datatable": false,
+                    "input_formula": "=SUM(G41:G42)",
+                    "golden_formula": "=SUM(G41:G42)",
+                    "output_formula": "=SUM(G41:G42)"
+                },
+                {
+                    "cell": "Cash Flow Statement!H41",
+                    "criterion": "value",
+                    "answer": 839.580852933068,
+                    "output": 850.152948849108,
+                    "datatable": false,
+                    "input_formula": "=G43",
+                    "golden_formula": "=G43",
+                    "output_formula": "=G43"
+                },
+                {
+                    "cell": "Cash Flow Statement!H43",
+                    "criterion": "value",
+                    "answer": 939.264247852923,
+                    "output": 949.836343768963,
+                    "datatable": false,
+                    "input_formula": "=SUM(H41:H42)",
+                    "golden_formula": "=SUM(H41:H42)",
+                    "output_formula": "=SUM(H41:H42)"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!D71",
+                    "criterion": "value",
+                    "answer": 250.654211891596,
+                    "output": 150.851975091106,
+                    "datatable": false,
+                    "input_formula": "=L58",
+                    "golden_formula": "=L58",
+                    "output_formula": "=L58"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!D72",
+                    "criterion": "value",
+                    "answer": 1268.92602097392,
+                    "output": 1368.72825777441,
+                    "datatable": false,
+                    "input_formula": "=D60+L60",
+                    "golden_formula": "=D60+L60",
+                    "output_formula": "=D60+L60"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!D73",
+                    "criterion": "value",
+                    "answer": 161.996818046479,
+                    "output": 158.887978370143,
+                    "datatable": false,
+                    "input_formula": "=D61+L61",
+                    "golden_formula": "=D61+L61",
+                    "output_formula": "=D61+L61"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!E71",
+                    "criterion": "value",
+                    "answer": 115.003539984759,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=M58",
+                    "golden_formula": "=M58",
+                    "output_formula": "=M58"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!E72",
+                    "criterion": "value",
+                    "answer": 155.417053067435,
+                    "output": 170.618356251703,
+                    "datatable": false,
+                    "input_formula": "=E60+M60",
+                    "golden_formula": "=E60+M60",
+                    "output_formula": "=E60+M60"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!E73",
+                    "criterion": "value",
+                    "answer": 106.211216596761,
+                    "output": 99.5200166499008,
+                    "datatable": false,
+                    "input_formula": "=E61+M61",
+                    "golden_formula": "=E61+M61",
+                    "output_formula": "=E61+M61"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!F72",
+                    "criterion": "value",
+                    "answer": 134.473425427947,
+                    "output": 19.4698854431878,
+                    "datatable": false,
+                    "input_formula": "=F60+N60",
+                    "golden_formula": "=F60+N60",
+                    "output_formula": "=F60+N60"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!F73",
+                    "criterion": "value",
+                    "answer": 96.9810232319508,
+                    "output": 93.3986629614256,
+                    "datatable": false,
+                    "input_formula": "=F61+N61",
+                    "golden_formula": "=F61+N61",
+                    "output_formula": "=F61+N61"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!I88",
+                    "criterion": "value",
+                    "answer": 1119.61242892667,
+                    "output": 1022.26617547048,
+                    "datatable": false,
+                    "input_formula": "='Balance Sheet'!J20",
+                    "golden_formula": "='Balance Sheet'!J20",
+                    "output_formula": "='Balance Sheet'!J20"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!I90",
+                    "criterion": "value",
+                    "answer": 909.281582401616,
+                    "output": 811.935328945431,
+                    "datatable": false,
+                    "input_formula": "=I88-I89",
+                    "golden_formula": "=I88-I89",
+                    "output_formula": "=I88-I89"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!I91",
+                    "criterion": "value",
+                    "answer": 568.197582401616,
+                    "output": 470.851328945431,
+                    "datatable": false,
+                    "input_formula": "=I90-H90",
+                    "golden_formula": "=I90-H90",
+                    "output_formula": "=I90-H90"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!J88",
+                    "criterion": "value",
+                    "answer": 1049.15297385896,
+                    "output": 941.891465176525,
+                    "datatable": false,
+                    "input_formula": "='Balance Sheet'!K20",
+                    "golden_formula": "='Balance Sheet'!K20",
+                    "output_formula": "='Balance Sheet'!K20"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!J90",
+                    "criterion": "value",
+                    "answer": 828.305585007656,
+                    "output": 721.044076325222,
+                    "datatable": false,
+                    "input_formula": "=J88-J89",
+                    "golden_formula": "=J88-J89",
+                    "output_formula": "=J88-J89"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!J91",
+                    "criterion": "value",
+                    "answer": -80.9759973939608,
+                    "output": -90.8912526202096,
+                    "datatable": false,
+                    "input_formula": "=J90-I90",
+                    "golden_formula": "=J90-I90",
+                    "output_formula": "=J90-I90"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!K88",
+                    "criterion": "value",
+                    "answer": 1017.38142318057,
+                    "output": 1027.95351909661,
+                    "datatable": false,
+                    "input_formula": "='Balance Sheet'!L20",
+                    "golden_formula": "='Balance Sheet'!L20",
+                    "output_formula": "='Balance Sheet'!L20"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!K90",
+                    "criterion": "value",
+                    "answer": 784.387427942446,
+                    "output": 794.959523858485,
+                    "datatable": false,
+                    "input_formula": "=K88-K89",
+                    "golden_formula": "=K88-K89",
+                    "output_formula": "=K88-K89"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!K91",
+                    "criterion": "value",
+                    "answer": -43.91815706521,
+                    "output": 73.9154475332634,
+                    "datatable": false,
+                    "input_formula": "=K90-J90",
+                    "golden_formula": "=K90-J90",
+                    "output_formula": "=K90-J90"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!L40",
+                    "criterion": "value",
+                    "answer": 150.693628932704,
+                    "output": 250.495865733194,
+                    "datatable": false,
+                    "input_formula": "=-'LBO Analysis'!E33",
+                    "golden_formula": "=-'LBO Analysis'!E33",
+                    "output_formula": "=-'LBO Analysis'!E33"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!L41",
+                    "criterion": "value",
+                    "answer": 250.654211891596,
+                    "output": 150.851975091106,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!E34",
+                    "golden_formula": "='LBO Analysis'!E34",
+                    "output_formula": "='LBO Analysis'!E34"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!L42",
+                    "criterion": "value",
+                    "answer": 20.3098639421002,
+                    "output": 17.2010242657649,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!E42",
+                    "golden_formula": "='LBO Analysis'!E42",
+                    "output_formula": "='LBO Analysis'!E42"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!L58",
+                    "criterion": "value",
+                    "answer": 250.654211891596,
+                    "output": 150.851975091106,
+                    "datatable": false,
+                    "input_formula": "=L41",
+                    "golden_formula": "=L41",
+                    "output_formula": "=L41"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!L60",
+                    "criterion": "value",
+                    "answer": 170.761020973919,
+                    "output": 270.563257774409,
+                    "datatable": false,
+                    "input_formula": "=L31+L40",
+                    "golden_formula": "=L31+L40",
+                    "output_formula": "=L31+L40"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!L61",
+                    "criterion": "value",
+                    "answer": 116.574815846479,
+                    "output": 113.465976170143,
+                    "datatable": false,
+                    "input_formula": "=L33+L42",
+                    "golden_formula": "=L33+L42",
+                    "output_formula": "=L33+L42"
+                },
+                {
+                    "cell": "PP&E, Debt, NWC!L90",
+                    "criterion": "value",
+                    "answer": 869.850800249695,
+                    "output": 880.422896165734,
+                    "datatable": false,
+                    "input_formula": "=L88-L89",
+                    "golden_formula": "=L88-L89",
+                    "output_formula": "=L88-L89"
+                },
+                {
+                    "cell": "Line Item Metrics!I13",
+                    "criterion": "value",
+                    "answer": 96.7103558246146,
+                    "output": 99.1663391689195,
+                    "datatable": false,
+                    "input_formula": "='Cash Flow Statement'!D22",
+                    "golden_formula": "='Cash Flow Statement'!D22",
+                    "output_formula": "='Cash Flow Statement'!D22"
+                },
+                {
+                    "cell": "Line Item Metrics!I14",
+                    "criterion": "value",
+                    "answer": 13.112554992173,
+                    "output": 15.5685383364778,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!J37",
+                    "golden_formula": "='Income Statement'!J37",
+                    "output_formula": "='Income Statement'!J37"
+                },
+                {
+                    "cell": "Line Item Metrics!I20",
+                    "criterion": "value",
+                    "answer": 13.112554992173,
+                    "output": 15.5685383364778,
+                    "datatable": false,
+                    "input_formula": "='Income Statement'!J37",
+                    "golden_formula": "='Income Statement'!J37",
+                    "output_formula": "='Income Statement'!J37"
+                },
+                {
+                    "cell": "Line Item Metrics!I23",
+                    "criterion": "value",
+                    "answer": 0.00998619963808181,
+                    "output": 0.0118566161967671,
+                    "datatable": false,
+                    "input_formula": "=I14/I12",
+                    "golden_formula": "=I14/I12",
+                    "output_formula": "=I14/I12"
+                },
+                {
+                    "cell": "Line Item Metrics!I24",
+                    "criterion": "value",
+                    "answer": 0.00568397583026185,
+                    "output": 0.00689404004421773,
+                    "datatable": false,
+                    "input_formula": "=I14/AVERAGE('Balance Sheet'!I27:J27)",
+                    "golden_formula": "=I14/AVERAGE('Balance Sheet'!I27:J27)",
+                    "output_formula": "=I14/AVERAGE('Balance Sheet'!I27:J27)"
+                },
+                {
+                    "cell": "Line Item Metrics!I27",
+                    "criterion": "value",
+                    "answer": 2.0980638022805,
+                    "output": 1.95812533333057,
+                    "datatable": false,
+                    "input_formula": "=('Balance Sheet'!J31+'Balance Sheet'!J32+'Balance Sheet'!J38+'Balance Sheet'!J39+'Balance Sheet'!J40+'Balance Sheet'!J41)/'Balance Sheet'!J58",
+                    "golden_formula": "=('Balance Sheet'!J31+'Balance Sheet'!J32+'Balance Sheet'!J38+'Balance Sheet'!J39+'Balance Sheet'!J40+'Balance Sheet'!J41)/'Balance Sheet'!J58",
+                    "output_formula": "=('Balance Sheet'!J31+'Balance Sheet'!J32+'Balance Sheet'!J38+'Balance Sheet'!J39+'Balance Sheet'!J40+'Balance Sheet'!J41)/'Balance Sheet'!J58"
+                },
+                {
+                    "cell": "Line Item Metrics!I29",
+                    "criterion": "value",
+                    "answer": 1.0976257326799,
+                    "output": 1.11910213676362,
+                    "datatable": false,
+                    "input_formula": "=I28/-'Income Statement'!J26",
+                    "golden_formula": "=I28/-'Income Statement'!J26",
+                    "output_formula": "=I28/-'Income Statement'!J26"
+                },
+                {
+                    "cell": "LBO Analysis!E8",
+                    "criterion": "value",
+                    "answer": 116.574815846479,
+                    "output": 113.465976170143,
+                    "datatable": false,
+                    "input_formula": "=E41+E42",
+                    "golden_formula": "=E41+E42",
+                    "output_formula": "=E41+E42"
+                },
+                {
+                    "cell": "LBO Analysis!E9",
+                    "criterion": "value",
+                    "answer": 13.397719647804,
+                    "output": 14.0778855839385,
+                    "datatable": false,
+                    "input_formula": "=(E7-E8)*'Sources & Uses'!$I15",
+                    "golden_formula": "=(E7-E8)*'Sources & Uses'!$I15",
+                    "output_formula": "=(E7-E8)*'Sources & Uses'!$I15"
+                },
+                {
+                    "cell": "LBO Analysis!E10",
+                    "criterion": "value",
+                    "answer": 47.8393406057959,
+                    "output": 50.2680143459968,
+                    "datatable": false,
+                    "input_formula": "=E7-E8-E9",
+                    "golden_formula": "=E7-E8-E9",
+                    "output_formula": "=E7-E8-E9"
+                },
+                {
+                    "cell": "LBO Analysis!E21",
+                    "criterion": "value",
+                    "answer": -49.901118400245,
+                    "output": 49.901118400245,
+                    "datatable": false,
+                    "input_formula": "=DCF!C18",
+                    "golden_formula": "=-DCF!C18",
+                    "output_formula": "=DCF!C18"
+                },
+                {
+                    "cell": "LBO Analysis!E23",
+                    "criterion": "value",
+                    "answer": 170.761020973919,
+                    "output": 270.563257774409,
+                    "datatable": false,
+                    "input_formula": "=E18*(1-E19)+SUM(E20:E22)",
+                    "golden_formula": "=E18*(1-E19)+SUM(E20:E22)",
+                    "output_formula": "=E18*(1-E19)+SUM(E20:E22)"
+                },
+                {
+                    "cell": "LBO Analysis!E30",
+                    "criterion": "value",
+                    "answer": 150.693628932704,
+                    "output": 250.495865733194,
+                    "datatable": false,
+                    "input_formula": "=E23+E28",
+                    "golden_formula": "=E23+E28",
+                    "output_formula": "=E23+E28"
+                },
+                {
+                    "cell": "LBO Analysis!E33",
+                    "criterion": "value",
+                    "answer": -150.693628932704,
+                    "output": -250.495865733194,
+                    "datatable": false,
+                    "input_formula": "=-MIN(E30,E32)",
+                    "golden_formula": "=-MIN(E30,E32)",
+                    "output_formula": "=-MIN(E30,E32)"
+                },
+                {
+                    "cell": "LBO Analysis!E34",
+                    "criterion": "value",
+                    "answer": 250.654211891596,
+                    "output": 150.851975091106,
+                    "datatable": false,
+                    "input_formula": "=SUM(E32:E33)",
+                    "golden_formula": "=SUM(E32:E33)",
+                    "output_formula": "=SUM(E32:E33)"
+                },
+                {
+                    "cell": "LBO Analysis!E42",
+                    "criterion": "value",
+                    "answer": 20.3098639421002,
+                    "output": 17.2010242657649,
+                    "datatable": false,
+                    "input_formula": "=AVERAGE(E32,E34)*$D42",
+                    "golden_formula": "=AVERAGE(E32,E34)*$D42",
+                    "output_formula": "=AVERAGE(E32,E34)*$D42"
+                },
+                {
+                    "cell": "LBO Analysis!E48",
+                    "criterion": "value",
+                    "answer": 1568.41295593138,
+                    "output": 1468.61071913089,
+                    "datatable": false,
+                    "input_formula": "=E29+E34-E38",
+                    "golden_formula": "=E29+E34-E38",
+                    "output_formula": "=E29+E34-E38"
+                },
+                {
+                    "cell": "LBO Analysis!E49",
+                    "criterion": "value",
+                    "answer": 2236.85689090862,
+                    "output": 2336.65912770911,
+                    "datatable": false,
+                    "input_formula": "=E47-E48",
+                    "golden_formula": "=E47-E48",
+                    "output_formula": "=E47-E48"
+                },
+                {
+                    "cell": "LBO Analysis!F8",
+                    "criterion": "value",
+                    "answer": 106.211216596761,
+                    "output": 99.5200166499008,
+                    "datatable": false,
+                    "input_formula": "=F41+F42",
+                    "golden_formula": "=F41+F42",
+                    "output_formula": "=F41+F42"
+                },
+                {
+                    "cell": "LBO Analysis!F9",
+                    "criterion": "value",
+                    "answer": 17.6102386603686,
+                    "output": 19.0741694993767,
+                    "datatable": false,
+                    "input_formula": "=(F7-F8)*'Sources & Uses'!$I15",
+                    "golden_formula": "=(F7-F8)*'Sources & Uses'!$I15",
+                    "output_formula": "=(F7-F8)*'Sources & Uses'!$I15"
+                },
+                {
+                    "cell": "LBO Analysis!F10",
+                    "criterion": "value",
+                    "answer": 62.8810146479527,
+                    "output": 68.1082837558052,
+                    "datatable": false,
+                    "input_formula": "=F7-F8-F9",
+                    "golden_formula": "=F7-F8-F9",
+                    "output_formula": "=F7-F8-F9"
+                },
+                {
+                    "cell": "LBO Analysis!F21",
+                    "criterion": "value",
+                    "answer": -52.3961743202572,
+                    "output": 52.3961743202572,
+                    "datatable": false,
+                    "input_formula": "=DCF!D18",
+                    "golden_formula": "=-DCF!D18",
+                    "output_formula": "=DCF!D18"
+                },
+                {
+                    "cell": "LBO Analysis!F23",
+                    "criterion": "value",
+                    "answer": 155.417053067435,
+                    "output": 260.209401707949,
+                    "datatable": false,
+                    "input_formula": "=F18*(1-F19)+SUM(F20:F22)",
+                    "golden_formula": "=F18*(1-F19)+SUM(F20:F22)",
+                    "output_formula": "=F18*(1-F19)+SUM(F20:F22)"
+                },
+                {
+                    "cell": "LBO Analysis!F30",
+                    "criterion": "value",
+                    "answer": 135.650671906838,
+                    "output": 240.443020547352,
+                    "datatable": false,
+                    "input_formula": "=F23+F28",
+                    "golden_formula": "=F23+F28",
+                    "output_formula": "=F23+F28"
+                },
+                {
+                    "cell": "LBO Analysis!F32",
+                    "criterion": "value",
+                    "answer": 250.654211891596,
+                    "output": 150.851975091106,
+                    "datatable": false,
+                    "input_formula": "=E34",
+                    "golden_formula": "=E34",
+                    "output_formula": "=E34"
+                },
+                {
+                    "cell": "LBO Analysis!F33",
+                    "criterion": "value",
+                    "answer": -135.650671906838,
+                    "output": -150.851975091106,
+                    "datatable": false,
+                    "input_formula": "=-MIN(F30,F32)",
+                    "golden_formula": "=-MIN(F30,F32)",
+                    "output_formula": "=-MIN(F30,F32)"
+                },
+                {
+                    "cell": "LBO Analysis!F34",
+                    "criterion": "value",
+                    "answer": 115.003539984759,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=SUM(F32:F33)",
+                    "golden_formula": "=SUM(F32:F33)",
+                    "output_formula": "=SUM(F32:F33)"
+                },
+                {
+                    "cell": "LBO Analysis!F35",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 89.5910454562458,
+                    "datatable": false,
+                    "input_formula": "=F30+F33",
+                    "golden_formula": "=F30+F33",
+                    "output_formula": "=F30+F33"
+                },
+                {
+                    "cell": "LBO Analysis!F38",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 89.5910454562458,
+                    "datatable": false,
+                    "input_formula": "=F30+F33+F37",
+                    "golden_formula": "=F30+F33+F37",
+                    "output_formula": "=F30+F33+F37"
+                },
+                {
+                    "cell": "LBO Analysis!F42",
+                    "criterion": "value",
+                    "answer": 11.3902389709485,
+                    "output": 4.69903902408797,
+                    "datatable": false,
+                    "input_formula": "=AVERAGE(F32,F34)*$D42",
+                    "golden_formula": "=AVERAGE(F32,F34)*$D42",
+                    "output_formula": "=AVERAGE(F32,F34)*$D42"
+                },
+                {
+                    "cell": "LBO Analysis!F48",
+                    "criterion": "value",
+                    "answer": 1412.99590286395,
+                    "output": 1208.40131742294,
+                    "datatable": false,
+                    "input_formula": "=F29+F34-F38",
+                    "golden_formula": "=F29+F34-F38",
+                    "output_formula": "=F29+F34-F38"
+                },
+                {
+                    "cell": "LBO Analysis!F49",
+                    "criterion": "value",
+                    "answer": 2582.53743631805,
+                    "output": 2787.13202175906,
+                    "datatable": false,
+                    "input_formula": "=F47-F48",
+                    "golden_formula": "=F47-F48",
+                    "output_formula": "=F47-F48"
+                },
+                {
+                    "cell": "LBO Analysis!G8",
+                    "criterion": "value",
+                    "answer": 96.9810232319508,
+                    "output": 93.3986629614256,
+                    "datatable": false,
+                    "input_formula": "=G41+G42",
+                    "golden_formula": "=G41+G42",
+                    "output_formula": "=G41+G42"
+                },
+                {
+                    "cell": "LBO Analysis!G9",
+                    "criterion": "value",
+                    "answer": 21.8762802719129,
+                    "output": 22.6600451747865,
+                    "datatable": false,
+                    "input_formula": "=(G7-G8)*'Sources & Uses'!$I15",
+                    "golden_formula": "=(G7-G8)*'Sources & Uses'!$I15",
+                    "output_formula": "=(G7-G8)*'Sources & Uses'!$I15"
+                },
+                {
+                    "cell": "LBO Analysis!G10",
+                    "criterion": "value",
+                    "answer": 78.1138022459985,
+                    "output": 80.9123976136501,
+                    "datatable": false,
+                    "input_formula": "=G7-G8-G9",
+                    "golden_formula": "=G7-G8-G9",
+                    "output_formula": "=G7-G8-G9"
+                },
+                {
+                    "cell": "LBO Analysis!G21",
+                    "criterion": "value",
+                    "answer": -55.2779639078714,
+                    "output": 55.2779639078714,
+                    "datatable": false,
+                    "input_formula": "=DCF!E18",
+                    "golden_formula": "=-DCF!E18",
+                    "output_formula": "=DCF!E18"
+                },
+                {
+                    "cell": "LBO Analysis!G23",
+                    "criterion": "value",
+                    "answer": 163.850088330919,
+                    "output": 274.406016146662,
+                    "datatable": false,
+                    "input_formula": "=G18*(1-G19)+SUM(G20:G22)",
+                    "golden_formula": "=G18*(1-G19)+SUM(G20:G22)",
+                    "output_formula": "=G18*(1-G19)+SUM(G20:G22)"
+                },
+                {
+                    "cell": "LBO Analysis!G30",
+                    "criterion": "value",
+                    "answer": 144.380202887732,
+                    "output": 254.936130703474,
+                    "datatable": false,
+                    "input_formula": "=G23+G28",
+                    "golden_formula": "=G23+G28",
+                    "output_formula": "=G23+G28"
+                },
+                {
+                    "cell": "LBO Analysis!G32",
+                    "criterion": "value",
+                    "answer": 115.003539984759,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=F34",
+                    "golden_formula": "=F34",
+                    "output_formula": "=F34"
+                },
+                {
+                    "cell": "LBO Analysis!G33",
+                    "criterion": "value",
+                    "answer": -115.003539984759,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=-MIN(G30,G32)",
+                    "golden_formula": "=-MIN(G30,G32)",
+                    "output_formula": "=-MIN(G30,G32)"
+                },
+                {
+                    "cell": "LBO Analysis!G35",
+                    "criterion": "value",
+                    "answer": 29.3766629029728,
+                    "output": 254.936130703474,
+                    "datatable": false,
+                    "input_formula": "=G30+G33",
+                    "golden_formula": "=G30+G33",
+                    "output_formula": "=G30+G33"
+                },
+                {
+                    "cell": "LBO Analysis!G37",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 89.5910454562458,
+                    "datatable": false,
+                    "input_formula": "=F38",
+                    "golden_formula": "=F38",
+                    "output_formula": "=F38"
+                },
+                {
+                    "cell": "LBO Analysis!G38",
+                    "criterion": "value",
+                    "answer": 29.3766629029728,
+                    "output": 344.52717615972,
+                    "datatable": false,
+                    "input_formula": "=G30+G33+G37",
+                    "golden_formula": "=G30+G33+G37",
+                    "output_formula": "=G30+G33+G37"
+                },
+                {
+                    "cell": "LBO Analysis!G42",
+                    "criterion": "value",
+                    "answer": 3.58236027052523,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=AVERAGE(G32,G34)*$D42",
+                    "golden_formula": "=AVERAGE(G32,G34)*$D42",
+                    "output_formula": "=AVERAGE(G32,G34)*$D42"
+                },
+                {
+                    "cell": "LBO Analysis!G48",
+                    "criterion": "value",
+                    "answer": 1249.14581453303,
+                    "output": 933.995301276281,
+                    "datatable": false,
+                    "input_formula": "=G29+G34-G38",
+                    "golden_formula": "=G29+G34-G38",
+                    "output_formula": "=G29+G34-G38"
+                },
+                {
+                    "cell": "LBO Analysis!G49",
+                    "criterion": "value",
+                    "answer": 2966.14185830398,
+                    "output": 3281.29237156073,
+                    "datatable": false,
+                    "input_formula": "=G47-G48",
+                    "golden_formula": "=G47-G48",
+                    "output_formula": "=G47-G48"
+                },
+                {
+                    "cell": "LBO Analysis!H21",
+                    "criterion": "value",
+                    "answer": -58.5946417423437,
+                    "output": 58.5946417423437,
+                    "datatable": false,
+                    "input_formula": "=DCF!F18",
+                    "golden_formula": "=-DCF!F18",
+                    "output_formula": "=DCF!F18"
+                },
+                {
+                    "cell": "LBO Analysis!H23",
+                    "criterion": "value",
+                    "answer": 173.560445842789,
+                    "output": 290.749729327477,
+                    "datatable": false,
+                    "input_formula": "=H18*(1-H19)+SUM(H20:H22)",
+                    "golden_formula": "=H18*(1-H19)+SUM(H20:H22)",
+                    "output_formula": "=H18*(1-H19)+SUM(H20:H22)"
+                },
+                {
+                    "cell": "LBO Analysis!H30",
+                    "criterion": "value",
+                    "answer": 154.382608681249,
+                    "output": 271.571892165937,
+                    "datatable": false,
+                    "input_formula": "=H23+H28",
+                    "golden_formula": "=H23+H28",
+                    "output_formula": "=H23+H28"
+                },
+                {
+                    "cell": "LBO Analysis!H35",
+                    "criterion": "value",
+                    "answer": 154.382608681249,
+                    "output": 271.571892165937,
+                    "datatable": false,
+                    "input_formula": "=H30+H33",
+                    "golden_formula": "=H30+H33",
+                    "output_formula": "=H30+H33"
+                },
+                {
+                    "cell": "LBO Analysis!H37",
+                    "criterion": "value",
+                    "answer": 29.3766629029728,
+                    "output": 344.52717615972,
+                    "datatable": false,
+                    "input_formula": "=G38",
+                    "golden_formula": "=G38",
+                    "output_formula": "=G38"
+                },
+                {
+                    "cell": "LBO Analysis!H38",
+                    "criterion": "value",
+                    "answer": 183.759271584222,
+                    "output": 616.099068325657,
+                    "datatable": false,
+                    "input_formula": "=H30+H33+H37",
+                    "golden_formula": "=H30+H33+H37",
+                    "output_formula": "=H30+H33+H37"
+                },
+                {
+                    "cell": "LBO Analysis!H48",
+                    "criterion": "value",
+                    "answer": 1075.58536869024,
+                    "output": 643.245571948804,
+                    "datatable": false,
+                    "input_formula": "=H29+H34-H38",
+                    "golden_formula": "=H29+H34-H38",
+                    "output_formula": "=H29+H34-H38"
+                },
+                {
+                    "cell": "LBO Analysis!H49",
+                    "criterion": "value",
+                    "answer": 3392.61956451699,
+                    "output": 3824.95936125843,
+                    "datatable": false,
+                    "input_formula": "=H47-H48",
+                    "golden_formula": "=H47-H48",
+                    "output_formula": "=H47-H48"
+                },
+                {
+                    "cell": "LBO Analysis!I21",
+                    "criterion": "value",
+                    "answer": -62.403293455596,
+                    "output": 62.403293455596,
+                    "datatable": false,
+                    "input_formula": "=DCF!G18",
+                    "golden_formula": "=-DCF!G18",
+                    "output_formula": "=DCF!G18"
+                },
+                {
+                    "cell": "LBO Analysis!I23",
+                    "criterion": "value",
+                    "answer": 184.714591406246,
+                    "output": 309.521178317438,
+                    "datatable": false,
+                    "input_formula": "=I18*(1-I19)+SUM(I20:I22)",
+                    "golden_formula": "=I18*(1-I19)+SUM(I20:I22)",
+                    "output_formula": "=I18*(1-I19)+SUM(I20:I22)"
+                },
+                {
+                    "cell": "LBO Analysis!I30",
+                    "criterion": "value",
+                    "answer": 165.824421802129,
+                    "output": 290.631008713321,
+                    "datatable": false,
+                    "input_formula": "=I23+I28",
+                    "golden_formula": "=I23+I28",
+                    "output_formula": "=I23+I28"
+                },
+                {
+                    "cell": "LBO Analysis!I35",
+                    "criterion": "value",
+                    "answer": 165.824421802129,
+                    "output": 290.631008713321,
+                    "datatable": false,
+                    "input_formula": "=I30+I33",
+                    "golden_formula": "=I30+I33",
+                    "output_formula": "=I30+I33"
+                },
+                {
+                    "cell": "LBO Analysis!I37",
+                    "criterion": "value",
+                    "answer": 183.759271584222,
+                    "output": 616.099068325657,
+                    "datatable": false,
+                    "input_formula": "=H38",
+                    "golden_formula": "=H38",
+                    "output_formula": "=H38"
+                },
+                {
+                    "cell": "LBO Analysis!I38",
+                    "criterion": "value",
+                    "answer": 349.583693386351,
+                    "output": 906.730077038978,
+                    "datatable": false,
+                    "input_formula": "=I30+I33+I37",
+                    "golden_formula": "=I30+I33+I37",
+                    "output_formula": "=I30+I33+I37"
+                },
+                {
+                    "cell": "LBO Analysis!I48",
+                    "criterion": "value",
+                    "answer": 890.870777283993,
+                    "output": 333.724393631366,
+                    "datatable": false,
+                    "input_formula": "=I29+I34-I38",
+                    "golden_formula": "=I29+I34-I38",
+                    "output_formula": "=I29+I34-I38"
+                },
+                {
+                    "cell": "LBO Analysis!I49",
+                    "criterion": "value",
+                    "answer": 3867.76747658171,
+                    "output": 4424.91386023434,
+                    "datatable": false,
+                    "input_formula": "=I47-I48",
+                    "golden_formula": "=I47-I48",
+                    "output_formula": "=I47-I48"
+                },
+                {
+                    "cell": "Returns!C12",
+                    "criterion": "value",
+                    "answer": 0.333042460280156,
+                    "output": 0.393745138669418,
+                    "datatable": false,
+                    "input_formula": "=IRR(C11:H11)",
+                    "golden_formula": "=IRR(C11:H11)",
+                    "output_formula": "=IRR(C11:H11)"
+                },
+                {
+                    "cell": "Returns!C13",
+                    "criterion": "value",
+                    "answer": 4.13011972212502,
+                    "output": 4.7250575722328,
+                    "datatable": false,
+                    "input_formula": "=SUM(D11:H11)/-C11",
+                    "golden_formula": "=SUM(D11:H11)/-C11",
+                    "output_formula": "=SUM(D11:H11)/-C11"
+                },
+                {
+                    "cell": "Returns!D6",
+                    "criterion": "value",
+                    "answer": 170.761020973919,
+                    "output": 270.563257774409,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!E23",
+                    "golden_formula": "='LBO Analysis'!E23",
+                    "output_formula": "='LBO Analysis'!E23"
+                },
+                {
+                    "cell": "Returns!D8",
+                    "criterion": "value",
+                    "answer": -150.693628932704,
+                    "output": -250.495865733194,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!E33",
+                    "golden_formula": "='LBO Analysis'!E33",
+                    "output_formula": "='LBO Analysis'!E33"
+                },
+                {
+                    "cell": "Returns!E6",
+                    "criterion": "value",
+                    "answer": 155.417053067435,
+                    "output": 260.209401707949,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!F23",
+                    "golden_formula": "='LBO Analysis'!F23",
+                    "output_formula": "='LBO Analysis'!F23"
+                },
+                {
+                    "cell": "Returns!E8",
+                    "criterion": "value",
+                    "answer": -135.650671906838,
+                    "output": -150.851975091106,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!F33",
+                    "golden_formula": "='LBO Analysis'!F33",
+                    "output_formula": "='LBO Analysis'!F33"
+                },
+                {
+                    "cell": "Returns!E9",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 89.5910454562458,
+                    "datatable": false,
+                    "input_formula": "=SUM(E5:E8)",
+                    "golden_formula": "=SUM(E5:E8)",
+                    "output_formula": "=SUM(E5:E8)"
+                },
+                {
+                    "cell": "Returns!E11",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 89.5910454562458,
+                    "datatable": false,
+                    "input_formula": "=SUM(E9:E10)",
+                    "golden_formula": "=SUM(E9:E10)",
+                    "output_formula": "=SUM(E9:E10)"
+                },
+                {
+                    "cell": "Returns!F6",
+                    "criterion": "value",
+                    "answer": 163.850088330919,
+                    "output": 274.406016146662,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!G23",
+                    "golden_formula": "='LBO Analysis'!G23",
+                    "output_formula": "='LBO Analysis'!G23"
+                },
+                {
+                    "cell": "Returns!F8",
+                    "criterion": "value",
+                    "answer": -115.003539984759,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!G33",
+                    "golden_formula": "='LBO Analysis'!G33",
+                    "output_formula": "='LBO Analysis'!G33"
+                },
+                {
+                    "cell": "Returns!F9",
+                    "criterion": "value",
+                    "answer": 29.3766629029728,
+                    "output": 254.936130703474,
+                    "datatable": false,
+                    "input_formula": "=SUM(F5:F8)",
+                    "golden_formula": "=SUM(F5:F8)",
+                    "output_formula": "=SUM(F5:F8)"
+                },
+                {
+                    "cell": "Returns!F11",
+                    "criterion": "value",
+                    "answer": 29.3766629029728,
+                    "output": 254.936130703474,
+                    "datatable": false,
+                    "input_formula": "=SUM(F9:F10)",
+                    "golden_formula": "=SUM(F9:F10)",
+                    "output_formula": "=SUM(F9:F10)"
+                },
+                {
+                    "cell": "Returns!G6",
+                    "criterion": "value",
+                    "answer": 173.560445842789,
+                    "output": 290.749729327477,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!H23",
+                    "golden_formula": "='LBO Analysis'!H23",
+                    "output_formula": "='LBO Analysis'!H23"
+                },
+                {
+                    "cell": "Returns!G9",
+                    "criterion": "value",
+                    "answer": 154.382608681249,
+                    "output": 271.571892165937,
+                    "datatable": false,
+                    "input_formula": "=SUM(G5:G8)",
+                    "golden_formula": "=SUM(G5:G8)",
+                    "output_formula": "=SUM(G5:G8)"
+                },
+                {
+                    "cell": "Returns!G11",
+                    "criterion": "value",
+                    "answer": 154.382608681249,
+                    "output": 271.571892165937,
+                    "datatable": false,
+                    "input_formula": "=SUM(G9:G10)",
+                    "golden_formula": "=SUM(G9:G10)",
+                    "output_formula": "=SUM(G9:G10)"
+                },
+                {
+                    "cell": "Returns!H6",
+                    "criterion": "value",
+                    "answer": 184.714591406246,
+                    "output": 309.521178317438,
+                    "datatable": false,
+                    "input_formula": "='LBO Analysis'!I23",
+                    "golden_formula": "='LBO Analysis'!I23",
+                    "output_formula": "='LBO Analysis'!I23"
+                },
+                {
+                    "cell": "Returns!H9",
+                    "criterion": "value",
+                    "answer": 165.824421802129,
+                    "output": 290.631008713321,
+                    "datatable": false,
+                    "input_formula": "=SUM(H5:H8)",
+                    "golden_formula": "=SUM(H5:H8)",
+                    "output_formula": "=SUM(H5:H8)"
+                },
+                {
+                    "cell": "Returns!H11",
+                    "criterion": "value",
+                    "answer": 3684.00820499749,
+                    "output": 3808.81479190868,
+                    "datatable": false,
+                    "input_formula": "=SUM(H9:H10)",
+                    "golden_formula": "=SUM(H9:H10)",
+                    "output_formula": "=SUM(H9:H10)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

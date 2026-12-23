@@ -1,0 +1,183 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.125,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0625,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0625,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 1,
+    "nonempty_total": 16,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "07_10",
+            "error_message": "Modification error at LBO & Lenders!R62: answer=3.69405695026391, output=3.35699800493981",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.125,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0625,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 1,
+            "nonempty_total": 16,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "LBO & Lenders!R62",
+                    "criterion": "value",
+                    "answer": 3.69405695026391,
+                    "output": 3.35699800493981,
+                    "datatable": false,
+                    "input_formula": "=SUMIF(R47:X47,\">\"&0,R47:X47)/-SUMIF(R47:X47,\"<\"&0,R47:X47)",
+                    "golden_formula": "=SUMIF(R47:X47,\">\"&0,R47:X47)/-SUMIF(R47:X47,\"<\"&0,R47:X47)",
+                    "output_formula": "=SUMIF(R47:X47,\">\"&0,R47:X47)/-SUMIF(R47:X47,\"<\"&0,R47:X47)"
+                },
+                {
+                    "cell": "LBO & Lenders!R63",
+                    "criterion": "value",
+                    "answer": 0.276465755882188,
+                    "output": 0.256549599572088,
+                    "datatable": false,
+                    "input_formula": "=XIRR(R47:X47,R34:X34)",
+                    "golden_formula": "=XIRR(R47:X47,R34:X34)",
+                    "output_formula": "=XIRR(R47:X47,R34:X34)"
+                },
+                {
+                    "cell": "LBO & Lenders!S45",
+                    "criterion": "value",
+                    "answer": -73.7710241302028,
+                    "output": -126.464612794633,
+                    "datatable": false,
+                    "input_formula": "=-S52",
+                    "golden_formula": "=-S52",
+                    "output_formula": "=-S52"
+                },
+                {
+                    "cell": "LBO & Lenders!S47",
+                    "criterion": "value",
+                    "answer": -0.963890831389023,
+                    "output": -53.6574794958196,
+                    "datatable": false,
+                    "input_formula": "=SUM(S35:S36,S44:S46)",
+                    "golden_formula": "=SUM(S35:S36,S44:S46)",
+                    "output_formula": "=SUM(S35:S36,S44:S46)"
+                },
+                {
+                    "cell": "LBO & Lenders!S50",
+                    "criterion": "value",
+                    "answer": -3.81443596775364,
+                    "output": -6.72455305167786,
+                    "datatable": false,
+                    "input_formula": "=S53-S52",
+                    "golden_formula": "=S53-S52",
+                    "output_formula": "=S53-S52"
+                },
+                {
+                    "cell": "LBO & Lenders!S52",
+                    "criterion": "value",
+                    "answer": 73.7710241302028,
+                    "output": 126.464612794633,
+                    "datatable": false,
+                    "input_formula": "=$W30",
+                    "golden_formula": "=$W30*(7/12)",
+                    "output_formula": "=$W30"
+                },
+                {
+                    "cell": "LBO & Lenders!S53",
+                    "criterion": "value",
+                    "answer": 69.9565881624492,
+                    "output": 119.740059742956,
+                    "datatable": false,
+                    "input_formula": "=(S54*AVERAGE(S49,S51))",
+                    "golden_formula": "=(S54*AVERAGE(S49,S51))*(7/12)",
+                    "output_formula": "=(S54*AVERAGE(S49,S51))"
+                },
+                {
+                    "cell": "LBO & Lenders!S57",
+                    "criterion": "value",
+                    "answer": 69.9565881624492,
+                    "output": 119.740059742956,
+                    "datatable": false,
+                    "input_formula": "=S53",
+                    "golden_formula": "=S53",
+                    "output_formula": "=S53"
+                },
+                {
+                    "cell": "LBO & Lenders!S58",
+                    "criterion": "value",
+                    "answer": 3.36434237535236,
+                    "output": 1.96557371438799,
+                    "datatable": false,
+                    "input_formula": "=S56/S57",
+                    "golden_formula": "=S56/S57",
+                    "output_formula": "=S56/S57"
+                },
+                {
+                    "cell": "LBO & Lenders!T50",
+                    "criterion": "value",
+                    "answer": -7.24400895115832,
+                    "output": -7.64031328034426,
+                    "datatable": false,
+                    "input_formula": "=T53-T52",
+                    "golden_formula": "=T53-T52",
+                    "output_formula": "=T53-T52"
+                },
+                {
+                    "cell": "LBO & Lenders!U50",
+                    "criterion": "value",
+                    "answer": -8.23050950258441,
+                    "output": -8.68078317967019,
+                    "datatable": false,
+                    "input_formula": "=U53-U52",
+                    "golden_formula": "=U53-U52",
+                    "output_formula": "=U53-U52"
+                },
+                {
+                    "cell": "LBO & Lenders!V50",
+                    "criterion": "value",
+                    "answer": -9.35135325327015,
+                    "output": -9.86294590907789,
+                    "datatable": false,
+                    "input_formula": "=V53-V52",
+                    "golden_formula": "=V53-V52",
+                    "output_formula": "=V53-V52"
+                },
+                {
+                    "cell": "LBO & Lenders!W50",
+                    "criterion": "value",
+                    "answer": -10.6248352717395,
+                    "output": -11.2060974213956,
+                    "datatable": false,
+                    "input_formula": "=W53-W52",
+                    "golden_formula": "=W53-W52",
+                    "output_formula": "=W53-W52"
+                },
+                {
+                    "cell": "LBO & Lenders!X50",
+                    "criterion": "value",
+                    "answer": -12.0717420777708,
+                    "output": -12.7321614227071,
+                    "datatable": false,
+                    "input_formula": "=X53-X52",
+                    "golden_formula": "=X53-X52",
+                    "output_formula": "=X53-X52"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

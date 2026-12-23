@@ -1,0 +1,163 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 27,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "07_04",
+            "error_message": "Regression error at DCF Model!H120: answer=0.0075, output=0.0075",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 0,
+            "nonempty_total": 27,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "DCF Model!H120",
+                    "criterion": "font_color",
+                    "answer": 0.0075,
+                    "output": 0.0075,
+                    "datatable": false,
+                    "input_formula": "=G120",
+                    "golden_formula": "=G120",
+                    "output_formula": "=G120"
+                },
+                {
+                    "cell": "DCF Model!H129",
+                    "criterion": "font_color",
+                    "answer": 0.03,
+                    "output": 0.03,
+                    "datatable": false,
+                    "input_formula": "=G129",
+                    "golden_formula": "=G129",
+                    "output_formula": "=G129"
+                },
+                {
+                    "cell": "DCF Model!I120",
+                    "criterion": "font_color",
+                    "answer": 0.0075,
+                    "output": 0.0075,
+                    "datatable": false,
+                    "input_formula": "=H120",
+                    "golden_formula": "=H120",
+                    "output_formula": "=H120"
+                },
+                {
+                    "cell": "DCF Model!I129",
+                    "criterion": "font_color",
+                    "answer": 0.03,
+                    "output": 0.03,
+                    "datatable": false,
+                    "input_formula": "=H129",
+                    "golden_formula": "=H129",
+                    "output_formula": "=H129"
+                },
+                {
+                    "cell": "DCF Model!J120",
+                    "criterion": "font_color",
+                    "answer": 0.0075,
+                    "output": 0.0075,
+                    "datatable": false,
+                    "input_formula": "=I120",
+                    "golden_formula": "=I120",
+                    "output_formula": "=I120"
+                },
+                {
+                    "cell": "DCF Model!J129",
+                    "criterion": "font_color",
+                    "answer": 0.03,
+                    "output": 0.03,
+                    "datatable": false,
+                    "input_formula": "=I129",
+                    "golden_formula": "=I129",
+                    "output_formula": "=I129"
+                },
+                {
+                    "cell": "DCF Model!K120",
+                    "criterion": "font_color",
+                    "answer": 0.0075,
+                    "output": 0.0075,
+                    "datatable": false,
+                    "input_formula": "=J120",
+                    "golden_formula": "=J120",
+                    "output_formula": "=J120"
+                },
+                {
+                    "cell": "DCF Model!K129",
+                    "criterion": "font_color",
+                    "answer": 0.03,
+                    "output": 0.03,
+                    "datatable": false,
+                    "input_formula": "=J129",
+                    "golden_formula": "=J129",
+                    "output_formula": "=J129"
+                },
+                {
+                    "cell": "DCF Model!L120",
+                    "criterion": "font_color",
+                    "answer": 0.0075,
+                    "output": 0.0075,
+                    "datatable": false,
+                    "input_formula": "=K120",
+                    "golden_formula": "=K120",
+                    "output_formula": "=K120"
+                },
+                {
+                    "cell": "DCF Model!L129",
+                    "criterion": "font_color",
+                    "answer": 0.03,
+                    "output": 0.03,
+                    "datatable": false,
+                    "input_formula": "=K129",
+                    "golden_formula": "=K129",
+                    "output_formula": "=K129"
+                },
+                {
+                    "cell": "DCF Model!S7",
+                    "criterion": "font_color",
+                    "answer": 0.04162,
+                    "output": 0.04162,
+                    "datatable": false,
+                    "input_formula": "=G127",
+                    "golden_formula": "=G127",
+                    "output_formula": "=G127"
+                },
+                {
+                    "cell": "Equity Returns!D11",
+                    "criterion": "font_color",
+                    "answer": 0.00486692487220131,
+                    "output": 0.00486692487220131,
+                    "datatable": false,
+                    "input_formula": "=(D41/D27)^(1/D40)-1",
+                    "golden_formula": "=(D41/D27)^(1/D40)-1",
+                    "output_formula": "=(D41/D27)^(1/D40)-1"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

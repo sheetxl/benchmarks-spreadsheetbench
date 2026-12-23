@@ -1,0 +1,154 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9761,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.9677,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.9677,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 30,
+    "empty_total": 31,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 345,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "16_02",
+            "error_message": "Regression error at Valuation Summary and Football!G13: answer=10.0119130225349, output=0",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9761,
+            "accuracy": 0.0,
+            "empty_fill_rate": 0.9677,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 30,
+            "empty_total": 31,
+            "nonempty_touched": 0,
+            "nonempty_total": 345,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Valuation Summary and Football!G13",
+                    "criterion": "value",
+                    "answer": 10.0119130225349,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=$D13/'Income Statement'!$E$34",
+                    "golden_formula": "=$D13/'Income Statement'!$E$34",
+                    "output_formula": "=$D13/'Income Statement'!$E$34"
+                },
+                {
+                    "cell": "Valuation Summary and Football!G16",
+                    "criterion": "value",
+                    "answer": 11.4933232145369,
+                    "output": 10.24183408672,
+                    "datatable": false,
+                    "input_formula": "=F16/'Income Statement'!$E$34",
+                    "golden_formula": "=F16/'Income Statement'!$E$34",
+                    "output_formula": "=F16/'Income Statement'!$E$34"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Valuation Summary and Football!D13",
+                    "criterion": "value",
+                    "answer": 35154690.3296019,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Valuation Summary'!C44",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Valuation Summary and Football!F13",
+                    "criterion": "value",
+                    "answer": 4394336.29120024,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+D13*E13",
+                    "golden_formula": "=+D13*E13",
+                    "output_formula": "=+D13*E13"
+                },
+                {
+                    "cell": "Valuation Summary and Football!F16",
+                    "criterion": "value",
+                    "answer": 40356345.241478,
+                    "output": 35962008.9502777,
+                    "datatable": false,
+                    "input_formula": "=SUM(F11:F15)",
+                    "golden_formula": "=SUM(F11:F15)",
+                    "output_formula": "=SUM(F11:F15)"
+                },
+                {
+                    "cell": "Valuation Summary and Football!F17",
+                    "criterion": "value",
+                    "answer": 40.356345241478,
+                    "output": 35.9620089502777,
+                    "datatable": false,
+                    "input_formula": "=F16/10^6",
+                    "golden_formula": "=F16/10^6",
+                    "output_formula": "=F16/10^6"
+                },
+                {
+                    "cell": "Valuation Summary and Football!H13",
+                    "criterion": "value",
+                    "answer": 2.62746039465261,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=$D13/'Income Statement'!$E$7",
+                    "golden_formula": "=$D13/'Income Statement'!$E$7",
+                    "output_formula": "=$D13/'Income Statement'!$E$7"
+                },
+                {
+                    "cell": "Valuation Summary and Football!H16",
+                    "criterion": "value",
+                    "answer": 3.01623191104103,
+                    "output": 2.68779936170945,
+                    "datatable": false,
+                    "input_formula": "=$F16/'Income Statement'!$E$7",
+                    "golden_formula": "=$F16/'Income Statement'!$E$7",
+                    "output_formula": "=$F16/'Income Statement'!$E$7"
+                },
+                {
+                    "cell": "Valuation Summary!C30",
+                    "criterion": "value",
+                    "answer": 0.156014355740573,
+                    "output": 0.185724652409704,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IRR(G29:M29)",
+                    "output_formula": "=IRR(G29:M29)"
+                },
+                {
+                    "cell": "Valuation Summary!G28",
+                    "criterion": "value",
+                    "answer": -40356345.241478,
+                    "output": -35962008.9502777,
+                    "datatable": false,
+                    "input_formula": "=-'Valuation Summary and Football'!F16",
+                    "golden_formula": "=-'Valuation Summary and Football'!F16",
+                    "output_formula": "=-'Valuation Summary and Football'!F16"
+                },
+                {
+                    "cell": "Valuation Summary!G29",
+                    "criterion": "value",
+                    "answer": -37880429.8302709,
+                    "output": -33486093.5390707,
+                    "datatable": false,
+                    "input_formula": "=SUM(G25:G28)",
+                    "golden_formula": "=SUM(G25:G28)",
+                    "output_formula": "=SUM(G25:G28)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

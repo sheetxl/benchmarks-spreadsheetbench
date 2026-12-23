@@ -1,0 +1,73 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9268,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.2927,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.2927,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 12,
+    "nonempty_total": 41,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "01_01",
+            "error_message": "Modification error at Ex 1 - LBO!X20: answer=3498.856, output=0",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9268,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.2927,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 12,
+            "nonempty_total": 41,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Ex 1 - LBO!X20",
+                    "criterion": "value",
+                    "answer": 3498.856,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+P91",
+                    "golden_formula": "=+P65+P76+P85",
+                    "output_formula": "=+P91"
+                },
+                {
+                    "cell": "Ex 1 - LBO!X22",
+                    "criterion": "value",
+                    "answer": 7897.9481108,
+                    "output": 11396.8041108,
+                    "datatable": false,
+                    "input_formula": "=X19-X20+X21",
+                    "golden_formula": "=X19-X20+X21",
+                    "output_formula": "=X19-X20+X21"
+                },
+                {
+                    "cell": "Ex 1 - LBO!X28",
+                    "criterion": "value",
+                    "answer": 1.01092857019961,
+                    "output": 1.45877824505092,
+                    "datatable": false,
+                    "input_formula": "=X22/X26",
+                    "golden_formula": "=X22/X26",
+                    "output_formula": "=X22/X26"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

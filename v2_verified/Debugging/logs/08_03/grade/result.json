@@ -1,0 +1,63 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9968,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.996,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.996,
+    "empty_filled_total": 117,
+    "empty_total": 117,
+    "nonempty_touched_total": 500,
+    "nonempty_total": 502,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "08_03",
+            "error_message": "Modification error at Revenue Build!J8: answer=274.758, output=264.758",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9968,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.996,
+            "empty_filled": 117,
+            "empty_total": 117,
+            "nonempty_touched": 500,
+            "nonempty_total": 502,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Revenue Build!J8",
+                    "criterion": "value",
+                    "answer": 274.758,
+                    "output": 264.758,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Revenue Build!J23",
+                    "criterion": "value",
+                    "answer": 0.259178764467838,
+                    "output": 0.25212406319338,
+                    "datatable": false,
+                    "input_formula": "=J11/#ref!",
+                    "golden_formula": "=J8/J17",
+                    "output_formula": "=J8/J17"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

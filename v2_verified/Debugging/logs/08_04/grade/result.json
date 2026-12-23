@@ -1,0 +1,204 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.8065,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 31,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "08_04",
+            "error_message": "Regression error at Operating Model + DCF!C97: answer=0, output=0",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.8065,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 0,
+            "nonempty_total": 31,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Operating Model + DCF!C97",
+                    "criterion": "font_color",
+                    "answer": 0,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Operating Model + DCF!D97",
+                    "criterion": "font_color",
+                    "answer": 1,
+                    "output": 1,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Operating Model + DCF!E97",
+                    "criterion": "font_color",
+                    "answer": 2,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Operating Model + DCF!F97",
+                    "criterion": "font_color",
+                    "answer": 3,
+                    "output": 3,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Operating Model + DCF!G97",
+                    "criterion": "font_color",
+                    "answer": 4,
+                    "output": 4,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Operating Model + DCF!H97",
+                    "criterion": "font_color",
+                    "answer": 5,
+                    "output": 5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Operating Model + DCF!I62",
+                    "criterion": "font_color",
+                    "answer": 6.151,
+                    "output": 6.151,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!G21",
+                    "golden_formula": "=-'Key Stats'!G21",
+                    "output_formula": "=-'Key Stats'!G21"
+                },
+                {
+                    "cell": "Operating Model + DCF!J62",
+                    "criterion": "font_color",
+                    "answer": 9.336,
+                    "output": 9.336,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!H21",
+                    "golden_formula": "=-'Key Stats'!H21",
+                    "output_formula": "=-'Key Stats'!H21"
+                },
+                {
+                    "cell": "Operating Model + DCF!K62",
+                    "criterion": "font_color",
+                    "answer": 14.366,
+                    "output": 14.366,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!I21",
+                    "golden_formula": "=-'Key Stats'!I21",
+                    "output_formula": "=-'Key Stats'!I21"
+                },
+                {
+                    "cell": "Operating Model + DCF!L62",
+                    "criterion": "font_color",
+                    "answer": 14.997,
+                    "output": 14.997,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!J21",
+                    "golden_formula": "=-'Key Stats'!J21",
+                    "output_formula": "=-'Key Stats'!J21"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Operating Model + DCF!C62",
+                    "criterion": "font_color",
+                    "answer": 44.192,
+                    "output": 44.192,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!C46",
+                    "golden_formula": "=-'Key Stats'!C46",
+                    "output_formula": "=-'Key Stats'!C46"
+                },
+                {
+                    "cell": "Operating Model + DCF!D62",
+                    "criterion": "font_color",
+                    "answer": 35.709,
+                    "output": 35.709,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!D46",
+                    "golden_formula": "=-'Key Stats'!D46",
+                    "output_formula": "=-'Key Stats'!D46"
+                },
+                {
+                    "cell": "Operating Model + DCF!E62",
+                    "criterion": "font_color",
+                    "answer": 31.52,
+                    "output": 31.52,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!E46",
+                    "golden_formula": "=-'Key Stats'!E46",
+                    "output_formula": "=-'Key Stats'!E46"
+                },
+                {
+                    "cell": "Operating Model + DCF!F62",
+                    "criterion": "font_color",
+                    "answer": 70.583,
+                    "output": 70.583,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!F46",
+                    "golden_formula": "=-'Key Stats'!F46",
+                    "output_formula": "=-'Key Stats'!F46"
+                },
+                {
+                    "cell": "Operating Model + DCF!G62",
+                    "criterion": "font_color",
+                    "answer": 25.652,
+                    "output": 25.652,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!G46",
+                    "golden_formula": "=-'Key Stats'!G46",
+                    "output_formula": "=-'Key Stats'!G46"
+                },
+                {
+                    "cell": "Operating Model + DCF!H62",
+                    "criterion": "font_color",
+                    "answer": 32.577,
+                    "output": 32.577,
+                    "datatable": false,
+                    "input_formula": "=-'Key Stats'!H46",
+                    "golden_formula": "=-'Key Stats'!H46",
+                    "output_formula": "=-'Key Stats'!H46"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

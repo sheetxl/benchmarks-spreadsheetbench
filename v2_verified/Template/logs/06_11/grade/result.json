@@ -1,0 +1,173 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.0,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.1538,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.1538,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 2,
+    "empty_total": 13,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_11",
+            "error_message": "Modification error at WC_Forecast!F9: answer=7592.55, output=None",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.0,
+            "accuracy": 0.0,
+            "empty_fill_rate": 0.1538,
+            "nonempty_touch_rate": null,
+            "empty_filled": 2,
+            "empty_total": 13,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "WC_Forecast!F9",
+                    "criterion": "value",
+                    "answer": 7592.55,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E9*(1+F10)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!F11",
+                    "criterion": "value",
+                    "answer": 4175.9025,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F9*F12",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!G9",
+                    "criterion": "value",
+                    "answer": 7843.10415,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F9*(1+G10)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!G11",
+                    "criterion": "value",
+                    "answer": 4313.7072825,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G9*G12",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!F15",
+                    "criterion": "value",
+                    "answer": 4368.55833333333,
+                    "output": 5620,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E15+F30",
+                    "output_formula": "=E15+F30"
+                },
+                {
+                    "cell": "WC_Forecast!G15",
+                    "criterion": "value",
+                    "answer": 3463.80054875,
+                    "output": 5620,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F15+G30",
+                    "output_formula": "=F15+G30"
+                },
+                {
+                    "cell": "WC_Forecast!H15",
+                    "criterion": "value",
+                    "answer": 3463.80054875,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G15",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!F17",
+                    "criterion": "value",
+                    "answer": 4808.615,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(F9/90)*F18",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!G17",
+                    "criterion": "value",
+                    "answer": 5228.7361,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(G9/90)*G18",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!F20",
+                    "criterion": "value",
+                    "answer": 7423.82666666667,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(F11/90)*F21",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!G20",
+                    "criterion": "value",
+                    "answer": 7908.46335125,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(G11/90)*G21",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!F30",
+                    "criterion": "value",
+                    "answer": -1251.44166666667,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-(F17-E17)-(F20-E20)-(F23-E23)+(F25-E25)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!G30",
+                    "criterion": "value",
+                    "answer": -904.757784583333,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-(G17-F17)-(G20-F20)-(G23-F23)+(G25-F25)",
+                    "output_formula": null
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

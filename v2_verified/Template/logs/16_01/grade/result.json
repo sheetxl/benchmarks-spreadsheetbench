@@ -1,0 +1,123 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.7714,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.7714,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.7714,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 27,
+    "empty_total": 35,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "16_01",
+            "error_message": "Modification error at DirectCap!C13: answer=3.25, output=None",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.7714,
+            "accuracy": 0.0,
+            "empty_fill_rate": 0.7714,
+            "nonempty_touch_rate": null,
+            "empty_filled": 27,
+            "empty_total": 35,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "DirectCap!C13",
+                    "criterion": "value",
+                    "answer": 3.25,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SUM(C10:C12)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "DirectCap!C19",
+                    "criterion": "value",
+                    "answer": 0.230078563411897,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SUM(C15:C18)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "DirectCap!C20",
+                    "criterion": "value",
+                    "answer": 3.4800785634119,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C13+C19",
+                    "output_formula": null
+                },
+                {
+                    "cell": "DirectCap!C23",
+                    "criterion": "value",
+                    "answer": 3.27127384960718,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D23/($C$5*$C$6*12)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "DirectCap!C34",
+                    "criterion": "value",
+                    "answer": 5345,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SUM(C27:C33)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "DirectCap!C39",
+                    "criterion": "value",
+                    "answer": 6500.16305555556,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C36+C37+(D38/$C$5)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "DirectCap!C40",
+                    "criterion": "value",
+                    "answer": 11845.1630555556,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C34+C39",
+                    "output_formula": null
+                },
+                {
+                    "cell": "DirectCap!C42",
+                    "criterion": "value",
+                    "answer": 0.63424611581618,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D42/D23",
+                    "output_formula": null
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

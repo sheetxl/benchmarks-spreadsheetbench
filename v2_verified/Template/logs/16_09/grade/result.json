@@ -1,0 +1,163 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.7551,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 49,
+    "empty_total": 49,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "16_09",
+            "error_message": "Modification error at Valuation!H10: answer=3.22, output=38.64",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.7551,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 49,
+            "empty_total": 49,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Valuation!H10",
+                    "criterion": "value",
+                    "answer": 3.22,
+                    "output": 38.64,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I10/($C$4*$C$5)/12",
+                    "output_formula": "=I10/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H11",
+                    "criterion": "value",
+                    "answer": -0.0425422222222222,
+                    "output": -0.510506666666667,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I11/($C$4*$C$5)/12",
+                    "output_formula": "=I11/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H13",
+                    "criterion": "value",
+                    "answer": -0.0805,
+                    "output": -0.966,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I13/($C$4*$C$5)/12",
+                    "output_formula": "=I13/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H14",
+                    "criterion": "value",
+                    "answer": 3.09695777777778,
+                    "output": 37.1634933333333,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SUM(H10:H13)",
+                    "output_formula": "=I14/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H17",
+                    "criterion": "value",
+                    "answer": 0.064,
+                    "output": 0.768,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I17/($C$4*$C$5)/12",
+                    "output_formula": "=I17/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H18",
+                    "criterion": "value",
+                    "answer": 0.0659259259259259,
+                    "output": 0.791111111111111,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I18/($C$4*$C$5)/12",
+                    "output_formula": "=I18/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H19",
+                    "criterion": "value",
+                    "answer": 0.0825925925925926,
+                    "output": 0.991111111111111,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I19/($C$4*$C$5)/12",
+                    "output_formula": "=I19/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H20",
+                    "criterion": "value",
+                    "answer": 0.156666666666667,
+                    "output": 1.88,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I20/($C$4*$C$5)/12",
+                    "output_formula": "=I20/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H21",
+                    "criterion": "value",
+                    "answer": 0.369185185185185,
+                    "output": 4.43022222222222,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SUM(H17:H20)",
+                    "output_formula": "=I21/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H24",
+                    "criterion": "value",
+                    "answer": 3.46614296296296,
+                    "output": 41.5937155555556,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I24/($C$4*$C$5)/12",
+                    "output_formula": "=I24/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H25",
+                    "criterion": "value",
+                    "answer": -0.207968577777778,
+                    "output": -2.49562293333333,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I25/($C$4*$C$5)/12",
+                    "output_formula": "=I25/($C$4*$C$5)"
+                },
+                {
+                    "cell": "Valuation!H26",
+                    "criterion": "value",
+                    "answer": 3.25817438518519,
+                    "output": 39.0980926222222,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I26/($C$4*$C$5)/12",
+                    "output_formula": "=I26/($C$4*$C$5)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}
