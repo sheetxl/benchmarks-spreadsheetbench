@@ -1,0 +1,53 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0663,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0663,
+    "empty_filled_total": 26,
+    "empty_total": 26,
+    "nonempty_touched_total": 25,
+    "nonempty_total": 377,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "14_01",
+            "error_message": "Regression error at CFS!D53: answer=None, output=0.509438718700608",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0663,
+            "empty_filled": 26,
+            "empty_total": 26,
+            "nonempty_touched": 25,
+            "nonempty_total": 377,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "CFS!D53",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 0.509438718700608,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=D50-D52"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

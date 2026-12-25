@@ -1,0 +1,83 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.1667,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.1667,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 4,
+    "nonempty_total": 24,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "02_01",
+            "error_message": "Regression error at Merger Model!C78: answer=66752.8551503372, output=57952.8551503373",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.1667,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 4,
+            "nonempty_total": 24,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Merger Model!C78",
+                    "criterion": "value",
+                    "answer": 66752.8551503372,
+                    "output": 57952.8551503373,
+                    "datatable": false,
+                    "input_formula": "=C74+C75+C68+C69-C76-C77-C66*C67",
+                    "golden_formula": "=C74+C75+C68+C69-C76-C77-C66*C67",
+                    "output_formula": "=C74+C75+C68-C76-C77-C66*C67"
+                },
+                {
+                    "cell": "Merger Model!C82",
+                    "criterion": "value",
+                    "answer": 73.9265697143775,
+                    "output": 64.1808620285957,
+                    "datatable": false,
+                    "input_formula": "=C78/C80",
+                    "golden_formula": "=C78/C80",
+                    "output_formula": "=C78/C80"
+                },
+                {
+                    "cell": "Merger Model!C83",
+                    "criterion": "value",
+                    "answer": 80.6900555541984,
+                    "output": 77.83066491919,
+                    "datatable": false,
+                    "input_formula": "=C66+(C65*C82)",
+                    "golden_formula": "=C66+(C65*C82)",
+                    "output_formula": "=C66+(C65*C82)"
+                },
+                {
+                    "cell": "Merger Model!C85",
+                    "criterion": "value",
+                    "answer": 40691.9950159822,
+                    "output": 39250.0043187475,
+                    "datatable": false,
+                    "input_formula": "=C83*C67",
+                    "golden_formula": "=C83*C67",
+                    "output_formula": "=C83*C67"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

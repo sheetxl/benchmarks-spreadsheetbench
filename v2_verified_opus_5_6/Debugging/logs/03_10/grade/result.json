@@ -1,0 +1,42 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0977,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0977,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 13,
+    "nonempty_total": 133,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "03_10",
+            "error_message": "",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0977,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 13,
+            "nonempty_total": 133,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

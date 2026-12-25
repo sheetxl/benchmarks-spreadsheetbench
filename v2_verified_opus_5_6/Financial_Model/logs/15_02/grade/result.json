@@ -1,0 +1,123 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9866,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 597,
+    "empty_total": 597,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "15_02",
+            "error_message": "Modification error at Work Sheet!B25: answer=0.784914171392981, output=0.753908905506458",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9866,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 597,
+            "empty_total": 597,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Work Sheet!B25",
+                    "criterion": "value",
+                    "answer": 0.784914171392981,
+                    "output": 0.753908905506458,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=B15/B$7",
+                    "output_formula": "=IFERROR(B15/SUM(B$15:B$22),0)"
+                },
+                {
+                    "cell": "Work Sheet!B26",
+                    "criterion": "value",
+                    "answer": 0.25621183953495,
+                    "output": 0.246091094493542,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=B16/B$7",
+                    "output_formula": "=IFERROR(B16/SUM(B$15:B$22),0)"
+                },
+                {
+                    "cell": "Work Sheet!C25",
+                    "criterion": "value",
+                    "answer": 0.845296260362867,
+                    "output": 0.776276009247733,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C15/C$7",
+                    "output_formula": "=IFERROR(C15/SUM(C$15:C$22),0)"
+                },
+                {
+                    "cell": "Work Sheet!C26",
+                    "criterion": "value",
+                    "answer": 0.243615737809046,
+                    "output": 0.223723990752267,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C16/C$7",
+                    "output_formula": "=IFERROR(C16/SUM(C$15:C$22),0)"
+                },
+                {
+                    "cell": "Work Sheet!D25",
+                    "criterion": "value",
+                    "answer": 0.839926236684792,
+                    "output": 0.748787736586892,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D15/D$7",
+                    "output_formula": "=IFERROR(D15/SUM(D$15:D$22),0)"
+                },
+                {
+                    "cell": "Work Sheet!D26",
+                    "criterion": "value",
+                    "answer": 0.263716134058333,
+                    "output": 0.235100891600188,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D16/D$7",
+                    "output_formula": "=IFERROR(D16/SUM(D$15:D$22),0)"
+                },
+                {
+                    "cell": "Work Sheet!D27",
+                    "criterion": "value",
+                    "answer": 0.0180723631457141,
+                    "output": 0.0161113718129204,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D17/D$7",
+                    "output_formula": "=IFERROR(D17/SUM(D$15:D$22),0)"
+                },
+                {
+                    "cell": "Work Sheet!AA46",
+                    "criterion": "value",
+                    "answer": 32283.9713827063,
+                    "output": 31726.1536654718,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AA47/(AA44*360)*10^6",
+                    "output_formula": "=AVERAGE(W46:Z46)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

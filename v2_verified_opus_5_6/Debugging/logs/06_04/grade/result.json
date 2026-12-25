@@ -1,0 +1,204 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.963,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 27,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_04",
+            "error_message": "Regression error at Revenue Build!J14: answer=0.4, output=0.4",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.963,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 0,
+            "nonempty_total": 27,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Revenue Build!J14",
+                    "criterion": "font_color",
+                    "answer": 0.4,
+                    "output": 0.4,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,J17,J18,J19)",
+                    "golden_formula": "=CHOOSE($D$5,J17,J18,J19)",
+                    "output_formula": "=CHOOSE($D$5,J17,J18,J19)"
+                },
+                {
+                    "cell": "Revenue Build!K14",
+                    "criterion": "font_color",
+                    "answer": 0.33,
+                    "output": 0.33,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,K17,K18,K19)",
+                    "golden_formula": "=CHOOSE($D$5,K17,K18,K19)",
+                    "output_formula": "=CHOOSE($D$5,K17,K18,K19)"
+                },
+                {
+                    "cell": "Revenue Build!L14",
+                    "criterion": "font_color",
+                    "answer": 0.31,
+                    "output": 0.31,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,L17,L18,L19)",
+                    "golden_formula": "=CHOOSE($D$5,L17,L18,L19)",
+                    "output_formula": "=CHOOSE($D$5,L17,L18,L19)"
+                },
+                {
+                    "cell": "Revenue Build!M14",
+                    "criterion": "font_color",
+                    "answer": 0.29,
+                    "output": 0.29,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,M17,M18,M19)",
+                    "golden_formula": "=CHOOSE($D$5,M17,M18,M19)",
+                    "output_formula": "=CHOOSE($D$5,M17,M18,M19)"
+                },
+                {
+                    "cell": "Revenue Build!N14",
+                    "criterion": "font_color",
+                    "answer": 0.08,
+                    "output": 0.08,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,N17,N18,N19)",
+                    "golden_formula": "=CHOOSE($D$5,N17,N18,N19)",
+                    "output_formula": "=CHOOSE($D$5,N17,N18,N19)"
+                },
+                {
+                    "cell": "Revenue Build!O14",
+                    "criterion": "font_color",
+                    "answer": 0.08,
+                    "output": 0.08,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,O17,O18,O19)",
+                    "golden_formula": "=CHOOSE($D$5,O17,O18,O19)",
+                    "output_formula": "=CHOOSE($D$5,O17,O18,O19)"
+                },
+                {
+                    "cell": "Revenue Build!P14",
+                    "criterion": "font_color",
+                    "answer": 0.06,
+                    "output": 0.06,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,P17,P18,P19)",
+                    "golden_formula": "=CHOOSE($D$5,P17,P18,P19)",
+                    "output_formula": "=CHOOSE($D$5,P17,P18,P19)"
+                },
+                {
+                    "cell": "Revenue Build!Q14",
+                    "criterion": "font_color",
+                    "answer": 0.03,
+                    "output": 0.03,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,Q17,Q18,Q19)",
+                    "golden_formula": "=CHOOSE($D$5,Q17,Q18,Q19)",
+                    "output_formula": "=CHOOSE($D$5,Q17,Q18,Q19)"
+                },
+                {
+                    "cell": "Revenue Build!R14",
+                    "criterion": "font_color",
+                    "answer": 0.02,
+                    "output": 0.02,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,R17,R18,R19)",
+                    "golden_formula": "=CHOOSE($D$5,R17,R18,R19)",
+                    "output_formula": "=CHOOSE($D$5,R17,R18,R19)"
+                },
+                {
+                    "cell": "Revenue Build!S14",
+                    "criterion": "font_color",
+                    "answer": 0.02,
+                    "output": 0.02,
+                    "datatable": false,
+                    "input_formula": "=CHOOSE($D$5,S17,S18,S19)",
+                    "golden_formula": "=CHOOSE($D$5,S17,S18,S19)",
+                    "output_formula": "=CHOOSE($D$5,S17,S18,S19)"
+                },
+                {
+                    "cell": "DCF!R50",
+                    "criterion": "value",
+                    "answer": "`",
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Supporting Schedules!F22",
+                    "criterion": "font_color",
+                    "answer": 32.1,
+                    "output": 32.1,
+                    "datatable": false,
+                    "input_formula": "='BS Ann'!B27",
+                    "golden_formula": "='BS Ann'!B27",
+                    "output_formula": "='BS Ann'!B27"
+                },
+                {
+                    "cell": "Supporting Schedules!G22",
+                    "criterion": "font_color",
+                    "answer": 36.8,
+                    "output": 36.8,
+                    "datatable": false,
+                    "input_formula": "='BS Ann'!C27",
+                    "golden_formula": "='BS Ann'!C27",
+                    "output_formula": "='BS Ann'!C27"
+                },
+                {
+                    "cell": "Supporting Schedules!H22",
+                    "criterion": "font_color",
+                    "answer": 56.6,
+                    "output": 56.6,
+                    "datatable": false,
+                    "input_formula": "='BS Ann'!D27",
+                    "golden_formula": "='BS Ann'!D27",
+                    "output_formula": "='BS Ann'!D27"
+                },
+                {
+                    "cell": "Supporting Schedules!I22",
+                    "criterion": "font_color",
+                    "answer": 97.2,
+                    "output": 97.2,
+                    "datatable": false,
+                    "input_formula": "='BS Ann'!E27",
+                    "golden_formula": "='BS Ann'!E27",
+                    "output_formula": "='BS Ann'!E27"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Supporting Schedules!AD75",
+                    "criterion": "font_color",
+                    "answer": 31.1,
+                    "output": 31.1,
+                    "datatable": false,
+                    "input_formula": "=AVERAGE(F76:I76)",
+                    "golden_formula": "=AVERAGE(F76:I76)",
+                    "output_formula": "=AVERAGE(F76:I76)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

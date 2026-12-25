@@ -1,0 +1,164 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 0.997,
+    "modification_accuracy": 0.8136,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 59,
+    "empty_total": 59,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "01_03",
+            "error_message": "Regression error at ZeroCouponBond!F30: answer=0, output=-3750",
+            "regression_accuracy": 0.997,
+            "modification_accuracy": 0.8136,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 59,
+            "empty_total": 59,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "ZeroCouponBond!F30",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": -3750,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=F27+K7"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "ZeroCouponBond!C31",
+                    "criterion": "value",
+                    "answer": 559.70737354035,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C29+(C9-C10)+C30",
+                    "output_formula": "=C29+C30"
+                },
+                {
+                    "cell": "ZeroCouponBond!D29",
+                    "criterion": "value",
+                    "answer": 559.70737354035,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C31",
+                    "output_formula": "=C31"
+                },
+                {
+                    "cell": "ZeroCouponBond!D31",
+                    "criterion": "value",
+                    "answer": 1078.75231310172,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D29+(D9-D10)+D30",
+                    "output_formula": "=D29+D30"
+                },
+                {
+                    "cell": "ZeroCouponBond!E29",
+                    "criterion": "value",
+                    "answer": 1078.75231310172,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D31",
+                    "output_formula": "=D31"
+                },
+                {
+                    "cell": "ZeroCouponBond!E31",
+                    "criterion": "value",
+                    "answer": 1554.10262375453,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E29+(E9-E10)+E30",
+                    "output_formula": "=E29+E30"
+                },
+                {
+                    "cell": "ZeroCouponBond!F11",
+                    "criterion": "value",
+                    "answer": 1155,
+                    "output": -157.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F10-F12",
+                    "output_formula": "=(F5-F6-F8-F26+F30)*F13"
+                },
+                {
+                    "cell": "ZeroCouponBond!F12",
+                    "criterion": "value",
+                    "answer": -364.324489713977,
+                    "output": 948.175510286023,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-F7*F13",
+                    "output_formula": "=F10-F11"
+                },
+                {
+                    "cell": "ZeroCouponBond!F21",
+                    "criterion": "value",
+                    "answer": 364.324489713977,
+                    "output": -948.175510286023,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-F12",
+                    "output_formula": "=-F12"
+                },
+                {
+                    "cell": "ZeroCouponBond!F22",
+                    "criterion": "value",
+                    "answer": 1312.5,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SUM(F20:F21)",
+                    "output_formula": "=F20+F21"
+                },
+                {
+                    "cell": "ZeroCouponBond!F29",
+                    "criterion": "value",
+                    "answer": 1554.10262375453,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E31",
+                    "output_formula": "=E31"
+                },
+                {
+                    "cell": "ZeroCouponBond!F31",
+                    "criterion": "value",
+                    "answer": 3022.5,
+                    "output": -3750,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F29+(F9-F10)+F30",
+                    "output_formula": "=F29+F30"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

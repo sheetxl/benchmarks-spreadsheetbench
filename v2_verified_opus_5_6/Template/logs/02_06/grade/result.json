@@ -1,0 +1,83 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9048,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 42,
+    "empty_total": 42,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "02_06",
+            "error_message": "Modification error at DebtWaterfall!B6: answer=74, output=-74",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9048,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 42,
+            "empty_total": 42,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "DebtWaterfall!B6",
+                    "criterion": "value",
+                    "answer": 74,
+                    "output": -74,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=B10*0.004",
+                    "output_formula": "=-B10*0.4%"
+                },
+                {
+                    "cell": "DebtWaterfall!C6",
+                    "criterion": "value",
+                    "answer": 76.8,
+                    "output": -76.8,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C10*0.004",
+                    "output_formula": "=-C10*0.4%"
+                },
+                {
+                    "cell": "DebtWaterfall!D6",
+                    "criterion": "value",
+                    "answer": 79.6,
+                    "output": -79.6,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D10*0.004",
+                    "output_formula": "=-D10*0.4%"
+                },
+                {
+                    "cell": "DebtWaterfall!E6",
+                    "criterion": "value",
+                    "answer": 82.4,
+                    "output": -82.4,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E10*0.004",
+                    "output_formula": "=-E10*0.4%"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 38,
+    "empty_total": 38,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 583,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "07_01",
+            "error_message": "Regression error at Executive Summary!I33: answer=0, output=-3.29989393055286e-06",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 38,
+            "empty_total": 38,
+            "nonempty_touched": 0,
+            "nonempty_total": 583,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Executive Summary!I33",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": -3.29989393055286e-06,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=ROUND(I20+I27+SUM(I29:I32),0)",
+                    "output_formula": "=I20+I27+SUM(I29:I32)"
+                },
+                {
+                    "cell": "Executive Summary!J20",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": -3.29989393055286e-06,
+                    "datatable": false,
+                    "input_formula": "=I33",
+                    "golden_formula": "=I33",
+                    "output_formula": "=I33"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

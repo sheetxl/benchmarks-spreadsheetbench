@@ -1,0 +1,1023 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9275,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 846,
+    "empty_total": 846,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 505,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "15_04",
+            "error_message": "Modification error at Consol_annual!O117: answer=0.0377294007365314, output=0.0352546000309532",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9275,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 846,
+            "empty_total": 846,
+            "nonempty_touched": 0,
+            "nonempty_total": 505,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Consol_annual!O117",
+                    "criterion": "value",
+                    "answer": 0.0377294007365314,
+                    "output": 0.0352546000309532,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(O40+O30*(1-O36))/AVERAGE(N114,O114)",
+                    "output_formula": "=(O40+O30*(1-O36))/O114"
+                },
+                {
+                    "cell": "Consol_annual!O118",
+                    "criterion": "value",
+                    "answer": 0.0358910605560927,
+                    "output": 0.0330440794015799,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(O40+O30*(1-O36))/AVERAGE(N115,O115)",
+                    "output_formula": "=(O40+O30*(1-O36))/O115"
+                },
+                {
+                    "cell": "Consol_annual!O119",
+                    "criterion": "value",
+                    "answer": 0.0984282673264219,
+                    "output": 0.0906206568014635,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=O25/AVERAGE(N115:O115)",
+                    "output_formula": "=O25/O115"
+                },
+                {
+                    "cell": "Consol_annual!O120",
+                    "criterion": "value",
+                    "answer": 0.0295065095456185,
+                    "output": 0.0292074164629179,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=O40/AVERAGE(N60,O60)",
+                    "output_formula": "=O40/O60"
+                },
+                {
+                    "cell": "Consol_annual!P117",
+                    "criterion": "value",
+                    "answer": 0.0539693330937399,
+                    "output": 0.0505371238478833,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(P40+P30*(1-P36))/AVERAGE(O114,P114)",
+                    "output_formula": "=(P40+P30*(1-P36))/P114"
+                },
+                {
+                    "cell": "Consol_annual!P118",
+                    "criterion": "value",
+                    "answer": 0.0515255154487653,
+                    "output": 0.0490442923889116,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(P40+P30*(1-P36))/AVERAGE(O115,P115)",
+                    "output_formula": "=(P40+P30*(1-P36))/P115"
+                },
+                {
+                    "cell": "Consol_annual!P119",
+                    "criterion": "value",
+                    "answer": 0.0987744581445181,
+                    "output": 0.0940179513703854,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=P25/AVERAGE(O115:P115)",
+                    "output_formula": "=P25/P115"
+                },
+                {
+                    "cell": "Consol_annual!P120",
+                    "criterion": "value",
+                    "answer": 0.0257973107867533,
+                    "output": 0.0235181628322441,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=P40/AVERAGE(O60,P60)",
+                    "output_formula": "=P40/P60"
+                },
+                {
+                    "cell": "Consol_annual!Q117",
+                    "criterion": "value",
+                    "answer": 0.113105046600759,
+                    "output": 0.114371796428058,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(Q40+Q30*(1-Q36))/AVERAGE(P114,Q114)",
+                    "output_formula": "=(Q40+Q30*(1-Q36))/Q114"
+                },
+                {
+                    "cell": "Consol_annual!Q118",
+                    "criterion": "value",
+                    "answer": 0.110579001390855,
+                    "output": 0.11267279645249,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(Q40+Q30*(1-Q36))/AVERAGE(P115,Q115)",
+                    "output_formula": "=(Q40+Q30*(1-Q36))/Q115"
+                },
+                {
+                    "cell": "Consol_annual!Q119",
+                    "criterion": "value",
+                    "answer": 0.156184211926733,
+                    "output": 0.159141534090293,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Q25/AVERAGE(P115:Q115)",
+                    "output_formula": "=Q25/Q115"
+                },
+                {
+                    "cell": "Consol_annual!Q120",
+                    "criterion": "value",
+                    "answer": 0.10607579347603,
+                    "output": 0.101060537597254,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Q40/AVERAGE(P60,Q60)",
+                    "output_formula": "=Q40/Q60"
+                },
+                {
+                    "cell": "Consol_annual!R117",
+                    "criterion": "value",
+                    "answer": 0.189783898526205,
+                    "output": 0.553295666513101,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(R40+R30*(1-R36))/AVERAGE(Q114,R114)",
+                    "output_formula": "=(R40+R30*(1-R36))/R114"
+                },
+                {
+                    "cell": "Consol_annual!R118",
+                    "criterion": "value",
+                    "answer": 0.184642998058756,
+                    "output": 0.507843949047827,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(R40+R30*(1-R36))/AVERAGE(Q115,R115)",
+                    "output_formula": "=(R40+R30*(1-R36))/R115"
+                },
+                {
+                    "cell": "Consol_annual!R119",
+                    "criterion": "value",
+                    "answer": 0.286346059312183,
+                    "output": 0.787569066166852,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=R25/AVERAGE(Q115:R115)",
+                    "output_formula": "=R25/R115"
+                },
+                {
+                    "cell": "Consol_annual!R120",
+                    "criterion": "value",
+                    "answer": 0.433516428642764,
+                    "output": -0.287693748784927,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=R40/AVERAGE(Q60,R60)",
+                    "output_formula": "=R40/R60"
+                },
+                {
+                    "cell": "Consol_annual!S117",
+                    "criterion": "value",
+                    "answer": -1.07409645531984,
+                    "output": -0.922473005039446,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(S40+S30*(1-S36))/AVERAGE(R114,S114)",
+                    "output_formula": "=(S40+S30*(1-S36))/S114"
+                },
+                {
+                    "cell": "Consol_annual!S118",
+                    "criterion": "value",
+                    "answer": -0.98739438763387,
+                    "output": -0.84895691690707,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(S40+S30*(1-S36))/AVERAGE(R115,S115)",
+                    "output_formula": "=(S40+S30*(1-S36))/S115"
+                },
+                {
+                    "cell": "Consol_annual!S119",
+                    "criterion": "value",
+                    "answer": 0.534196099577604,
+                    "output": 0.459299221669617,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=S25/AVERAGE(R115:S115)",
+                    "output_formula": "=S25/S115"
+                },
+                {
+                    "cell": "Consol_annual!S120",
+                    "criterion": "value",
+                    "answer": 0.0999727353784256,
+                    "output": 0.0857303541187473,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=S40/AVERAGE(R60,S60)",
+                    "output_formula": "=S40/S60"
+                },
+                {
+                    "cell": "Consol_annual!T117",
+                    "criterion": "value",
+                    "answer": 0.13457814150379,
+                    "output": 0.0780793948288464,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(T40+T30*(1-T36))/AVERAGE(S114,T114)",
+                    "output_formula": "=(T40+T30*(1-T36))/T114"
+                },
+                {
+                    "cell": "Consol_annual!T118",
+                    "criterion": "value",
+                    "answer": 0.131587722802523,
+                    "output": 0.0771167009070564,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(T40+T30*(1-T36))/AVERAGE(S115,T115)",
+                    "output_formula": "=(T40+T30*(1-T36))/T115"
+                },
+                {
+                    "cell": "Consol_annual!T119",
+                    "criterion": "value",
+                    "answer": 0.230274550898512,
+                    "output": 0.134951903490246,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=T25/AVERAGE(S115:T115)",
+                    "output_formula": "=T25/T115"
+                },
+                {
+                    "cell": "Consol_annual!T120",
+                    "criterion": "value",
+                    "answer": 0.205832513964143,
+                    "output": 0.072792512854659,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=T40/AVERAGE(S60,T60)",
+                    "output_formula": "=T40/T60"
+                },
+                {
+                    "cell": "Consol_annual!U117",
+                    "criterion": "value",
+                    "answer": 0.182833710548191,
+                    "output": 0.179852732019998,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(U40+U30*(1-U36))/AVERAGE(T114,U114)",
+                    "output_formula": "=(U40+U30*(1-U36))/U114"
+                },
+                {
+                    "cell": "Consol_annual!U118",
+                    "criterion": "value",
+                    "answer": 0.176880021037691,
+                    "output": 0.170614819103654,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(U40+U30*(1-U36))/AVERAGE(T115,U115)",
+                    "output_formula": "=(U40+U30*(1-U36))/U115"
+                },
+                {
+                    "cell": "Consol_annual!U119",
+                    "criterion": "value",
+                    "answer": 0.203075608067547,
+                    "output": 0.195882541914816,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=U25/AVERAGE(T115:U115)",
+                    "output_formula": "=U25/U115"
+                },
+                {
+                    "cell": "Consol_annual!U120",
+                    "criterion": "value",
+                    "answer": 0.20931782557726,
+                    "output": 0.199262695924765,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=U40/AVERAGE(T60,U60)",
+                    "output_formula": "=U40/U60"
+                },
+                {
+                    "cell": "Consol_annual!V118",
+                    "criterion": "value",
+                    "answer": 0.224441657376029,
+                    "output": 0.201736663792721,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(V40+V30*(1-V36))/AVERAGE(U115,V115)",
+                    "output_formula": "=(V40+V30*(1-V36))/V115"
+                },
+                {
+                    "cell": "Consol_annual!V119",
+                    "criterion": "value",
+                    "answer": 0.300397293955161,
+                    "output": 0.270008467248771,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=V25/AVERAGE(U115:V115)",
+                    "output_formula": "=V25/V115"
+                },
+                {
+                    "cell": "Consol_annual!V120",
+                    "criterion": "value",
+                    "answer": 0.275291939920334,
+                    "output": 0.232964083849889,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=V40/AVERAGE(U60,V60)",
+                    "output_formula": "=V40/V60"
+                },
+                {
+                    "cell": "Consol_annual!W117",
+                    "criterion": "value",
+                    "answer": 0.3114600932847,
+                    "output": 0.249467969070811,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(W40+W30*(1-W36))/AVERAGE(V114,W114)",
+                    "output_formula": "=(W40+W30*(1-W36))/W114"
+                },
+                {
+                    "cell": "Consol_annual!W118",
+                    "criterion": "value",
+                    "answer": 0.256473255121309,
+                    "output": 0.219299320620378,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(W40+W30*(1-W36))/AVERAGE(V115,W115)",
+                    "output_formula": "=(W40+W30*(1-W36))/W115"
+                },
+                {
+                    "cell": "Consol_annual!W119",
+                    "criterion": "value",
+                    "answer": 0.329732034494485,
+                    "output": 0.281939772305746,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=W25/AVERAGE(V115:W115)",
+                    "output_formula": "=W25/W115"
+                },
+                {
+                    "cell": "Consol_annual!W120",
+                    "criterion": "value",
+                    "answer": 0.295582980867091,
+                    "output": 0.239805984103037,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=W40/AVERAGE(V60,W60)",
+                    "output_formula": "=W40/W60"
+                },
+                {
+                    "cell": "Consol_annual!X117",
+                    "criterion": "value",
+                    "answer": 0.185180163542794,
+                    "output": 0.147330007543648,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(X40+X30*(1-X36))/AVERAGE(W114,X114)",
+                    "output_formula": "=(X40+X30*(1-X36))/X114"
+                },
+                {
+                    "cell": "Consol_annual!X118",
+                    "criterion": "value",
+                    "answer": 0.170324744532208,
+                    "output": 0.139325633859197,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(X40+X30*(1-X36))/AVERAGE(W115,X115)",
+                    "output_formula": "=(X40+X30*(1-X36))/X115"
+                },
+                {
+                    "cell": "Consol_annual!X119",
+                    "criterion": "value",
+                    "answer": 0.234858257064885,
+                    "output": 0.192114044395021,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=X25/AVERAGE(W115:X115)",
+                    "output_formula": "=X25/X115"
+                },
+                {
+                    "cell": "Consol_annual!X120",
+                    "criterion": "value",
+                    "answer": 0.210342225175156,
+                    "output": 0.192563451685436,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=X40/AVERAGE(W60,X60)",
+                    "output_formula": "=X40/X60"
+                },
+                {
+                    "cell": "Consol_annual!Y117",
+                    "criterion": "value",
+                    "answer": 0.139542355450471,
+                    "output": 0.126099042455396,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(Y40+Y30*(1-Y36))/AVERAGE(X114,Y114)",
+                    "output_formula": "=(Y40+Y30*(1-Y36))/Y114"
+                },
+                {
+                    "cell": "Consol_annual!Y118",
+                    "criterion": "value",
+                    "answer": 0.131617291692617,
+                    "output": 0.118687835984381,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(Y40+Y30*(1-Y36))/AVERAGE(X115,Y115)",
+                    "output_formula": "=(Y40+Y30*(1-Y36))/Y115"
+                },
+                {
+                    "cell": "Consol_annual!Y119",
+                    "criterion": "value",
+                    "answer": 0.187555174228122,
+                    "output": 0.16913064742889,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Y25/AVERAGE(X115:Y115)",
+                    "output_formula": "=Y25/Y115"
+                },
+                {
+                    "cell": "Consol_annual!Y120",
+                    "criterion": "value",
+                    "answer": 0.178886101348559,
+                    "output": 0.164199589173424,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Y40/AVERAGE(X60,Y60)",
+                    "output_formula": "=Y40/Y60"
+                },
+                {
+                    "cell": "Consol_annual!Z117",
+                    "criterion": "value",
+                    "answer": 0.107025561807088,
+                    "output": 0.103230610089932,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(Z40+Z30*(1-Z36))/AVERAGE(Y114,Z114)",
+                    "output_formula": "=(Z40+Z30*(1-Z36))/Z114"
+                },
+                {
+                    "cell": "Consol_annual!Z118",
+                    "criterion": "value",
+                    "answer": 0.100585448105189,
+                    "output": 0.0968848962647631,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(Z40+Z30*(1-Z36))/AVERAGE(Y115,Z115)",
+                    "output_formula": "=(Z40+Z30*(1-Z36))/Z115"
+                },
+                {
+                    "cell": "Consol_annual!Z119",
+                    "criterion": "value",
+                    "answer": 0.144748700081409,
+                    "output": 0.139423376403124,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Z25/AVERAGE(Y115:Z115)",
+                    "output_formula": "=Z25/Z115"
+                },
+                {
+                    "cell": "Consol_annual!Z120",
+                    "criterion": "value",
+                    "answer": 0.125453051956184,
+                    "output": 0.118048292659979,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Z40/AVERAGE(Y60,Z60)",
+                    "output_formula": "=Z40/Z60"
+                },
+                {
+                    "cell": "Consol_annual!AA117",
+                    "criterion": "value",
+                    "answer": 0.142776722894577,
+                    "output": 0.138372986099474,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(AA40+AA30*(1-AA36))/AVERAGE(Z114,AA114)",
+                    "output_formula": "=(AA40+AA30*(1-AA36))/AA114"
+                },
+                {
+                    "cell": "Consol_annual!AA118",
+                    "criterion": "value",
+                    "answer": 0.130576493240256,
+                    "output": 0.123586325062557,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(AA40+AA30*(1-AA36))/AVERAGE(Z115,AA115)",
+                    "output_formula": "=(AA40+AA30*(1-AA36))/AA115"
+                },
+                {
+                    "cell": "Consol_annual!AA119",
+                    "criterion": "value",
+                    "answer": 0.189167126030631,
+                    "output": 0.179040417985156,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AA25/AVERAGE(Z115:AA115)",
+                    "output_formula": "=AA25/AA115"
+                },
+                {
+                    "cell": "Consol_annual!AA120",
+                    "criterion": "value",
+                    "answer": 0.16559008268602,
+                    "output": 0.152928371818766,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AA40/AVERAGE(Z60,AA60)",
+                    "output_formula": "=AA40/AA60"
+                },
+                {
+                    "cell": "Consol_annual!AB117",
+                    "criterion": "value",
+                    "answer": 0.18232382720534,
+                    "output": 0.177584576724744,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(AB40+AB30*(1-AB36))/AVERAGE(AA114,AB114)",
+                    "output_formula": "=(AB40+AB30*(1-AB36))/AB114"
+                },
+                {
+                    "cell": "Consol_annual!AB118",
+                    "criterion": "value",
+                    "answer": 0.155504205242898,
+                    "output": 0.145258101652991,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(AB40+AB30*(1-AB36))/AVERAGE(AA115,AB115)",
+                    "output_formula": "=(AB40+AB30*(1-AB36))/AB115"
+                },
+                {
+                    "cell": "Consol_annual!AB119",
+                    "criterion": "value",
+                    "answer": 0.219391783826178,
+                    "output": 0.204936155823409,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AB25/AVERAGE(AA115:AB115)",
+                    "output_formula": "=AB25/AB115"
+                },
+                {
+                    "cell": "Consol_annual!AB120",
+                    "criterion": "value",
+                    "answer": 0.194212608376377,
+                    "output": 0.177022598115582,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AB40/AVERAGE(AA60,AB60)",
+                    "output_formula": "=AB40/AB60"
+                },
+                {
+                    "cell": "Formats!E22",
+                    "criterion": "value",
+                    "answer": 0.205832513964143,
+                    "output": 0.072792512854659,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!T120",
+                    "golden_formula": "=Consol_annual!T120",
+                    "output_formula": "=Consol_annual!T120"
+                },
+                {
+                    "cell": "Formats!E23",
+                    "criterion": "value",
+                    "answer": 0.13457814150379,
+                    "output": 0.0780793948288464,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!T117",
+                    "golden_formula": "=Consol_annual!T117",
+                    "output_formula": "=Consol_annual!T117"
+                },
+                {
+                    "cell": "Formats!F22",
+                    "criterion": "value",
+                    "answer": 0.20931782557726,
+                    "output": 0.199262695924765,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!U120",
+                    "golden_formula": "=Consol_annual!U120",
+                    "output_formula": "=Consol_annual!U120"
+                },
+                {
+                    "cell": "Formats!F23",
+                    "criterion": "value",
+                    "answer": 0.182833710548191,
+                    "output": 0.179852732019998,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!U117",
+                    "golden_formula": "=Consol_annual!U117",
+                    "output_formula": "=Consol_annual!U117"
+                },
+                {
+                    "cell": "Formats!G22",
+                    "criterion": "value",
+                    "answer": 0.275291939920334,
+                    "output": 0.232964083849889,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!V120",
+                    "golden_formula": "=Consol_annual!V120",
+                    "output_formula": "=Consol_annual!V120"
+                },
+                {
+                    "cell": "Formats!H22",
+                    "criterion": "value",
+                    "answer": 0.295582980867091,
+                    "output": 0.239805984103037,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!W120",
+                    "golden_formula": "=Consol_annual!W120",
+                    "output_formula": "=Consol_annual!W120"
+                },
+                {
+                    "cell": "Formats!H23",
+                    "criterion": "value",
+                    "answer": 0.3114600932847,
+                    "output": 0.249467969070811,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!W117",
+                    "golden_formula": "=Consol_annual!W117",
+                    "output_formula": "=Consol_annual!W117"
+                },
+                {
+                    "cell": "Formats!I22",
+                    "criterion": "value",
+                    "answer": 0.210342225175156,
+                    "output": 0.192563451685436,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!X120",
+                    "golden_formula": "=Consol_annual!X120",
+                    "output_formula": "=Consol_annual!X120"
+                },
+                {
+                    "cell": "Formats!I23",
+                    "criterion": "value",
+                    "answer": 0.185180163542794,
+                    "output": 0.147330007543648,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!X117",
+                    "golden_formula": "=Consol_annual!X117",
+                    "output_formula": "=Consol_annual!X117"
+                },
+                {
+                    "cell": "Formats!J22",
+                    "criterion": "value",
+                    "answer": 0.178886101348559,
+                    "output": 0.164199589173424,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Y120",
+                    "golden_formula": "=Consol_annual!Y120",
+                    "output_formula": "=Consol_annual!Y120"
+                },
+                {
+                    "cell": "Formats!J23",
+                    "criterion": "value",
+                    "answer": 0.139542355450471,
+                    "output": 0.126099042455396,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Y117",
+                    "golden_formula": "=Consol_annual!Y117",
+                    "output_formula": "=Consol_annual!Y117"
+                },
+                {
+                    "cell": "Formats!K22",
+                    "criterion": "value",
+                    "answer": 0.125453051956184,
+                    "output": 0.118048292659979,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Z120",
+                    "golden_formula": "=Consol_annual!Z120",
+                    "output_formula": "=Consol_annual!Z120"
+                },
+                {
+                    "cell": "Formats!K23",
+                    "criterion": "value",
+                    "answer": 0.107025561807088,
+                    "output": 0.103230610089932,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Z117",
+                    "golden_formula": "=Consol_annual!Z117",
+                    "output_formula": "=Consol_annual!Z117"
+                },
+                {
+                    "cell": "Formats!L22",
+                    "criterion": "value",
+                    "answer": 0.16559008268602,
+                    "output": 0.152928371818766,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AA120",
+                    "golden_formula": "=Consol_annual!AA120",
+                    "output_formula": "=Consol_annual!AA120"
+                },
+                {
+                    "cell": "Formats!L23",
+                    "criterion": "value",
+                    "answer": 0.142776722894577,
+                    "output": 0.138372986099474,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AA117",
+                    "golden_formula": "=Consol_annual!AA117",
+                    "output_formula": "=Consol_annual!AA117"
+                },
+                {
+                    "cell": "Formats!M22",
+                    "criterion": "value",
+                    "answer": 0.194212608376377,
+                    "output": 0.177022598115582,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AB120",
+                    "golden_formula": "=Consol_annual!AB120",
+                    "output_formula": "=Consol_annual!AB120"
+                },
+                {
+                    "cell": "Formats!M23",
+                    "criterion": "value",
+                    "answer": 0.18232382720534,
+                    "output": 0.177584576724744,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AB117",
+                    "golden_formula": "=Consol_annual!AB117",
+                    "output_formula": "=Consol_annual!AB117"
+                },
+                {
+                    "cell": "Formats!AL19",
+                    "criterion": "value",
+                    "answer": 0.205832513964143,
+                    "output": 0.072792512854659,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!T120",
+                    "golden_formula": "=Consol_annual!T120",
+                    "output_formula": "=Consol_annual!T120"
+                },
+                {
+                    "cell": "Formats!AL20",
+                    "criterion": "value",
+                    "answer": 0.131587722802523,
+                    "output": 0.0771167009070564,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!T118",
+                    "golden_formula": "=Consol_annual!T118",
+                    "output_formula": "=Consol_annual!T118"
+                },
+                {
+                    "cell": "Formats!AL21",
+                    "criterion": "value",
+                    "answer": 0.13457814150379,
+                    "output": 0.0780793948288464,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!T117",
+                    "golden_formula": "=Consol_annual!T117",
+                    "output_formula": "=Consol_annual!T117"
+                },
+                {
+                    "cell": "Formats!AM19",
+                    "criterion": "value",
+                    "answer": 0.20931782557726,
+                    "output": 0.199262695924765,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!U120",
+                    "golden_formula": "=Consol_annual!U120",
+                    "output_formula": "=Consol_annual!U120"
+                },
+                {
+                    "cell": "Formats!AM20",
+                    "criterion": "value",
+                    "answer": 0.176880021037691,
+                    "output": 0.170614819103654,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!U118",
+                    "golden_formula": "=Consol_annual!U118",
+                    "output_formula": "=Consol_annual!U118"
+                },
+                {
+                    "cell": "Formats!AM21",
+                    "criterion": "value",
+                    "answer": 0.182833710548191,
+                    "output": 0.179852732019998,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!U117",
+                    "golden_formula": "=Consol_annual!U117",
+                    "output_formula": "=Consol_annual!U117"
+                },
+                {
+                    "cell": "Formats!AN19",
+                    "criterion": "value",
+                    "answer": 0.275291939920334,
+                    "output": 0.232964083849889,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!V120",
+                    "golden_formula": "=Consol_annual!V120",
+                    "output_formula": "=Consol_annual!V120"
+                },
+                {
+                    "cell": "Formats!AN20",
+                    "criterion": "value",
+                    "answer": 0.224441657376029,
+                    "output": 0.201736663792721,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!V118",
+                    "golden_formula": "=Consol_annual!V118",
+                    "output_formula": "=Consol_annual!V118"
+                },
+                {
+                    "cell": "Formats!AO19",
+                    "criterion": "value",
+                    "answer": 0.295582980867091,
+                    "output": 0.239805984103037,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!W120",
+                    "golden_formula": "=Consol_annual!W120",
+                    "output_formula": "=Consol_annual!W120"
+                },
+                {
+                    "cell": "Formats!AO20",
+                    "criterion": "value",
+                    "answer": 0.256473255121309,
+                    "output": 0.219299320620378,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!W118",
+                    "golden_formula": "=Consol_annual!W118",
+                    "output_formula": "=Consol_annual!W118"
+                },
+                {
+                    "cell": "Formats!AO21",
+                    "criterion": "value",
+                    "answer": 0.3114600932847,
+                    "output": 0.249467969070811,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!W117",
+                    "golden_formula": "=Consol_annual!W117",
+                    "output_formula": "=Consol_annual!W117"
+                },
+                {
+                    "cell": "Formats!AP19",
+                    "criterion": "value",
+                    "answer": 0.210342225175156,
+                    "output": 0.192563451685436,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!X120",
+                    "golden_formula": "=Consol_annual!X120",
+                    "output_formula": "=Consol_annual!X120"
+                },
+                {
+                    "cell": "Formats!AP20",
+                    "criterion": "value",
+                    "answer": 0.170324744532208,
+                    "output": 0.139325633859197,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!X118",
+                    "golden_formula": "=Consol_annual!X118",
+                    "output_formula": "=Consol_annual!X118"
+                },
+                {
+                    "cell": "Formats!AP21",
+                    "criterion": "value",
+                    "answer": 0.185180163542794,
+                    "output": 0.147330007543648,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!X117",
+                    "golden_formula": "=Consol_annual!X117",
+                    "output_formula": "=Consol_annual!X117"
+                },
+                {
+                    "cell": "Formats!AQ19",
+                    "criterion": "value",
+                    "answer": 0.178886101348559,
+                    "output": 0.164199589173424,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Y120",
+                    "golden_formula": "=Consol_annual!Y120",
+                    "output_formula": "=Consol_annual!Y120"
+                },
+                {
+                    "cell": "Formats!AQ20",
+                    "criterion": "value",
+                    "answer": 0.131617291692617,
+                    "output": 0.118687835984381,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Y118",
+                    "golden_formula": "=Consol_annual!Y118",
+                    "output_formula": "=Consol_annual!Y118"
+                },
+                {
+                    "cell": "Formats!AQ21",
+                    "criterion": "value",
+                    "answer": 0.139542355450471,
+                    "output": 0.126099042455396,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Y117",
+                    "golden_formula": "=Consol_annual!Y117",
+                    "output_formula": "=Consol_annual!Y117"
+                },
+                {
+                    "cell": "Formats!AR19",
+                    "criterion": "value",
+                    "answer": 0.125453051956184,
+                    "output": 0.118048292659979,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Z120",
+                    "golden_formula": "=Consol_annual!Z120",
+                    "output_formula": "=Consol_annual!Z120"
+                },
+                {
+                    "cell": "Formats!AR20",
+                    "criterion": "value",
+                    "answer": 0.100585448105189,
+                    "output": 0.0968848962647631,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Z118",
+                    "golden_formula": "=Consol_annual!Z118",
+                    "output_formula": "=Consol_annual!Z118"
+                },
+                {
+                    "cell": "Formats!AR21",
+                    "criterion": "value",
+                    "answer": 0.107025561807088,
+                    "output": 0.103230610089932,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!Z117",
+                    "golden_formula": "=Consol_annual!Z117",
+                    "output_formula": "=Consol_annual!Z117"
+                },
+                {
+                    "cell": "Formats!AS19",
+                    "criterion": "value",
+                    "answer": 0.16559008268602,
+                    "output": 0.152928371818766,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AA120",
+                    "golden_formula": "=Consol_annual!AA120",
+                    "output_formula": "=Consol_annual!AA120"
+                },
+                {
+                    "cell": "Formats!AS20",
+                    "criterion": "value",
+                    "answer": 0.130576493240256,
+                    "output": 0.123586325062557,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AA118",
+                    "golden_formula": "=Consol_annual!AA118",
+                    "output_formula": "=Consol_annual!AA118"
+                },
+                {
+                    "cell": "Formats!AS21",
+                    "criterion": "value",
+                    "answer": 0.142776722894577,
+                    "output": 0.138372986099474,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AA117",
+                    "golden_formula": "=Consol_annual!AA117",
+                    "output_formula": "=Consol_annual!AA117"
+                },
+                {
+                    "cell": "Formats!AT19",
+                    "criterion": "value",
+                    "answer": 0.194212608376377,
+                    "output": 0.177022598115582,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AB120",
+                    "golden_formula": "=Consol_annual!AB120",
+                    "output_formula": "=Consol_annual!AB120"
+                },
+                {
+                    "cell": "Formats!AT20",
+                    "criterion": "value",
+                    "answer": 0.155504205242898,
+                    "output": 0.145258101652991,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AB118",
+                    "golden_formula": "=Consol_annual!AB118",
+                    "output_formula": "=Consol_annual!AB118"
+                },
+                {
+                    "cell": "Formats!AT21",
+                    "criterion": "value",
+                    "answer": 0.18232382720534,
+                    "output": 0.177584576724744,
+                    "datatable": false,
+                    "input_formula": "=Consol_annual!AB117",
+                    "golden_formula": "=Consol_annual!AB117",
+                    "output_formula": "=Consol_annual!AB117"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

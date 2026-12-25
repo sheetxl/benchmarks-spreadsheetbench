@@ -1,0 +1,83 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.998,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 295,
+    "empty_total": 295,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 1699,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "15_03",
+            "error_message": "Modification error at IS_BS_CF!AC156: answer=1342.58, output=1807.50418693315",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.998,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 295,
+            "empty_total": 295,
+            "nonempty_touched": 0,
+            "nonempty_total": 1699,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "IS_BS_CF!AC156",
+                    "criterion": "value",
+                    "answer": 1342.58,
+                    "output": 1807.50418693315,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AC137",
+                    "output_formula": "=AC104"
+                },
+                {
+                    "cell": "IS_BS_CF!AH156",
+                    "criterion": "value",
+                    "answer": 1807.50418693315,
+                    "output": 2040.63991695739,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AH137",
+                    "output_formula": "=AH104"
+                },
+                {
+                    "cell": "IS_BS_CF!AM156",
+                    "criterion": "value",
+                    "answer": 2040.63991695739,
+                    "output": 3972.77489988583,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AM137",
+                    "output_formula": "=AM104"
+                },
+                {
+                    "cell": "IS_BS_CF!AR156",
+                    "criterion": "value",
+                    "answer": 3972.77489988583,
+                    "output": 7794.6753986117,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AR137",
+                    "output_formula": "=AR104"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.0291,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.0291,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 3,
+    "nonempty_total": 103,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "10_10",
+            "error_message": "Regression error at 4-Wall Analysis!DX96: answer=4.767569733276, output=3.987251373276",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.0291,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 3,
+            "nonempty_total": 103,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "4-Wall Analysis!DX96",
+                    "criterion": "value",
+                    "answer": 4.767569733276,
+                    "output": 3.987251373276,
+                    "datatable": false,
+                    "input_formula": "=SUM(Model!K289:M289)",
+                    "golden_formula": "=SUM(Model!K289:M289)",
+                    "output_formula": "=(Model!K289/2)+SUM(Model!L289:M289)"
+                },
+                {
+                    "cell": "4-Wall Analysis!DX97",
+                    "criterion": "value",
+                    "answer": 15.2721668570583,
+                    "output": 14.4918484970583,
+                    "datatable": false,
+                    "input_formula": "=SUM(DX94:DX96)",
+                    "golden_formula": "=SUM(DX94:DX96)",
+                    "output_formula": "=SUM(DX94:DX96)"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

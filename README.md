@@ -6,25 +6,26 @@ Write-up: <https://www.sheetxl.com/benchmarks/spreadsheetbench>
 
 | Benchmark | Model | Score | Folder |
 | --- | --- | --- | --- |
+| SpreadsheetBench 2 Verified, 247 tasks | Claude Opus 5.6 (`claude-opus-5-6`) | **199/247 = 80.57%**, $3.12 a task | [`v2_verified_opus_5_6/`](v2_verified_opus_5_6/) |
 | SpreadsheetBench 2 Verified, 247 tasks | Claude Opus 5.5 (`claude-opus-5-5`) | **178/247 = 72.06%**, $2.72 a task | [`v2_verified/`](v2_verified/) |
 | SpreadsheetBench Verified-400 | Claude Opus 5.5 (`claude-opus-5-5`) | **388/400 = 97.00%** | [`verified_400/`](verified_400/) |
 
-Both runs are Claude Code with SheetXL as the agent's spreadsheet engine.
+Every run is Claude Code with SheetXL as the agent's spreadsheet engine.
 
 ## SpreadsheetBench 2 Verified
 
-**178/247 = 72.06%** with Claude Opus 5.5, higher than every entry on the [leaderboard](https://spreadsheetbench.github.io/leaderboard/?dataset=v2-verified) (Fable 5.2, 173/247 = 70.04%), at $2.72 a task against its $16.42.
+**199/247 = 80.57%** with Claude Opus 5.6, 26 tasks above the best Excel run on the [leaderboard](https://spreadsheetbench.github.io/leaderboard/?dataset=v2-verified) (Fable 5.2, 173/247 = 70.04%, read 2026-12-25), at $3.12 a task against its $16.42.
 
-**Same model, same agent, 19 more tasks.** The benchmark authors ran Opus 5.5 in Claude Code without SheetXL and passed 159. With SheetXL it passes 178.
+**178/247 = 72.06%** with Claude Opus 5.5 the day before, with the same SheetXL build, skill and prompts, at $2.72 a task. The benchmark authors ran Opus 5.5 in Claude Code without SheetXL and passed 159: same model, same agent, 19 fewer tasks.
 
-| Category | Tasks | SheetXL + Opus 5.5 | Opus 5.5, Claude Code (leaderboard) | Fable 5.2 (leaderboard) |
-| --- | --- | --- | --- | --- |
-| Debugging | 99 | 72 | 60 | 76 |
-| Financial Model | 67 | 47 | 48 | 49 |
-| Template | 81 | 59 | 51 | 48 |
-| **Overall** | **247** | **178 (72.06%)** | 159 (64.37%) | 173 (70.04%) |
+| Category | Tasks | SheetXL + Opus 5.6 | SheetXL + Opus 5.5 | Opus 5.5, Claude Code (leaderboard) | Fable 5.2 (leaderboard) |
+| --- | --- | --- | --- | --- | --- |
+| Debugging | 99 | 89 | 72 | 60 | 76 |
+| Financial Model | 67 | 51 | 47 | 48 | 49 |
+| Template | 81 | 59 | 59 | 51 | 48 |
+| **Overall** | **247** | **199 (80.57%)** | 178 (72.06%) | 159 (64.37%) | 173 (70.04%) |
 
-The run, the files and how to re-grade them: [`v2_verified/README.md`](v2_verified/README.md).
+The runs, the files and how to re-grade them: [Opus 5.6](v2_verified_opus_5_6/README.md), [Opus 5.5](v2_verified/README.md).
 
 ## SpreadsheetBench Verified-400
 

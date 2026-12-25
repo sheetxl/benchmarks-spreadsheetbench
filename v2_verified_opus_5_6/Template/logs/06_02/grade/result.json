@@ -1,0 +1,83 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 0.9833,
+    "modification_accuracy": 1.0,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 40,
+    "empty_total": 40,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_02",
+            "error_message": "Regression error at WC_Forecast!C29: answer=0, output=n/a",
+            "regression_accuracy": 0.9833,
+            "modification_accuracy": 1.0,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 40,
+            "empty_total": 40,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "WC_Forecast!C29",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": "n/a",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-(C24-C14)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!C30",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": "n/a",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=-(C25-C15)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!C31",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": "n/a",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C26-C16",
+                    "output_formula": null
+                },
+                {
+                    "cell": "WC_Forecast!C32",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": "n/a",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C29+C30+C31",
+                    "output_formula": null
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

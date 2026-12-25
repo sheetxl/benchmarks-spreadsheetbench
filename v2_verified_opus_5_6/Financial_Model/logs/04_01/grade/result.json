@@ -1,0 +1,324 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.976,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 158,
+    "empty_total": 158,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 92,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "04_01",
+            "error_message": "Regression error at Financials!Q46: answer=None, output=0.0675185532368938",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.976,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 158,
+            "empty_total": 158,
+            "nonempty_touched": 0,
+            "nonempty_total": 92,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Financials!Q46",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 0.0675185532368938,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E46*J46<=0,\"NA\",((J46/E46)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q48",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E48*J48<=0,\"NA\",((J48/E48)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q54",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E54*J54<=0,\"NA\",((J54/E54)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q55",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E55*J55<=0,\"NA\",((J55/E55)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q102",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": -0.0360334742266902,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E102*J102<=0,\"NA\",((J102/E102)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q113",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E113*J113<=0,\"NA\",((J113/E113)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q121",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 0.0514769432634719,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E121*J121<=0,\"NA\",((J121/E121)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q122",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": -0.199421886684697,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E122*J122<=0,\"NA\",((J122/E122)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q123",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": -0.204084115563155,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E123*J123<=0,\"NA\",((J123/E123)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q124",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 0.130602067439629,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E124*J124<=0,\"NA\",((J124/E124)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q125",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": -0.0983872137367277,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(E125*J125<=0,\"NA\",((J125/E125)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R46",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 0.0227779142613251,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J46*O46<=0,\"NA\",((O46/J46)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R48",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J48*O48<=0,\"NA\",((O48/J48)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R54",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J54*O54<=0,\"NA\",((O54/J54)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R55",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J55*O55<=0,\"NA\",((O55/J55)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R102",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 0.163820747990175,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J102*O102<=0,\"NA\",((O102/J102)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R113",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": -0.0691269050557264,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J113*O113<=0,\"NA\",((O113/J113)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R121",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J121*O121<=0,\"NA\",((O121/J121)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R122",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J122*O122<=0,\"NA\",((O122/J122)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R123",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J123*O123<=0,\"NA\",((O123/J123)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R124",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J124*O124<=0,\"NA\",((O124/J124)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R125",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(J125*O125<=0,\"NA\",((O125/J125)^(1/5)-1))"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Financials!Q100",
+                    "criterion": "value",
+                    "answer": -1.69516581312485,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(J100=0,\"NA\",((J100/E100)^(1/5)-1))",
+                    "output_formula": "=IF(E100*J100<=0,\"NA\",((J100/E100)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q112",
+                    "criterion": "value",
+                    "answer": -1.78738730859067,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(J112=0,\"NA\",((J112/E112)^(1/5)-1))",
+                    "output_formula": "=IF(E112*J112<=0,\"NA\",((J112/E112)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q117",
+                    "criterion": "value",
+                    "answer": -2.35700658517398,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(J117=0,\"NA\",((J117/E117)^(1/5)-1))",
+                    "output_formula": "=IF(E117*J117<=0,\"NA\",((J117/E117)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!Q129",
+                    "criterion": "value",
+                    "answer": -1.94163868448025,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(J129=0,\"NA\",((J129/E129)^(1/5)-1))",
+                    "output_formula": "=IF(E129*J129<=0,\"NA\",((J129/E129)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R100",
+                    "criterion": "value",
+                    "answer": -2.94417338075201,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(O100=0,\"NA\",((O100/J100)^(1/5)-1))",
+                    "output_formula": "=IF(J100*O100<=0,\"NA\",((O100/J100)^(1/5)-1))"
+                },
+                {
+                    "cell": "Financials!R112",
+                    "criterion": "value",
+                    "answer": -2.03516049377211,
+                    "output": "NA",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=IF(O112=0,\"NA\",((O112/J112)^(1/5)-1))",
+                    "output_formula": "=IF(J112*O112<=0,\"NA\",((O112/J112)^(1/5)-1))"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

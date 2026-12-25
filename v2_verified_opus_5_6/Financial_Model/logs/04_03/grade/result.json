@@ -1,0 +1,73 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9769,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.9,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.9,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 27,
+    "empty_total": 30,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 100,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "04_03",
+            "error_message": "Modification error at Valuation!D99: answer=0.173057798270879, output=None",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9769,
+            "accuracy": 0.0,
+            "empty_fill_rate": 0.9,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 27,
+            "empty_total": 30,
+            "nonempty_touched": 0,
+            "nonempty_total": 100,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Valuation!D99",
+                    "criterion": "value",
+                    "answer": 0.173057798270879,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D95/D97-1",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Valuation!G97",
+                    "criterion": "value",
+                    "answer": -0.0809359293030052,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G95/D95-1",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Valuation!G99",
+                    "criterion": "value",
+                    "answer": 0.0781152752416885,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G95/D97-1",
+                    "output_formula": null
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

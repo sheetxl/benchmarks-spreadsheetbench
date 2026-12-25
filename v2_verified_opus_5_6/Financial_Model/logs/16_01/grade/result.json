@@ -1,0 +1,63 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 41,
+    "empty_total": 41,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 317,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "16_01",
+            "error_message": "Regression error at Income Statement!C54: answer=None, output=733158.13",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 41,
+            "empty_total": 41,
+            "nonempty_touched": 0,
+            "nonempty_total": 317,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Income Statement!C54",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 733158.13,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "='Balance Sheet'!C6"
+                },
+                {
+                    "cell": "Income Statement!D54",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 1826125.72,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "='Balance Sheet'!D6"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

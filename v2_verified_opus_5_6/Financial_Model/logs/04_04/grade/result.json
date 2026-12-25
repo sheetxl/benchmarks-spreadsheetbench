@@ -1,0 +1,953 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.5845,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.85,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.85,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 34,
+    "empty_total": 40,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 179,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "04_04",
+            "error_message": "Modification error at Final Output!D8: answer=80.65, output=0",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.5845,
+            "accuracy": 0.0,
+            "empty_fill_rate": 0.85,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 34,
+            "empty_total": 40,
+            "nonempty_touched": 0,
+            "nonempty_total": 179,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Final Output!D8",
+                    "criterion": "value",
+                    "answer": 80.65,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=Valuation!D97",
+                    "golden_formula": "=Valuation!D97",
+                    "output_formula": "=Valuation!D97"
+                },
+                {
+                    "cell": "Final Output!D9",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=Valuation!D95",
+                    "golden_formula": "=Valuation!D95",
+                    "output_formula": "=Valuation!D95"
+                },
+                {
+                    "cell": "Final Output!D10",
+                    "criterion": "value",
+                    "answer": 86.9499969482422,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=Valuation!G95",
+                    "golden_formula": "=Valuation!G95",
+                    "output_formula": "=Valuation!G95"
+                },
+                {
+                    "cell": "Final Output!D28",
+                    "criterion": "value",
+                    "answer": 20.9329613466668,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!K38",
+                    "golden_formula": "='Ratio_Analysis '!K38",
+                    "output_formula": "='Ratio_Analysis '!K38"
+                },
+                {
+                    "cell": "Final Output!D29",
+                    "criterion": "value",
+                    "answer": 13.099661407833,
+                    "output": 1.10360472904429,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!K39",
+                    "golden_formula": "='Ratio_Analysis '!K39",
+                    "output_formula": "='Ratio_Analysis '!K39"
+                },
+                {
+                    "cell": "Final Output!D30",
+                    "criterion": "value",
+                    "answer": 2.83228135501049,
+                    "output": 0.238610678555746,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!K33/Financials!K5",
+                    "golden_formula": "='Ratio_Analysis '!K33/Financials!K5",
+                    "output_formula": "='Ratio_Analysis '!K33/Financials!K5"
+                },
+                {
+                    "cell": "Final Output!M38",
+                    "criterion": "value",
+                    "answer": 3.08865602138539,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!K37",
+                    "golden_formula": "='Ratio_Analysis '!K37",
+                    "output_formula": "='Ratio_Analysis '!K37"
+                },
+                {
+                    "cell": "Final Output!M39",
+                    "criterion": "value",
+                    "answer": 20.9329613466668,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!K38",
+                    "golden_formula": "='Ratio_Analysis '!K38",
+                    "output_formula": "='Ratio_Analysis '!K38"
+                },
+                {
+                    "cell": "Final Output!N38",
+                    "criterion": "value",
+                    "answer": 2.90533588111941,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!L37",
+                    "golden_formula": "='Ratio_Analysis '!L37",
+                    "output_formula": "='Ratio_Analysis '!L37"
+                },
+                {
+                    "cell": "Final Output!N39",
+                    "criterion": "value",
+                    "answer": 20.3413232908319,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!L38",
+                    "golden_formula": "='Ratio_Analysis '!L38",
+                    "output_formula": "='Ratio_Analysis '!L38"
+                },
+                {
+                    "cell": "Final Output!O38",
+                    "criterion": "value",
+                    "answer": 2.75001596147044,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!M37",
+                    "golden_formula": "='Ratio_Analysis '!M37",
+                    "output_formula": "='Ratio_Analysis '!M37"
+                },
+                {
+                    "cell": "Final Output!O39",
+                    "criterion": "value",
+                    "answer": 19.8309815839164,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!M38",
+                    "golden_formula": "='Ratio_Analysis '!M38",
+                    "output_formula": "='Ratio_Analysis '!M38"
+                },
+                {
+                    "cell": "Final Output!P38",
+                    "criterion": "value",
+                    "answer": 2.63134232265792,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!N37",
+                    "golden_formula": "='Ratio_Analysis '!N37",
+                    "output_formula": "='Ratio_Analysis '!N37"
+                },
+                {
+                    "cell": "Final Output!P39",
+                    "criterion": "value",
+                    "answer": 19.1415683241068,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!N38",
+                    "golden_formula": "='Ratio_Analysis '!N38",
+                    "output_formula": "='Ratio_Analysis '!N38"
+                },
+                {
+                    "cell": "Final Output!Q38",
+                    "criterion": "value",
+                    "answer": 2.55324458974318,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!O37",
+                    "golden_formula": "='Ratio_Analysis '!O37",
+                    "output_formula": "='Ratio_Analysis '!O37"
+                },
+                {
+                    "cell": "Final Output!Q39",
+                    "criterion": "value",
+                    "answer": 18.6687316802245,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!O38",
+                    "golden_formula": "='Ratio_Analysis '!O38",
+                    "output_formula": "='Ratio_Analysis '!O38"
+                },
+                {
+                    "cell": "Assumptions!K131",
+                    "criterion": "value",
+                    "answer": 2991.33985461254,
+                    "output": 3365.47014586811,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Financials!K111",
+                    "output_formula": "=K133*AVERAGE(Financials!J82:K82)"
+                },
+                {
+                    "cell": "Assumptions!K132",
+                    "criterion": "value",
+                    "answer": 0.0350724611692334,
+                    "output": 0.0394590139348986,
+                    "datatable": false,
+                    "input_formula": "=K131/K15",
+                    "golden_formula": "=K131/K15",
+                    "output_formula": "=K131/K15"
+                },
+                {
+                    "cell": "Assumptions!L131",
+                    "criterion": "value",
+                    "answer": 3089.28442081422,
+                    "output": 3555.53127797326,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Financials!L111",
+                    "output_formula": "=L133*AVERAGE(Financials!K82:L82)"
+                },
+                {
+                    "cell": "Assumptions!L132",
+                    "criterion": "value",
+                    "answer": 0.035698584679938,
+                    "output": 0.0410863543523917,
+                    "datatable": false,
+                    "input_formula": "=L131/L15",
+                    "golden_formula": "=L131/L15",
+                    "output_formula": "=L131/L15"
+                },
+                {
+                    "cell": "Assumptions!M131",
+                    "criterion": "value",
+                    "answer": 3145.68729218981,
+                    "output": 3840.79387048781,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Financials!M111",
+                    "output_formula": "=M133*AVERAGE(Financials!L82:M82)"
+                },
+                {
+                    "cell": "Assumptions!M132",
+                    "criterion": "value",
+                    "answer": 0.035810391020018,
+                    "output": 0.0437234593123561,
+                    "datatable": false,
+                    "input_formula": "=M131/M15",
+                    "golden_formula": "=M131/M15",
+                    "output_formula": "=M131/M15"
+                },
+                {
+                    "cell": "Assumptions!N131",
+                    "criterion": "value",
+                    "answer": 3158.19847604873,
+                    "output": 4030.80952169518,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Financials!N111",
+                    "output_formula": "=N133*AVERAGE(Financials!M82:N82)"
+                },
+                {
+                    "cell": "Assumptions!N132",
+                    "criterion": "value",
+                    "answer": 0.035305323718262,
+                    "output": 0.0450601936798305,
+                    "datatable": false,
+                    "input_formula": "=N131/N15",
+                    "golden_formula": "=N131/N15",
+                    "output_formula": "=N131/N15"
+                },
+                {
+                    "cell": "Assumptions!O131",
+                    "criterion": "value",
+                    "answer": 3153.71339404853,
+                    "output": 4230.0109725615,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=Financials!O111",
+                    "output_formula": "=O133*AVERAGE(Financials!N82:O82)"
+                },
+                {
+                    "cell": "Assumptions!O132",
+                    "criterion": "value",
+                    "answer": 0.0345343391083154,
+                    "output": 0.0463201994302992,
+                    "datatable": false,
+                    "input_formula": "=O131/O15",
+                    "golden_formula": "=O131/O15",
+                    "output_formula": "=O131/O15"
+                },
+                {
+                    "cell": "Valuation!D95",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=AVERAGE(D92:D94)",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Valuation!D97",
+                    "criterion": "value",
+                    "answer": 80.65,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E50",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Valuation!D99",
+                    "criterion": "value",
+                    "answer": 0.173057798270879,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D95/D97-1",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Valuation!G95",
+                    "criterion": "value",
+                    "answer": 86.9499969482422,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=BB!D7",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Valuation!G97",
+                    "criterion": "value",
+                    "answer": -0.0809359293030052,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G95/D95-1",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Valuation!G99",
+                    "criterion": "value",
+                    "answer": 0.0781152752416885,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G95/D97-1",
+                    "output_formula": null
+                },
+                {
+                    "cell": "Ratio_Analysis!F34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!G34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!H34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!I34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!J34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!K32",
+                    "criterion": "value",
+                    "answer": 80.65,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$97",
+                    "golden_formula": "=+Valuation!$D$97",
+                    "output_formula": "=+Valuation!$D$97"
+                },
+                {
+                    "cell": "Ratio_Analysis!K33",
+                    "criterion": "value",
+                    "answer": 241566.055368565,
+                    "output": 20351.1703685649,
+                    "datatable": false,
+                    "input_formula": "=(K32*Financials!K61)+Financials!K101+Financials!K90+Financials!K95-Financials!K73-Financials!K74",
+                    "golden_formula": "=(K32*Financials!K61)+Financials!K101+Financials!K90+Financials!K95-Financials!K73-Financials!K74",
+                    "output_formula": "=(K32*Financials!K61)+Financials!K101+Financials!K90+Financials!K95-Financials!K73-Financials!K74"
+                },
+                {
+                    "cell": "Ratio_Analysis!K34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!K37",
+                    "criterion": "value",
+                    "answer": 3.08865602138539,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+K32/K31",
+                    "golden_formula": "=+K32/K31",
+                    "output_formula": "=+K32/K31"
+                },
+                {
+                    "cell": "Ratio_Analysis!K38",
+                    "criterion": "value",
+                    "answer": 20.9329613466668,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+K32/K29",
+                    "golden_formula": "=+K32/K29",
+                    "output_formula": "=+K32/K29"
+                },
+                {
+                    "cell": "Ratio_Analysis!K39",
+                    "criterion": "value",
+                    "answer": 13.099661407833,
+                    "output": 1.10360472904429,
+                    "datatable": false,
+                    "input_formula": "=K33/Financials!K17",
+                    "golden_formula": "=K33/Financials!K17",
+                    "output_formula": "=K33/Financials!K17"
+                },
+                {
+                    "cell": "Ratio_Analysis!K40",
+                    "criterion": "value",
+                    "answer": 24.5555735486104,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+K34/K29",
+                    "golden_formula": "=+K34/K29",
+                    "output_formula": "=+K34/K29"
+                },
+                {
+                    "cell": "Ratio_Analysis!K41",
+                    "criterion": "value",
+                    "answer": 16.4580354731418,
+                    "output": 1.42299883350116,
+                    "datatable": false,
+                    "input_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!K17",
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!K17",
+                    "output_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!K17"
+                },
+                {
+                    "cell": "Ratio_Analysis!L32",
+                    "criterion": "value",
+                    "answer": 80.65,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$97",
+                    "golden_formula": "=+Valuation!$D$97",
+                    "output_formula": "=+Valuation!$D$97"
+                },
+                {
+                    "cell": "Ratio_Analysis!L33",
+                    "criterion": "value",
+                    "answer": 238953.217645197,
+                    "output": 17738.3326451974,
+                    "datatable": false,
+                    "input_formula": "=(L32*Financials!L61)+Financials!L101+Financials!L90+Financials!L95-Financials!L73-Financials!L74",
+                    "golden_formula": "=(L32*Financials!L61)+Financials!L101+Financials!L90+Financials!L95-Financials!L73-Financials!L74",
+                    "output_formula": "=(L32*Financials!L61)+Financials!L101+Financials!L90+Financials!L95-Financials!L73-Financials!L74"
+                },
+                {
+                    "cell": "Ratio_Analysis!L34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!L37",
+                    "criterion": "value",
+                    "answer": 2.90533588111941,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+L32/L31",
+                    "golden_formula": "=+L32/L31",
+                    "output_formula": "=+L32/L31"
+                },
+                {
+                    "cell": "Ratio_Analysis!L38",
+                    "criterion": "value",
+                    "answer": 20.3413232908319,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+L32/L29",
+                    "golden_formula": "=+L32/L29",
+                    "output_formula": "=+L32/L29"
+                },
+                {
+                    "cell": "Ratio_Analysis!L39",
+                    "criterion": "value",
+                    "answer": 12.8521169454758,
+                    "output": 0.954057567503994,
+                    "datatable": false,
+                    "input_formula": "=L33/Financials!L17",
+                    "golden_formula": "=L33/Financials!L17",
+                    "output_formula": "=L33/Financials!L17"
+                },
+                {
+                    "cell": "Ratio_Analysis!L40",
+                    "criterion": "value",
+                    "answer": 23.8615479134594,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+L34/L29",
+                    "golden_formula": "=+L34/L29",
+                    "output_formula": "=+L34/L29"
+                },
+                {
+                    "cell": "Ratio_Analysis!L41",
+                    "criterion": "value",
+                    "answer": 16.3235877044873,
+                    "output": 1.41137417645905,
+                    "datatable": false,
+                    "input_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!L17",
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!L17",
+                    "output_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!L17"
+                },
+                {
+                    "cell": "Ratio_Analysis!M32",
+                    "criterion": "value",
+                    "answer": 80.65,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$97",
+                    "golden_formula": "=+Valuation!$D$97",
+                    "output_formula": "=+Valuation!$D$97"
+                },
+                {
+                    "cell": "Ratio_Analysis!M33",
+                    "criterion": "value",
+                    "answer": 234308.772311219,
+                    "output": 13093.8873112194,
+                    "datatable": false,
+                    "input_formula": "=(M32*Financials!M61)+Financials!M101+Financials!M90+Financials!M95-Financials!M73-Financials!M74",
+                    "golden_formula": "=(M32*Financials!M61)+Financials!M101+Financials!M90+Financials!M95-Financials!M73-Financials!M74",
+                    "output_formula": "=(M32*Financials!M61)+Financials!M101+Financials!M90+Financials!M95-Financials!M73-Financials!M74"
+                },
+                {
+                    "cell": "Ratio_Analysis!M34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!M37",
+                    "criterion": "value",
+                    "answer": 2.75001596147044,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+M32/M31",
+                    "golden_formula": "=+M32/M31",
+                    "output_formula": "=+M32/M31"
+                },
+                {
+                    "cell": "Ratio_Analysis!M38",
+                    "criterion": "value",
+                    "answer": 19.8309815839164,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+M32/M29",
+                    "golden_formula": "=+M32/M29",
+                    "output_formula": "=+M32/M29"
+                },
+                {
+                    "cell": "Ratio_Analysis!M39",
+                    "criterion": "value",
+                    "answer": 12.3374490968449,
+                    "output": 0.689454204332652,
+                    "datatable": false,
+                    "input_formula": "=M33/Financials!M17",
+                    "golden_formula": "=M33/Financials!M17",
+                    "output_formula": "=M33/Financials!M17"
+                },
+                {
+                    "cell": "Ratio_Analysis!M40",
+                    "criterion": "value",
+                    "answer": 23.2628875943794,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+M34/M29",
+                    "golden_formula": "=+M34/M29",
+                    "output_formula": "=+M34/M29"
+                },
+                {
+                    "cell": "Ratio_Analysis!M41",
+                    "criterion": "value",
+                    "answer": 15.9805107849239,
+                    "output": 1.38171097290498,
+                    "datatable": false,
+                    "input_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!M17",
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!M17",
+                    "output_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!M17"
+                },
+                {
+                    "cell": "Ratio_Analysis!N32",
+                    "criterion": "value",
+                    "answer": 80.65,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$97",
+                    "golden_formula": "=+Valuation!$D$97",
+                    "output_formula": "=+Valuation!$D$97"
+                },
+                {
+                    "cell": "Ratio_Analysis!N33",
+                    "criterion": "value",
+                    "answer": 230898.515740822,
+                    "output": 9683.63074082224,
+                    "datatable": false,
+                    "input_formula": "=(N32*Financials!N61)+Financials!N101+Financials!N90+Financials!N95-Financials!N73-Financials!N74",
+                    "golden_formula": "=(N32*Financials!N61)+Financials!N101+Financials!N90+Financials!N95-Financials!N73-Financials!N74",
+                    "output_formula": "=(N32*Financials!N61)+Financials!N101+Financials!N90+Financials!N95-Financials!N73-Financials!N74"
+                },
+                {
+                    "cell": "Ratio_Analysis!N34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!N37",
+                    "criterion": "value",
+                    "answer": 2.63134232265792,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+N32/N31",
+                    "golden_formula": "=+N32/N31",
+                    "output_formula": "=+N32/N31"
+                },
+                {
+                    "cell": "Ratio_Analysis!N38",
+                    "criterion": "value",
+                    "answer": 19.1415683241068,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+N32/N29",
+                    "golden_formula": "=+N32/N29",
+                    "output_formula": "=+N32/N29"
+                },
+                {
+                    "cell": "Ratio_Analysis!N39",
+                    "criterion": "value",
+                    "answer": 11.9838397926005,
+                    "output": 0.50258910948988,
+                    "datatable": false,
+                    "input_formula": "=N33/Financials!N17",
+                    "golden_formula": "=N33/Financials!N17",
+                    "output_formula": "=N33/Financials!N17"
+                },
+                {
+                    "cell": "Ratio_Analysis!N40",
+                    "criterion": "value",
+                    "answer": 22.4541659937284,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+N34/N29",
+                    "golden_formula": "=+N34/N29",
+                    "output_formula": "=+N34/N29"
+                },
+                {
+                    "cell": "Ratio_Analysis!N41",
+                    "criterion": "value",
+                    "answer": 15.7517454342128,
+                    "output": 1.36193140518327,
+                    "datatable": false,
+                    "input_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!N17",
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!N17",
+                    "output_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!N17"
+                },
+                {
+                    "cell": "Ratio_Analysis!O32",
+                    "criterion": "value",
+                    "answer": 80.65,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$97",
+                    "golden_formula": "=+Valuation!$D$97",
+                    "output_formula": "=+Valuation!$D$97"
+                },
+                {
+                    "cell": "Ratio_Analysis!O33",
+                    "criterion": "value",
+                    "answer": 228011.573991054,
+                    "output": 6796.68899105444,
+                    "datatable": false,
+                    "input_formula": "=(O32*Financials!O61)+Financials!O101+Financials!O90+Financials!O95-Financials!O73-Financials!O74",
+                    "golden_formula": "=(O32*Financials!O61)+Financials!O101+Financials!O90+Financials!O95-Financials!O73-Financials!O74",
+                    "output_formula": "=(O32*Financials!O61)+Financials!O101+Financials!O90+Financials!O95-Financials!O73-Financials!O74"
+                },
+                {
+                    "cell": "Ratio_Analysis!O34",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+Valuation!$D$95",
+                    "golden_formula": "=+Valuation!$D$95",
+                    "output_formula": "=+Valuation!$D$95"
+                },
+                {
+                    "cell": "Ratio_Analysis!O37",
+                    "criterion": "value",
+                    "answer": 2.55324458974318,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+O32/O31",
+                    "golden_formula": "=+O32/O31",
+                    "output_formula": "=+O32/O31"
+                },
+                {
+                    "cell": "Ratio_Analysis!O38",
+                    "criterion": "value",
+                    "answer": 18.6687316802245,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+O32/O29",
+                    "golden_formula": "=+O32/O29",
+                    "output_formula": "=+O32/O29"
+                },
+                {
+                    "cell": "Ratio_Analysis!O39",
+                    "criterion": "value",
+                    "answer": 11.6111749425731,
+                    "output": 0.346112013193198,
+                    "datatable": false,
+                    "input_formula": "=O33/Financials!O17",
+                    "golden_formula": "=O33/Financials!O17",
+                    "output_formula": "=O33/Financials!O17"
+                },
+                {
+                    "cell": "Ratio_Analysis!O40",
+                    "criterion": "value",
+                    "answer": 21.8995012813139,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+O34/O29",
+                    "golden_formula": "=+O34/O29",
+                    "output_formula": "=+O34/O29"
+                },
+                {
+                    "cell": "Ratio_Analysis!O41",
+                    "criterion": "value",
+                    "answer": 15.4551458252721,
+                    "output": 1.33628673463749,
+                    "datatable": false,
+                    "input_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!O17",
+                    "golden_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!O17",
+                    "output_formula": "=((Valuation!$D$95*Valuation!$E$47)+Valuation!$E$41+Valuation!$E$44-Valuation!$E$42-Valuation!$E$43)/Financials!O17"
+                },
+                {
+                    "cell": "Graphical_representation!S68",
+                    "criterion": "value",
+                    "answer": 20.9329613466668,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!K38",
+                    "golden_formula": "=+'Ratio_Analysis '!K38",
+                    "output_formula": "=+'Ratio_Analysis '!K38"
+                },
+                {
+                    "cell": "Graphical_representation!S69",
+                    "criterion": "value",
+                    "answer": 13.099661407833,
+                    "output": 1.10360472904429,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!K39",
+                    "golden_formula": "=+'Ratio_Analysis '!K39",
+                    "output_formula": "=+'Ratio_Analysis '!K39"
+                },
+                {
+                    "cell": "Graphical_representation!T68",
+                    "criterion": "value",
+                    "answer": 20.3413232908319,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!L38",
+                    "golden_formula": "=+'Ratio_Analysis '!L38",
+                    "output_formula": "=+'Ratio_Analysis '!L38"
+                },
+                {
+                    "cell": "Graphical_representation!T69",
+                    "criterion": "value",
+                    "answer": 12.8521169454758,
+                    "output": 0.954057567503994,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!L39",
+                    "golden_formula": "=+'Ratio_Analysis '!L39",
+                    "output_formula": "=+'Ratio_Analysis '!L39"
+                },
+                {
+                    "cell": "Graphical_representation!U68",
+                    "criterion": "value",
+                    "answer": 19.8309815839164,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!M38",
+                    "golden_formula": "=+'Ratio_Analysis '!M38",
+                    "output_formula": "=+'Ratio_Analysis '!M38"
+                },
+                {
+                    "cell": "Graphical_representation!U69",
+                    "criterion": "value",
+                    "answer": 12.3374490968449,
+                    "output": 0.689454204332652,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!M39",
+                    "golden_formula": "=+'Ratio_Analysis '!M39",
+                    "output_formula": "=+'Ratio_Analysis '!M39"
+                },
+                {
+                    "cell": "Graphical_representation!V68",
+                    "criterion": "value",
+                    "answer": 19.1415683241068,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!N38",
+                    "golden_formula": "=+'Ratio_Analysis '!N38",
+                    "output_formula": "=+'Ratio_Analysis '!N38"
+                },
+                {
+                    "cell": "Graphical_representation!V69",
+                    "criterion": "value",
+                    "answer": 11.9838397926005,
+                    "output": 0.50258910948988,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!N39",
+                    "golden_formula": "=+'Ratio_Analysis '!N39",
+                    "output_formula": "=+'Ratio_Analysis '!N39"
+                },
+                {
+                    "cell": "Graphical_representation!W68",
+                    "criterion": "value",
+                    "answer": 18.6687316802245,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!O38",
+                    "golden_formula": "=+'Ratio_Analysis '!O38",
+                    "output_formula": "=+'Ratio_Analysis '!O38"
+                },
+                {
+                    "cell": "Graphical_representation!W69",
+                    "criterion": "value",
+                    "answer": 11.6111749425731,
+                    "output": 0.346112013193198,
+                    "datatable": false,
+                    "input_formula": "=+'Ratio_Analysis '!O39",
+                    "golden_formula": "=+'Ratio_Analysis '!O39",
+                    "output_formula": "=+'Ratio_Analysis '!O39"
+                },
+                {
+                    "cell": "BB!D6",
+                    "criterion": "value",
+                    "answer": 94.6071114305464,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "=Valuation!D95",
+                    "golden_formula": "=Valuation!D95",
+                    "output_formula": "=Valuation!D95"
+                },
+                {
+                    "cell": "BB!D25",
+                    "criterion": "value",
+                    "answer": 20.9329613466668,
+                    "output": 0,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!K38",
+                    "golden_formula": "='Ratio_Analysis '!K38",
+                    "output_formula": "='Ratio_Analysis '!K38"
+                },
+                {
+                    "cell": "BB!D26",
+                    "criterion": "value",
+                    "answer": 13.099661407833,
+                    "output": 1.10360472904429,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!K39",
+                    "golden_formula": "='Ratio_Analysis '!K39",
+                    "output_formula": "='Ratio_Analysis '!K39"
+                },
+                {
+                    "cell": "BB!D27",
+                    "criterion": "value",
+                    "answer": 2.83228135501049,
+                    "output": 0.238610678555746,
+                    "datatable": false,
+                    "input_formula": "='Ratio_Analysis '!K33/Financials!K5",
+                    "golden_formula": "='Ratio_Analysis '!K33/Financials!K5",
+                    "output_formula": "='Ratio_Analysis '!K33/Financials!K5"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

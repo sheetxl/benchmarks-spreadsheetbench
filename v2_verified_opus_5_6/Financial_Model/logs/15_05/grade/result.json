@@ -1,0 +1,313 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9396,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 362,
+    "empty_total": 362,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 85,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "15_05",
+            "error_message": "Modification error at Formats!E21: answer=149.760130170685, output=105.63119693968",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9396,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0,
+            "empty_filled": 362,
+            "empty_total": 362,
+            "nonempty_touched": 0,
+            "nonempty_total": 85,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Formats!E21",
+                    "criterion": "value",
+                    "answer": 149.760130170685,
+                    "output": 105.63119693968,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(E12-E13+$B$19)/E5",
+                    "output_formula": "=($B$4*Consol_annual!T96+E12-E13)/E5"
+                },
+                {
+                    "cell": "Formats!F21",
+                    "criterion": "value",
+                    "answer": 102.678211072834,
+                    "output": 72.4022065666378,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(F12-F13+$B$19)/F5",
+                    "output_formula": "=($B$4*Consol_annual!U96+F12-F13)/F5"
+                },
+                {
+                    "cell": "Formats!G21",
+                    "criterion": "value",
+                    "answer": 67.0779679845127,
+                    "output": 49.0445315638625,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(G12-G13+$B$19)/G5",
+                    "output_formula": "=($B$4*Consol_annual!V96+G12-G13)/G5"
+                },
+                {
+                    "cell": "Formats!H21",
+                    "criterion": "value",
+                    "answer": 48.2631735069961,
+                    "output": 36.4054758825799,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(H12-H13+$B$19)/H5",
+                    "output_formula": "=($B$4*Consol_annual!W96+H12-H13)/H5"
+                },
+                {
+                    "cell": "Formats!I21",
+                    "criterion": "value",
+                    "answer": 41.9224979718879,
+                    "output": 31.7967219085777,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(I12-I13+$B$19)/I5",
+                    "output_formula": "=($B$4*Consol_annual!X96+I12-I13)/I5"
+                },
+                {
+                    "cell": "Formats!J21",
+                    "criterion": "value",
+                    "answer": 38.7283458605369,
+                    "output": 29.4486513763825,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(J12-J13+$B$19)/J5",
+                    "output_formula": "=($B$4*Consol_annual!Y96+J12-J13)/J5"
+                },
+                {
+                    "cell": "Formats!K21",
+                    "criterion": "value",
+                    "answer": 39.1210748297475,
+                    "output": 29.7202775087599,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(K12-K13+$B$19)/K5",
+                    "output_formula": "=($B$4*Consol_annual!Z96+K12-K13)/K5"
+                },
+                {
+                    "cell": "Formats!L21",
+                    "criterion": "value",
+                    "answer": 28.7319493147833,
+                    "output": 21.7610467917849,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(L12-L13+$B$19)/L5",
+                    "output_formula": "=($B$4*Consol_annual!AA96+L12-L13)/L5"
+                },
+                {
+                    "cell": "Formats!M21",
+                    "criterion": "value",
+                    "answer": 22.255223626263,
+                    "output": 16.761507266201,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(M12-M13+$B$19)/M5",
+                    "output_formula": "=($B$4*Consol_annual!AB96+M12-M13)/M5"
+                },
+                {
+                    "cell": "Formats!AL26",
+                    "criterion": "value",
+                    "answer": 149.760130170685,
+                    "output": 105.63119693968,
+                    "datatable": false,
+                    "input_formula": "=E21",
+                    "golden_formula": "=E21",
+                    "output_formula": "=E21"
+                },
+                {
+                    "cell": "Formats!AL27",
+                    "criterion": "value",
+                    "answer": 27.4211262465891,
+                    "output": 19.3411048959428,
+                    "datatable": false,
+                    "input_formula": "=AL26*P6/P4",
+                    "golden_formula": "=AL26*P6/P4",
+                    "output_formula": "=AL26*P6/P4"
+                },
+                {
+                    "cell": "Formats!AM26",
+                    "criterion": "value",
+                    "answer": 102.678211072834,
+                    "output": 72.4022065666378,
+                    "datatable": false,
+                    "input_formula": "=F21",
+                    "golden_formula": "=F21",
+                    "output_formula": "=F21"
+                },
+                {
+                    "cell": "Formats!AM27",
+                    "criterion": "value",
+                    "answer": 22.4075740772907,
+                    "output": 15.8004097466252,
+                    "datatable": false,
+                    "input_formula": "=AM26*Q6/Q4",
+                    "golden_formula": "=AM26*Q6/Q4",
+                    "output_formula": "=AM26*Q6/Q4"
+                },
+                {
+                    "cell": "Formats!AN26",
+                    "criterion": "value",
+                    "answer": 67.0779679845127,
+                    "output": 49.0445315638625,
+                    "datatable": false,
+                    "input_formula": "=G21",
+                    "golden_formula": "=G21",
+                    "output_formula": "=G21"
+                },
+                {
+                    "cell": "Formats!AN27",
+                    "criterion": "value",
+                    "answer": 18.7062078880428,
+                    "output": 13.6771764376809,
+                    "datatable": false,
+                    "input_formula": "=AN26*R6/R4",
+                    "golden_formula": "=AN26*R6/R4",
+                    "output_formula": "=AN26*R6/R4"
+                },
+                {
+                    "cell": "Formats!AO26",
+                    "criterion": "value",
+                    "answer": 48.2631735069961,
+                    "output": 36.4054758825799,
+                    "datatable": false,
+                    "input_formula": "=H21",
+                    "golden_formula": "=H21",
+                    "output_formula": "=H21"
+                },
+                {
+                    "cell": "Formats!AO27",
+                    "criterion": "value",
+                    "answer": 15.0794990383596,
+                    "output": 11.3746423757818,
+                    "datatable": false,
+                    "input_formula": "=AO26*S6/S4",
+                    "golden_formula": "=AO26*S6/S4",
+                    "output_formula": "=AO26*S6/S4"
+                },
+                {
+                    "cell": "Formats!AP26",
+                    "criterion": "value",
+                    "answer": 41.9224979718879,
+                    "output": 31.7967219085777,
+                    "datatable": false,
+                    "input_formula": "=I21",
+                    "golden_formula": "=I21",
+                    "output_formula": "=I21"
+                },
+                {
+                    "cell": "Formats!AP27",
+                    "criterion": "value",
+                    "answer": 11.5219932328514,
+                    "output": 8.73902158461939,
+                    "datatable": false,
+                    "input_formula": "=AP26*T6/T4",
+                    "golden_formula": "=AP26*T6/T4",
+                    "output_formula": "=AP26*T6/T4"
+                },
+                {
+                    "cell": "Formats!AQ26",
+                    "criterion": "value",
+                    "answer": 38.7283458605369,
+                    "output": 29.4486513763825,
+                    "datatable": false,
+                    "input_formula": "=J21",
+                    "golden_formula": "=J21",
+                    "output_formula": "=J21"
+                },
+                {
+                    "cell": "Formats!AQ27",
+                    "criterion": "value",
+                    "answer": 10.1445125488884,
+                    "output": 7.71378706726438,
+                    "datatable": false,
+                    "input_formula": "=AQ26*U6/U4",
+                    "golden_formula": "=AQ26*U6/U4",
+                    "output_formula": "=AQ26*U6/U4"
+                },
+                {
+                    "cell": "Formats!AR26",
+                    "criterion": "value",
+                    "answer": 39.1210748297475,
+                    "output": 29.7202775087599,
+                    "datatable": false,
+                    "input_formula": "=K21",
+                    "golden_formula": "=K21",
+                    "output_formula": "=K21"
+                },
+                {
+                    "cell": "Formats!AR27",
+                    "criterion": "value",
+                    "answer": 9.11594579439385,
+                    "output": 6.92538331176384,
+                    "datatable": false,
+                    "input_formula": "=AR26*V6/V4",
+                    "golden_formula": "=AR26*V6/V4",
+                    "output_formula": "=AR26*V6/V4"
+                },
+                {
+                    "cell": "Formats!AS26",
+                    "criterion": "value",
+                    "answer": 28.7319493147833,
+                    "output": 21.7610467917849,
+                    "datatable": false,
+                    "input_formula": "=L21",
+                    "golden_formula": "=L21",
+                    "output_formula": "=L21"
+                },
+                {
+                    "cell": "Formats!AS27",
+                    "criterion": "value",
+                    "answer": 7.59820366663082,
+                    "output": 5.75473886966628,
+                    "datatable": false,
+                    "input_formula": "=AS26*W6/W4",
+                    "golden_formula": "=AS26*W6/W4",
+                    "output_formula": "=AS26*W6/W4"
+                },
+                {
+                    "cell": "Formats!AT26",
+                    "criterion": "value",
+                    "answer": 22.255223626263,
+                    "output": 16.761507266201,
+                    "datatable": false,
+                    "input_formula": "=M21",
+                    "golden_formula": "=M21",
+                    "output_formula": "=M21"
+                },
+                {
+                    "cell": "Formats!AT27",
+                    "criterion": "value",
+                    "answer": 6.3802417175885,
+                    "output": 4.80527491906564,
+                    "datatable": false,
+                    "input_formula": "=AT26*X6/X4",
+                    "golden_formula": "=AT26*X6/X4",
+                    "output_formula": "=AT26*X6/X4"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

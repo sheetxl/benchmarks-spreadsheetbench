@@ -1,0 +1,243 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.8649,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 148,
+    "empty_total": 148,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "09_02",
+            "error_message": "Modification error at DebtSchedule!C23: answer=5.4, output=-5.4",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.8649,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 148,
+            "empty_total": 148,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "DebtSchedule!C23",
+                    "criterion": "value",
+                    "answer": 5.4,
+                    "output": -5.4,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C15*C20",
+                    "output_formula": "=-C20*SharedData!$C$15"
+                },
+                {
+                    "cell": "DebtSchedule!C29",
+                    "criterion": "value",
+                    "answer": 5.6,
+                    "output": -5.6,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C17*C26",
+                    "output_formula": "=-C26*SharedData!$C$17"
+                },
+                {
+                    "cell": "DebtSchedule!C35",
+                    "criterion": "value",
+                    "answer": 5.5,
+                    "output": -5.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C19*C32",
+                    "output_formula": "=-C32*SharedData!$C$19"
+                },
+                {
+                    "cell": "DebtSchedule!D23",
+                    "criterion": "value",
+                    "answer": 4.494375,
+                    "output": -4.494375,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C15*D20",
+                    "output_formula": "=-D20*SharedData!$C$15"
+                },
+                {
+                    "cell": "DebtSchedule!D29",
+                    "criterion": "value",
+                    "answer": 5.6,
+                    "output": -5.6,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C17*D26",
+                    "output_formula": "=-D26*SharedData!$C$17"
+                },
+                {
+                    "cell": "DebtSchedule!D35",
+                    "criterion": "value",
+                    "answer": 5.5,
+                    "output": -5.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C19*D32",
+                    "output_formula": "=-D32*SharedData!$C$19"
+                },
+                {
+                    "cell": "DebtSchedule!E23",
+                    "criterion": "value",
+                    "answer": 3.46908515625,
+                    "output": -3.46908515625,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C15*E20",
+                    "output_formula": "=-E20*SharedData!$C$15"
+                },
+                {
+                    "cell": "DebtSchedule!E29",
+                    "criterion": "value",
+                    "answer": 5.6,
+                    "output": -5.6,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C17*E26",
+                    "output_formula": "=-E26*SharedData!$C$17"
+                },
+                {
+                    "cell": "DebtSchedule!E35",
+                    "criterion": "value",
+                    "answer": 5.5,
+                    "output": -5.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C19*E32",
+                    "output_formula": "=-E32*SharedData!$C$19"
+                },
+                {
+                    "cell": "DebtSchedule!F23",
+                    "criterion": "value",
+                    "answer": 2.31474578027344,
+                    "output": -2.31474578027344,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C15*F20",
+                    "output_formula": "=-F20*SharedData!$C$15"
+                },
+                {
+                    "cell": "DebtSchedule!F29",
+                    "criterion": "value",
+                    "answer": 5.6,
+                    "output": -5.6,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C17*F26",
+                    "output_formula": "=-F26*SharedData!$C$17"
+                },
+                {
+                    "cell": "DebtSchedule!F35",
+                    "criterion": "value",
+                    "answer": 5.5,
+                    "output": -5.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C19*F32",
+                    "output_formula": "=-F32*SharedData!$C$19"
+                },
+                {
+                    "cell": "DebtSchedule!G23",
+                    "criterion": "value",
+                    "answer": 1.02133469035767,
+                    "output": -1.02133469035767,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C15*G20",
+                    "output_formula": "=-G20*SharedData!$C$15"
+                },
+                {
+                    "cell": "DebtSchedule!G29",
+                    "criterion": "value",
+                    "answer": 5.6,
+                    "output": -5.6,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C17*G26",
+                    "output_formula": "=-G26*SharedData!$C$17"
+                },
+                {
+                    "cell": "DebtSchedule!G35",
+                    "criterion": "value",
+                    "answer": 5.5,
+                    "output": -5.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C19*G32",
+                    "output_formula": "=-G32*SharedData!$C$19"
+                },
+                {
+                    "cell": "DebtSchedule!H29",
+                    "criterion": "value",
+                    "answer": 4.94379114531126,
+                    "output": -4.94379114531126,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C17*H26",
+                    "output_formula": "=-H26*SharedData!$C$17"
+                },
+                {
+                    "cell": "DebtSchedule!H35",
+                    "criterion": "value",
+                    "answer": 5.5,
+                    "output": -5.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C19*H32",
+                    "output_formula": "=-H32*SharedData!$C$19"
+                },
+                {
+                    "cell": "DebtSchedule!I29",
+                    "criterion": "value",
+                    "answer": 2.43578909618409,
+                    "output": -2.43578909618409,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C17*I26",
+                    "output_formula": "=-I26*SharedData!$C$17"
+                },
+                {
+                    "cell": "DebtSchedule!I35",
+                    "criterion": "value",
+                    "answer": 5.5,
+                    "output": -5.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C19*I32",
+                    "output_formula": "=-I32*SharedData!$C$19"
+                },
+                {
+                    "cell": "DebtSchedule!J35",
+                    "criterion": "value",
+                    "answer": 4.88814680266377,
+                    "output": -4.88814680266377,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SharedData!C19*J32",
+                    "output_formula": "=-J32*SharedData!$C$19"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

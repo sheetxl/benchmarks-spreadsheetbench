@@ -1,0 +1,83 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9286,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 56,
+    "empty_total": 56,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "08_03",
+            "error_message": "Modification error at IncomeProjection!C27: answer=-0.428048587967024, output=0.428048587967023",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9286,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 56,
+            "empty_total": 56,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "IncomeProjection!C27",
+                    "criterion": "value",
+                    "answer": -0.428048587967024,
+                    "output": 0.428048587967023,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C26/C24",
+                    "output_formula": "=-C26/C24"
+                },
+                {
+                    "cell": "IncomeProjection!D27",
+                    "criterion": "value",
+                    "answer": -0.515012015435888,
+                    "output": 0.515012015435888,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D26/D24",
+                    "output_formula": "=-D26/D24"
+                },
+                {
+                    "cell": "IncomeProjection!E27",
+                    "criterion": "value",
+                    "answer": -0.607489738642343,
+                    "output": 0.607489738642343,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E26/E24",
+                    "output_formula": "=-E26/E24"
+                },
+                {
+                    "cell": "IncomeProjection!F27",
+                    "criterion": "value",
+                    "answer": -0.698243553762498,
+                    "output": 0.698243553762498,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F26/F24",
+                    "output_formula": "=-F26/F24"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

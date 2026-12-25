@@ -1,0 +1,2472 @@
+[
+ {
+  "category": "Debugging",
+  "id": "01_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9268,
+  "costUsd": 4.892,
+  "minutes": 12.91,
+  "toolCalls": 62
+ },
+ {
+  "category": "Debugging",
+  "id": "01_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 7.7417,
+  "minutes": 26.54,
+  "toolCalls": 78
+ },
+ {
+  "category": "Debugging",
+  "id": "01_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.3966,
+  "minutes": 12.72,
+  "toolCalls": 75
+ },
+ {
+  "category": "Debugging",
+  "id": "01_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 6.6725,
+  "minutes": 19.91,
+  "toolCalls": 71
+ },
+ {
+  "category": "Debugging",
+  "id": "01_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.1149,
+  "minutes": 15.0,
+  "toolCalls": 54
+ },
+ {
+  "category": "Debugging",
+  "id": "01_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.363,
+  "minutes": 14.73,
+  "toolCalls": 64
+ },
+ {
+  "category": "Debugging",
+  "id": "01_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.406,
+  "minutes": 15.06,
+  "toolCalls": 65
+ },
+ {
+  "category": "Debugging",
+  "id": "01_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.5695,
+  "minutes": 14.06,
+  "toolCalls": 37
+ },
+ {
+  "category": "Debugging",
+  "id": "01_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.9341,
+  "minutes": 12.94,
+  "toolCalls": 65
+ },
+ {
+  "category": "Debugging",
+  "id": "01_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.5945,
+  "minutes": 14.52,
+  "toolCalls": 65
+ },
+ {
+  "category": "Debugging",
+  "id": "02_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.6042,
+  "minutes": 8.86,
+  "toolCalls": 46
+ },
+ {
+  "category": "Debugging",
+  "id": "02_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.1725,
+  "minutes": 7.88,
+  "toolCalls": 36
+ },
+ {
+  "category": "Debugging",
+  "id": "02_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.4303,
+  "minutes": 10.29,
+  "toolCalls": 59
+ },
+ {
+  "category": "Debugging",
+  "id": "02_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.9888,
+  "minutes": 12.37,
+  "toolCalls": 64
+ },
+ {
+  "category": "Debugging",
+  "id": "02_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.0433,
+  "minutes": 8.72,
+  "toolCalls": 66
+ },
+ {
+  "category": "Debugging",
+  "id": "02_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.2958,
+  "minutes": 7.58,
+  "toolCalls": 48
+ },
+ {
+  "category": "Debugging",
+  "id": "02_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.0157,
+  "minutes": 7.09,
+  "toolCalls": 45
+ },
+ {
+  "category": "Debugging",
+  "id": "02_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.8774,
+  "minutes": 10.96,
+  "toolCalls": 55
+ },
+ {
+  "category": "Debugging",
+  "id": "02_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.5914,
+  "minutes": 5.51,
+  "toolCalls": 41
+ },
+ {
+  "category": "Debugging",
+  "id": "02_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.5441,
+  "minutes": 7.61,
+  "toolCalls": 48
+ },
+ {
+  "category": "Debugging",
+  "id": "03_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.1724,
+  "minutes": 6.81,
+  "toolCalls": 41
+ },
+ {
+  "category": "Debugging",
+  "id": "03_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.3161,
+  "minutes": 11.89,
+  "toolCalls": 55
+ },
+ {
+  "category": "Debugging",
+  "id": "03_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.7761,
+  "minutes": 12.81,
+  "toolCalls": 67
+ },
+ {
+  "category": "Debugging",
+  "id": "03_04",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9545,
+  "costUsd": 9.3321,
+  "minutes": 27.33,
+  "toolCalls": 90
+ },
+ {
+  "category": "Debugging",
+  "id": "03_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.8164,
+  "minutes": 5.28,
+  "toolCalls": 51
+ },
+ {
+  "category": "Debugging",
+  "id": "03_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.3072,
+  "minutes": 8.29,
+  "toolCalls": 48
+ },
+ {
+  "category": "Debugging",
+  "id": "03_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.9543,
+  "minutes": 8.47,
+  "toolCalls": 37
+ },
+ {
+  "category": "Debugging",
+  "id": "03_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.6974,
+  "minutes": 9.46,
+  "toolCalls": 52
+ },
+ {
+  "category": "Debugging",
+  "id": "03_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.5555,
+  "minutes": 5.81,
+  "toolCalls": 42
+ },
+ {
+  "category": "Debugging",
+  "id": "03_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.1593,
+  "minutes": 13.41,
+  "toolCalls": 54
+ },
+ {
+  "category": "Debugging",
+  "id": "04_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.8718,
+  "costUsd": 4.1536,
+  "minutes": 11.34,
+  "toolCalls": 59
+ },
+ {
+  "category": "Debugging",
+  "id": "04_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.3327,
+  "minutes": 11.87,
+  "toolCalls": 54
+ },
+ {
+  "category": "Debugging",
+  "id": "04_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.1854,
+  "minutes": 9.52,
+  "toolCalls": 97
+ },
+ {
+  "category": "Debugging",
+  "id": "04_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.0569,
+  "minutes": 15.27,
+  "toolCalls": 50
+ },
+ {
+  "category": "Debugging",
+  "id": "04_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.514,
+  "minutes": 9.74,
+  "toolCalls": 69
+ },
+ {
+  "category": "Debugging",
+  "id": "04_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.0182,
+  "minutes": 11.05,
+  "toolCalls": 42
+ },
+ {
+  "category": "Debugging",
+  "id": "04_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 6.2715,
+  "minutes": 20.08,
+  "toolCalls": 76
+ },
+ {
+  "category": "Debugging",
+  "id": "04_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.1352,
+  "minutes": 6.4,
+  "toolCalls": 51
+ },
+ {
+  "category": "Debugging",
+  "id": "04_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.8188,
+  "minutes": 11.26,
+  "toolCalls": 43
+ },
+ {
+  "category": "Debugging",
+  "id": "04_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.6143,
+  "minutes": 11.03,
+  "toolCalls": 45
+ },
+ {
+  "category": "Debugging",
+  "id": "05_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.0034,
+  "minutes": 6.1,
+  "toolCalls": 42
+ },
+ {
+  "category": "Debugging",
+  "id": "05_02",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.5,
+  "costUsd": 7.2324,
+  "minutes": 25.86,
+  "toolCalls": 78
+ },
+ {
+  "category": "Debugging",
+  "id": "05_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.1352,
+  "minutes": 8.03,
+  "toolCalls": 65
+ },
+ {
+  "category": "Debugging",
+  "id": "05_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.6481,
+  "minutes": 7.29,
+  "toolCalls": 47
+ },
+ {
+  "category": "Debugging",
+  "id": "05_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.8435,
+  "minutes": 5.47,
+  "toolCalls": 47
+ },
+ {
+  "category": "Debugging",
+  "id": "05_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.9131,
+  "minutes": 7.22,
+  "toolCalls": 44
+ },
+ {
+  "category": "Debugging",
+  "id": "05_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.6137,
+  "minutes": 11.53,
+  "toolCalls": 44
+ },
+ {
+  "category": "Debugging",
+  "id": "05_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.6954,
+  "minutes": 5.99,
+  "toolCalls": 40
+ },
+ {
+  "category": "Debugging",
+  "id": "05_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.2604,
+  "minutes": 6.94,
+  "toolCalls": 39
+ },
+ {
+  "category": "Debugging",
+  "id": "05_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.2683,
+  "minutes": 6.71,
+  "toolCalls": 61
+ },
+ {
+  "category": "Debugging",
+  "id": "06_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 7.3081,
+  "minutes": 21.05,
+  "toolCalls": 87
+ },
+ {
+  "category": "Debugging",
+  "id": "06_02",
+  "pass": false,
+  "regression": 0.9979,
+  "modification": 0.3333,
+  "costUsd": 11.6036,
+  "minutes": 42.16,
+  "toolCalls": 94
+ },
+ {
+  "category": "Debugging",
+  "id": "06_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9991,
+  "costUsd": 8.5403,
+  "minutes": 23.98,
+  "toolCalls": 101
+ },
+ {
+  "category": "Debugging",
+  "id": "06_04",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.963,
+  "costUsd": 17.3481,
+  "minutes": 56.0,
+  "toolCalls": 142
+ },
+ {
+  "category": "Debugging",
+  "id": "06_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 7.6713,
+  "minutes": 25.28,
+  "toolCalls": 87
+ },
+ {
+  "category": "Debugging",
+  "id": "06_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 6.546,
+  "minutes": 19.38,
+  "toolCalls": 61
+ },
+ {
+  "category": "Debugging",
+  "id": "06_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.3594,
+  "minutes": 14.69,
+  "toolCalls": 69
+ },
+ {
+  "category": "Debugging",
+  "id": "06_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 8.2536,
+  "minutes": 24.41,
+  "toolCalls": 111
+ },
+ {
+  "category": "Debugging",
+  "id": "06_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 7.9221,
+  "minutes": 24.74,
+  "toolCalls": 88
+ },
+ {
+  "category": "Debugging",
+  "id": "07_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.7649,
+  "minutes": 5.58,
+  "toolCalls": 45
+ },
+ {
+  "category": "Debugging",
+  "id": "07_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.8853,
+  "minutes": 16.27,
+  "toolCalls": 81
+ },
+ {
+  "category": "Debugging",
+  "id": "07_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.8714,
+  "costUsd": 6.4574,
+  "minutes": 17.88,
+  "toolCalls": 102
+ },
+ {
+  "category": "Debugging",
+  "id": "07_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.0567,
+  "minutes": 14.13,
+  "toolCalls": 64
+ },
+ {
+  "category": "Debugging",
+  "id": "07_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.0991,
+  "minutes": 6.37,
+  "toolCalls": 48
+ },
+ {
+  "category": "Debugging",
+  "id": "07_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.4052,
+  "minutes": 7.18,
+  "toolCalls": 47
+ },
+ {
+  "category": "Debugging",
+  "id": "07_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.3774,
+  "minutes": 6.94,
+  "toolCalls": 51
+ },
+ {
+  "category": "Debugging",
+  "id": "07_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.268,
+  "minutes": 6.87,
+  "toolCalls": 44
+ },
+ {
+  "category": "Debugging",
+  "id": "07_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.7884,
+  "minutes": 10.28,
+  "toolCalls": 47
+ },
+ {
+  "category": "Debugging",
+  "id": "07_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.1883,
+  "minutes": 15.41,
+  "toolCalls": 61
+ },
+ {
+  "category": "Debugging",
+  "id": "08_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.4483,
+  "minutes": 11.53,
+  "toolCalls": 58
+ },
+ {
+  "category": "Debugging",
+  "id": "08_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.5163,
+  "minutes": 16.26,
+  "toolCalls": 52
+ },
+ {
+  "category": "Debugging",
+  "id": "08_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 7.1241,
+  "minutes": 19.92,
+  "toolCalls": 85
+ },
+ {
+  "category": "Debugging",
+  "id": "08_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.5754,
+  "minutes": 10.95,
+  "toolCalls": 39
+ },
+ {
+  "category": "Debugging",
+  "id": "08_05",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.45,
+  "costUsd": 6.2456,
+  "minutes": 19.96,
+  "toolCalls": 59
+ },
+ {
+  "category": "Debugging",
+  "id": "08_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 6.2531,
+  "minutes": 19.31,
+  "toolCalls": 75
+ },
+ {
+  "category": "Debugging",
+  "id": "08_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.7614,
+  "minutes": 8.72,
+  "toolCalls": 69
+ },
+ {
+  "category": "Debugging",
+  "id": "08_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 6.2256,
+  "minutes": 19.15,
+  "toolCalls": 78
+ },
+ {
+  "category": "Debugging",
+  "id": "08_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.6172,
+  "minutes": 11.11,
+  "toolCalls": 50
+ },
+ {
+  "category": "Debugging",
+  "id": "08_10",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.968,
+  "costUsd": 3.9795,
+  "minutes": 8.32,
+  "toolCalls": 65
+ },
+ {
+  "category": "Debugging",
+  "id": "09_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.8214,
+  "minutes": 13.59,
+  "toolCalls": 54
+ },
+ {
+  "category": "Debugging",
+  "id": "09_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 4.5263,
+  "minutes": 12.46,
+  "toolCalls": 53
+ },
+ {
+  "category": "Debugging",
+  "id": "09_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.2054,
+  "minutes": 11.19,
+  "toolCalls": 82
+ },
+ {
+  "category": "Debugging",
+  "id": "09_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 7.2419,
+  "minutes": 27.09,
+  "toolCalls": 62
+ },
+ {
+  "category": "Debugging",
+  "id": "09_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.9946,
+  "minutes": 10.36,
+  "toolCalls": 58
+ },
+ {
+  "category": "Debugging",
+  "id": "09_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.0783,
+  "minutes": 8.83,
+  "toolCalls": 40
+ },
+ {
+  "category": "Debugging",
+  "id": "09_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.8638,
+  "minutes": 6.4,
+  "toolCalls": 35
+ },
+ {
+  "category": "Debugging",
+  "id": "09_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.0424,
+  "minutes": 6.73,
+  "toolCalls": 41
+ },
+ {
+  "category": "Debugging",
+  "id": "09_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.7829,
+  "minutes": 6.55,
+  "toolCalls": 35
+ },
+ {
+  "category": "Debugging",
+  "id": "09_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.2794,
+  "minutes": 7.77,
+  "toolCalls": 44
+ },
+ {
+  "category": "Debugging",
+  "id": "10_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 5.8775,
+  "minutes": 20.01,
+  "toolCalls": 64
+ },
+ {
+  "category": "Debugging",
+  "id": "10_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 12.9461,
+  "minutes": 42.64,
+  "toolCalls": 131
+ },
+ {
+  "category": "Debugging",
+  "id": "10_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 8.8842,
+  "minutes": 35.09,
+  "toolCalls": 126
+ },
+ {
+  "category": "Debugging",
+  "id": "10_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 11.8083,
+  "minutes": 42.48,
+  "toolCalls": 104
+ },
+ {
+  "category": "Debugging",
+  "id": "10_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 10.4192,
+  "minutes": 31.94,
+  "toolCalls": 84
+ },
+ {
+  "category": "Debugging",
+  "id": "10_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 9.1114,
+  "minutes": 31.18,
+  "toolCalls": 78
+ },
+ {
+  "category": "Debugging",
+  "id": "10_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 8.9634,
+  "minutes": 27.11,
+  "toolCalls": 83
+ },
+ {
+  "category": "Debugging",
+  "id": "10_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 8.7936,
+  "minutes": 31.6,
+  "toolCalls": 101
+ },
+ {
+  "category": "Debugging",
+  "id": "10_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 9.2625,
+  "minutes": 32.82,
+  "toolCalls": 85
+ },
+ {
+  "category": "Debugging",
+  "id": "10_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 16.6463,
+  "minutes": 51.0,
+  "toolCalls": 156
+ },
+ {
+  "category": "Financial_Model",
+  "id": "01_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.5429,
+  "minutes": 4.15,
+  "toolCalls": 38
+ },
+ {
+  "category": "Financial_Model",
+  "id": "01_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.9632,
+  "minutes": 3.99,
+  "toolCalls": 32
+ },
+ {
+  "category": "Financial_Model",
+  "id": "01_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.8088,
+  "minutes": 2.73,
+  "toolCalls": 29
+ },
+ {
+  "category": "Financial_Model",
+  "id": "02_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.7145,
+  "minutes": 4.04,
+  "toolCalls": 29
+ },
+ {
+  "category": "Financial_Model",
+  "id": "02_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3891,
+  "minutes": 3.54,
+  "toolCalls": 26
+ },
+ {
+  "category": "Financial_Model",
+  "id": "03_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.5295,
+  "minutes": 4.46,
+  "toolCalls": 49
+ },
+ {
+  "category": "Financial_Model",
+  "id": "03_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.9023,
+  "minutes": 3.51,
+  "toolCalls": 41
+ },
+ {
+  "category": "Financial_Model",
+  "id": "03_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.002,
+  "minutes": 3.07,
+  "toolCalls": 36
+ },
+ {
+  "category": "Financial_Model",
+  "id": "03_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5315,
+  "minutes": 3.03,
+  "toolCalls": 34
+ },
+ {
+  "category": "Financial_Model",
+  "id": "04_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.976,
+  "costUsd": 2.1219,
+  "minutes": 4.54,
+  "toolCalls": 41
+ },
+ {
+  "category": "Financial_Model",
+  "id": "04_02",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9107,
+  "costUsd": 1.5411,
+  "minutes": 2.19,
+  "toolCalls": 35
+ },
+ {
+  "category": "Financial_Model",
+  "id": "04_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9769,
+  "costUsd": 1.6044,
+  "minutes": 3.92,
+  "toolCalls": 38
+ },
+ {
+  "category": "Financial_Model",
+  "id": "04_04",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.5845,
+  "costUsd": 1.3708,
+  "minutes": 2.46,
+  "toolCalls": 25
+ },
+ {
+  "category": "Financial_Model",
+  "id": "05_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.2836,
+  "minutes": 4.45,
+  "toolCalls": 40
+ },
+ {
+  "category": "Financial_Model",
+  "id": "05_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.5994,
+  "minutes": 5.37,
+  "toolCalls": 38
+ },
+ {
+  "category": "Financial_Model",
+  "id": "05_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.3854,
+  "minutes": 4.19,
+  "toolCalls": 54
+ },
+ {
+  "category": "Financial_Model",
+  "id": "05_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.1865,
+  "minutes": 3.63,
+  "toolCalls": 36
+ },
+ {
+  "category": "Financial_Model",
+  "id": "05_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.4221,
+  "minutes": 3.16,
+  "toolCalls": 51
+ },
+ {
+  "category": "Financial_Model",
+  "id": "06_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.7529,
+  "minutes": 4.15,
+  "toolCalls": 40
+ },
+ {
+  "category": "Financial_Model",
+  "id": "06_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.2636,
+  "minutes": 2.99,
+  "toolCalls": 37
+ },
+ {
+  "category": "Financial_Model",
+  "id": "06_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.7521,
+  "costUsd": 2.504,
+  "minutes": 5.48,
+  "toolCalls": 43
+ },
+ {
+  "category": "Financial_Model",
+  "id": "06_04",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9997,
+  "costUsd": 3.2491,
+  "minutes": 8.27,
+  "toolCalls": 39
+ },
+ {
+  "category": "Financial_Model",
+  "id": "07_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.1596,
+  "minutes": 7.32,
+  "toolCalls": 46
+ },
+ {
+  "category": "Financial_Model",
+  "id": "07_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5696,
+  "minutes": 1.95,
+  "toolCalls": 32
+ },
+ {
+  "category": "Financial_Model",
+  "id": "07_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.9173,
+  "minutes": 4.95,
+  "toolCalls": 27
+ },
+ {
+  "category": "Financial_Model",
+  "id": "07_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.2471,
+  "minutes": 2.31,
+  "toolCalls": 33
+ },
+ {
+  "category": "Financial_Model",
+  "id": "08_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.9557,
+  "minutes": 4.47,
+  "toolCalls": 35
+ },
+ {
+  "category": "Financial_Model",
+  "id": "08_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.6661,
+  "minutes": 4.85,
+  "toolCalls": 41
+ },
+ {
+  "category": "Financial_Model",
+  "id": "08_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.8911,
+  "minutes": 3.5,
+  "toolCalls": 33
+ },
+ {
+  "category": "Financial_Model",
+  "id": "09_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.8193,
+  "minutes": 2.99,
+  "toolCalls": 28
+ },
+ {
+  "category": "Financial_Model",
+  "id": "09_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3658,
+  "minutes": 2.83,
+  "toolCalls": 29
+ },
+ {
+  "category": "Financial_Model",
+  "id": "09_04",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9962,
+  "costUsd": 1.5652,
+  "minutes": 2.96,
+  "toolCalls": 25
+ },
+ {
+  "category": "Financial_Model",
+  "id": "09_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5887,
+  "minutes": 2.83,
+  "toolCalls": 34
+ },
+ {
+  "category": "Financial_Model",
+  "id": "10_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9967,
+  "costUsd": 1.8382,
+  "minutes": 3.78,
+  "toolCalls": 39
+ },
+ {
+  "category": "Financial_Model",
+  "id": "10_02",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9636,
+  "costUsd": 2.1205,
+  "minutes": 4.96,
+  "toolCalls": 35
+ },
+ {
+  "category": "Financial_Model",
+  "id": "10_04",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9946,
+  "costUsd": 1.6419,
+  "minutes": 2.41,
+  "toolCalls": 29
+ },
+ {
+  "category": "Financial_Model",
+  "id": "10_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5036,
+  "minutes": 2.5,
+  "toolCalls": 34
+ },
+ {
+  "category": "Financial_Model",
+  "id": "11_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.8026,
+  "minutes": 3.35,
+  "toolCalls": 33
+ },
+ {
+  "category": "Financial_Model",
+  "id": "12_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.7709,
+  "minutes": 4.32,
+  "toolCalls": 30
+ },
+ {
+  "category": "Financial_Model",
+  "id": "12_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5012,
+  "minutes": 2.86,
+  "toolCalls": 36
+ },
+ {
+  "category": "Financial_Model",
+  "id": "13_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3778,
+  "minutes": 2.61,
+  "toolCalls": 31
+ },
+ {
+  "category": "Financial_Model",
+  "id": "14_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.8946,
+  "minutes": 3.19,
+  "toolCalls": 42
+ },
+ {
+  "category": "Financial_Model",
+  "id": "14_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.051,
+  "minutes": 3.96,
+  "toolCalls": 38
+ },
+ {
+  "category": "Financial_Model",
+  "id": "14_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9971,
+  "costUsd": 2.3706,
+  "minutes": 5.02,
+  "toolCalls": 34
+ },
+ {
+  "category": "Financial_Model",
+  "id": "14_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.5188,
+  "minutes": 4.65,
+  "toolCalls": 53
+ },
+ {
+  "category": "Financial_Model",
+  "id": "14_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.8776,
+  "minutes": 3.5,
+  "toolCalls": 36
+ },
+ {
+  "category": "Financial_Model",
+  "id": "15_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 3.6599,
+  "minutes": 8.45,
+  "toolCalls": 52
+ },
+ {
+  "category": "Financial_Model",
+  "id": "15_02",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9866,
+  "costUsd": 2.6971,
+  "minutes": 7.02,
+  "toolCalls": 37
+ },
+ {
+  "category": "Financial_Model",
+  "id": "15_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.998,
+  "costUsd": 3.1201,
+  "minutes": 6.07,
+  "toolCalls": 46
+ },
+ {
+  "category": "Financial_Model",
+  "id": "15_04",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9275,
+  "costUsd": 3.4223,
+  "minutes": 8.21,
+  "toolCalls": 43
+ },
+ {
+  "category": "Financial_Model",
+  "id": "15_05",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9396,
+  "costUsd": 2.8555,
+  "minutes": 8.35,
+  "toolCalls": 32
+ },
+ {
+  "category": "Financial_Model",
+  "id": "16_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.482,
+  "minutes": 2.69,
+  "toolCalls": 29
+ },
+ {
+  "category": "Financial_Model",
+  "id": "16_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.3006,
+  "minutes": 5.72,
+  "toolCalls": 39
+ },
+ {
+  "category": "Financial_Model",
+  "id": "16_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.8372,
+  "minutes": 3.8,
+  "toolCalls": 31
+ },
+ {
+  "category": "Financial_Model",
+  "id": "17_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.0785,
+  "minutes": 2.04,
+  "toolCalls": 25
+ },
+ {
+  "category": "Financial_Model",
+  "id": "17_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.4593,
+  "minutes": 2.85,
+  "toolCalls": 32
+ },
+ {
+  "category": "Financial_Model",
+  "id": "18_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9342,
+  "costUsd": 1.6128,
+  "minutes": 2.92,
+  "toolCalls": 29
+ },
+ {
+  "category": "Financial_Model",
+  "id": "18_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.7,
+  "minutes": 3.26,
+  "toolCalls": 39
+ },
+ {
+  "category": "Financial_Model",
+  "id": "18_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.2592,
+  "minutes": 2.56,
+  "toolCalls": 24
+ },
+ {
+  "category": "Financial_Model",
+  "id": "18_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.6955,
+  "minutes": 3.08,
+  "toolCalls": 38
+ },
+ {
+  "category": "Financial_Model",
+  "id": "18_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5226,
+  "minutes": 2.4,
+  "toolCalls": 27
+ },
+ {
+  "category": "Financial_Model",
+  "id": "19_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.6052,
+  "minutes": 2.87,
+  "toolCalls": 39
+ },
+ {
+  "category": "Financial_Model",
+  "id": "19_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3407,
+  "minutes": 2.26,
+  "toolCalls": 27
+ },
+ {
+  "category": "Financial_Model",
+  "id": "19_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.4694,
+  "minutes": 2.87,
+  "toolCalls": 37
+ },
+ {
+  "category": "Financial_Model",
+  "id": "20_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.7383,
+  "minutes": 3.87,
+  "toolCalls": 31
+ },
+ {
+  "category": "Financial_Model",
+  "id": "20_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.4269,
+  "minutes": 2.39,
+  "toolCalls": 28
+ },
+ {
+  "category": "Financial_Model",
+  "id": "20_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.6068,
+  "minutes": 2.02,
+  "toolCalls": 38
+ },
+ {
+  "category": "Template",
+  "id": "01_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.7032,
+  "minutes": 5.92,
+  "toolCalls": 24
+ },
+ {
+  "category": "Template",
+  "id": "01_02",
+  "pass": false,
+  "regression": 0.9912,
+  "modification": 0.9231,
+  "costUsd": 1.5282,
+  "minutes": 6.12,
+  "toolCalls": 13
+ },
+ {
+  "category": "Template",
+  "id": "01_03",
+  "pass": false,
+  "regression": 0.997,
+  "modification": 0.8136,
+  "costUsd": 1.1156,
+  "minutes": 3.59,
+  "toolCalls": 19
+ },
+ {
+  "category": "Template",
+  "id": "01_04",
+  "pass": false,
+  "regression": 0.9836,
+  "modification": 0.9022,
+  "costUsd": 3.308,
+  "minutes": 12.69,
+  "toolCalls": 30
+ },
+ {
+  "category": "Template",
+  "id": "01_05",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9861,
+  "costUsd": 3.3484,
+  "minutes": 13.25,
+  "toolCalls": 24
+ },
+ {
+  "category": "Template",
+  "id": "01_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.732,
+  "minutes": 6.67,
+  "toolCalls": 25
+ },
+ {
+  "category": "Template",
+  "id": "01_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.179,
+  "minutes": 7.73,
+  "toolCalls": 33
+ },
+ {
+  "category": "Template",
+  "id": "01_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3259,
+  "minutes": 4.87,
+  "toolCalls": 23
+ },
+ {
+  "category": "Template",
+  "id": "01_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.6915,
+  "minutes": 6.25,
+  "toolCalls": 18
+ },
+ {
+  "category": "Template",
+  "id": "02_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.8036,
+  "minutes": 1.42,
+  "toolCalls": 23
+ },
+ {
+  "category": "Template",
+  "id": "02_02",
+  "pass": false,
+  "regression": 0.9838,
+  "modification": 0.7534,
+  "costUsd": 4.1735,
+  "minutes": 14.45,
+  "toolCalls": 23
+ },
+ {
+  "category": "Template",
+  "id": "02_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.8947,
+  "costUsd": 1.5362,
+  "minutes": 5.06,
+  "toolCalls": 22
+ },
+ {
+  "category": "Template",
+  "id": "02_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.9261,
+  "minutes": 2.83,
+  "toolCalls": 21
+ },
+ {
+  "category": "Template",
+  "id": "02_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.996,
+  "minutes": 3.18,
+  "toolCalls": 19
+ },
+ {
+  "category": "Template",
+  "id": "02_06",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9048,
+  "costUsd": 1.1384,
+  "minutes": 3.2,
+  "toolCalls": 20
+ },
+ {
+  "category": "Template",
+  "id": "03_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9388,
+  "costUsd": 1.0351,
+  "minutes": 3.02,
+  "toolCalls": 20
+ },
+ {
+  "category": "Template",
+  "id": "03_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.1956,
+  "minutes": 3.28,
+  "toolCalls": 27
+ },
+ {
+  "category": "Template",
+  "id": "03_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5723,
+  "minutes": 4.88,
+  "toolCalls": 24
+ },
+ {
+  "category": "Template",
+  "id": "03_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3529,
+  "minutes": 4.38,
+  "toolCalls": 29
+ },
+ {
+  "category": "Template",
+  "id": "04_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.9809,
+  "minutes": 2.53,
+  "toolCalls": 25
+ },
+ {
+  "category": "Template",
+  "id": "04_04",
+  "pass": false,
+  "regression": 0.9928,
+  "modification": 0.4444,
+  "costUsd": 1.2897,
+  "minutes": 3.72,
+  "toolCalls": 25
+ },
+ {
+  "category": "Template",
+  "id": "05_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.801,
+  "minutes": 2.6,
+  "toolCalls": 15
+ },
+ {
+  "category": "Template",
+  "id": "05_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.1225,
+  "minutes": 3.65,
+  "toolCalls": 19
+ },
+ {
+  "category": "Template",
+  "id": "06_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3863,
+  "minutes": 4.19,
+  "toolCalls": 29
+ },
+ {
+  "category": "Template",
+  "id": "06_02",
+  "pass": false,
+  "regression": 0.9833,
+  "modification": 1,
+  "costUsd": 0.9562,
+  "minutes": 2.11,
+  "toolCalls": 22
+ },
+ {
+  "category": "Template",
+  "id": "06_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.7024,
+  "minutes": 1.65,
+  "toolCalls": 21
+ },
+ {
+  "category": "Template",
+  "id": "06_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.6662,
+  "minutes": 1.05,
+  "toolCalls": 16
+ },
+ {
+  "category": "Template",
+  "id": "06_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.1644,
+  "minutes": 3.67,
+  "toolCalls": 21
+ },
+ {
+  "category": "Template",
+  "id": "06_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.9963,
+  "minutes": 2.69,
+  "toolCalls": 28
+ },
+ {
+  "category": "Template",
+  "id": "06_11",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.8098,
+  "minutes": 2.0,
+  "toolCalls": 19
+ },
+ {
+  "category": "Template",
+  "id": "06_12",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.6667,
+  "costUsd": 3.1029,
+  "minutes": 13.03,
+  "toolCalls": 21
+ },
+ {
+  "category": "Template",
+  "id": "06_14",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.7202,
+  "minutes": 1.77,
+  "toolCalls": 21
+ },
+ {
+  "category": "Template",
+  "id": "06_15",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.7036,
+  "minutes": 1.15,
+  "toolCalls": 18
+ },
+ {
+  "category": "Template",
+  "id": "06_19",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3547,
+  "minutes": 3.91,
+  "toolCalls": 24
+ },
+ {
+  "category": "Template",
+  "id": "06_20",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.4915,
+  "minutes": 4.88,
+  "toolCalls": 36
+ },
+ {
+  "category": "Template",
+  "id": "06_21",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.7198,
+  "minutes": 1.7,
+  "toolCalls": 25
+ },
+ {
+  "category": "Template",
+  "id": "06_22",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.172,
+  "minutes": 2.81,
+  "toolCalls": 29
+ },
+ {
+  "category": "Template",
+  "id": "06_23",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.2219,
+  "minutes": 3.71,
+  "toolCalls": 27
+ },
+ {
+  "category": "Template",
+  "id": "06_24",
+  "pass": false,
+  "regression": 0.9322,
+  "modification": 1,
+  "costUsd": 1.4039,
+  "minutes": 3.82,
+  "toolCalls": 27
+ },
+ {
+  "category": "Template",
+  "id": "06_25",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.1231,
+  "minutes": 2.99,
+  "toolCalls": 27
+ },
+ {
+  "category": "Template",
+  "id": "07_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.9615,
+  "minutes": 3.14,
+  "toolCalls": 16
+ },
+ {
+  "category": "Template",
+  "id": "07_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.7692,
+  "costUsd": 1.0621,
+  "minutes": 3.79,
+  "toolCalls": 13
+ },
+ {
+  "category": "Template",
+  "id": "08_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.625,
+  "costUsd": 0.8159,
+  "minutes": 1.67,
+  "toolCalls": 20
+ },
+ {
+  "category": "Template",
+  "id": "08_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.346,
+  "minutes": 4.66,
+  "toolCalls": 29
+ },
+ {
+  "category": "Template",
+  "id": "08_03",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9286,
+  "costUsd": 0.7755,
+  "minutes": 1.33,
+  "toolCalls": 21
+ },
+ {
+  "category": "Template",
+  "id": "09_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.977,
+  "costUsd": 1.1476,
+  "minutes": 3.7,
+  "toolCalls": 23
+ },
+ {
+  "category": "Template",
+  "id": "09_02",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.8649,
+  "costUsd": 1.3506,
+  "minutes": 3.63,
+  "toolCalls": 24
+ },
+ {
+  "category": "Template",
+  "id": "09_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.8904,
+  "minutes": 2.01,
+  "toolCalls": 22
+ },
+ {
+  "category": "Template",
+  "id": "10_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.9235,
+  "minutes": 2.59,
+  "toolCalls": 17
+ },
+ {
+  "category": "Template",
+  "id": "11_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.9095,
+  "minutes": 2.18,
+  "toolCalls": 27
+ },
+ {
+  "category": "Template",
+  "id": "11_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3478,
+  "minutes": 3.41,
+  "toolCalls": 29
+ },
+ {
+  "category": "Template",
+  "id": "11_04",
+  "pass": false,
+  "regression": 0.9777,
+  "modification": 1,
+  "costUsd": 0.7523,
+  "minutes": 1.27,
+  "toolCalls": 21
+ },
+ {
+  "category": "Template",
+  "id": "13_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.1511,
+  "minutes": 3.43,
+  "toolCalls": 23
+ },
+ {
+  "category": "Template",
+  "id": "13_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5731,
+  "minutes": 5.47,
+  "toolCalls": 20
+ },
+ {
+  "category": "Template",
+  "id": "13_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.8556,
+  "minutes": 2.25,
+  "toolCalls": 25
+ },
+ {
+  "category": "Template",
+  "id": "13_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.2567,
+  "minutes": 4.01,
+  "toolCalls": 18
+ },
+ {
+  "category": "Template",
+  "id": "13_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.2618,
+  "minutes": 4.23,
+  "toolCalls": 25
+ },
+ {
+  "category": "Template",
+  "id": "13_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.7988,
+  "minutes": 1.58,
+  "toolCalls": 17
+ },
+ {
+  "category": "Template",
+  "id": "13_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.8461,
+  "minutes": 2.55,
+  "toolCalls": 16
+ },
+ {
+  "category": "Template",
+  "id": "13_08",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.2059,
+  "minutes": 3.94,
+  "toolCalls": 22
+ },
+ {
+  "category": "Template",
+  "id": "14_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.1033,
+  "minutes": 3.24,
+  "toolCalls": 22
+ },
+ {
+  "category": "Template",
+  "id": "14_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.0861,
+  "minutes": 2.3,
+  "toolCalls": 25
+ },
+ {
+  "category": "Template",
+  "id": "14_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.2472,
+  "minutes": 2.89,
+  "toolCalls": 31
+ },
+ {
+  "category": "Template",
+  "id": "14_04",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.2108,
+  "minutes": 2.93,
+  "toolCalls": 35
+ },
+ {
+  "category": "Template",
+  "id": "14_05",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.8682,
+  "minutes": 7.88,
+  "toolCalls": 27
+ },
+ {
+  "category": "Template",
+  "id": "14_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.0097,
+  "minutes": 2.77,
+  "toolCalls": 39
+ },
+ {
+  "category": "Template",
+  "id": "14_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.8487,
+  "minutes": 1.74,
+  "toolCalls": 25
+ },
+ {
+  "category": "Template",
+  "id": "14_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.0034,
+  "minutes": 2.79,
+  "toolCalls": 22
+ },
+ {
+  "category": "Template",
+  "id": "15_01",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.1538,
+  "minutes": 2.33,
+  "toolCalls": 33
+ },
+ {
+  "category": "Template",
+  "id": "15_02",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.4773,
+  "costUsd": 1.3068,
+  "minutes": 4.54,
+  "toolCalls": 24
+ },
+ {
+  "category": "Template",
+  "id": "15_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 0.5864,
+  "minutes": 1.41,
+  "toolCalls": 13
+ },
+ {
+  "category": "Template",
+  "id": "16_01",
+  "pass": false,
+  "regression": 1,
+  "modification": 0.9714,
+  "costUsd": 1.1666,
+  "minutes": 3.52,
+  "toolCalls": 26
+ },
+ {
+  "category": "Template",
+  "id": "16_02",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3556,
+  "minutes": 4.18,
+  "toolCalls": 21
+ },
+ {
+  "category": "Template",
+  "id": "16_03",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.1111,
+  "minutes": 3.18,
+  "toolCalls": 22
+ },
+ {
+  "category": "Template",
+  "id": "16_05",
+  "pass": false,
+  "regression": 0.9977,
+  "modification": 0.7347,
+  "costUsd": 1.5491,
+  "minutes": 5.11,
+  "toolCalls": 27
+ },
+ {
+  "category": "Template",
+  "id": "16_06",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.5596,
+  "minutes": 4.74,
+  "toolCalls": 26
+ },
+ {
+  "category": "Template",
+  "id": "16_07",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.6865,
+  "minutes": 5.64,
+  "toolCalls": 26
+ },
+ {
+  "category": "Template",
+  "id": "16_09",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 2.3438,
+  "minutes": 8.66,
+  "toolCalls": 29
+ },
+ {
+  "category": "Template",
+  "id": "16_10",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.6157,
+  "minutes": 3.81,
+  "toolCalls": 39
+ },
+ {
+  "category": "Template",
+  "id": "16_11",
+  "pass": false,
+  "regression": 0.9943,
+  "modification": 1,
+  "costUsd": 1.3895,
+  "minutes": 4.37,
+  "toolCalls": 22
+ },
+ {
+  "category": "Template",
+  "id": "16_12",
+  "pass": true,
+  "regression": 1,
+  "modification": 1,
+  "costUsd": 1.3029,
+  "minutes": 2.99,
+  "toolCalls": 30
+ }
+]

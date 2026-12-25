@@ -1,0 +1,194 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 0.9836,
+    "modification_accuracy": 0.9022,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 92,
+    "empty_total": 92,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "01_04",
+            "error_message": "Regression error at OID_Bond!E5: answer=None, output=4500",
+            "regression_accuracy": 0.9836,
+            "modification_accuracy": 0.9022,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 92,
+            "empty_total": 92,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "OID_Bond!E5",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 4500,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=D5"
+                },
+                {
+                    "cell": "OID_Bond!F5",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 4500,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=E5"
+                },
+                {
+                    "cell": "OID_Bond!F6",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 3200,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=E6"
+                },
+                {
+                    "cell": "OID_Bond!F11",
+                    "criterion": "value",
+                    "answer": 0,
+                    "output": 455,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F10-F12",
+                    "output_formula": "=(F5-F6-F8+F36)*F13"
+                },
+                {
+                    "cell": "OID_Bond!G6",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 3200,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=F6"
+                },
+                {
+                    "cell": "OID_Bond!J18",
+                    "criterion": "value",
+                    "answer": -5.82076609134674e-11,
+                    "output": 14999.9999999999,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SUM(J16:J17)",
+                    "output_formula": "=J16+J17"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "OID_Bond!E9",
+                    "criterion": "value",
+                    "answer": -3891.80064341734,
+                    "output": 608.199356582656,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E5-E6-E7-E8",
+                    "output_formula": "=E5-E6-E7-E8"
+                },
+                {
+                    "cell": "OID_Bond!E10",
+                    "criterion": "value",
+                    "answer": -1362.13022519607,
+                    "output": 212.869774803929,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E13*E9",
+                    "output_formula": "=E9*E13"
+                },
+                {
+                    "cell": "OID_Bond!E11",
+                    "criterion": "value",
+                    "answer": -1120,
+                    "output": 455,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E10-E12",
+                    "output_formula": "=(E5-E6-E8+E36)*E13"
+                },
+                {
+                    "cell": "OID_Bond!F9",
+                    "criterion": "value",
+                    "answer": -739.339432201068,
+                    "output": 560.660567798932,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F5-F6-F7-F8",
+                    "output_formula": "=F5-F6-F7-F8"
+                },
+                {
+                    "cell": "OID_Bond!F10",
+                    "criterion": "value",
+                    "answer": -258.768801270374,
+                    "output": 196.231198729626,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=F13*F9",
+                    "output_formula": "=F9*F13"
+                },
+                {
+                    "cell": "OID_Bond!G9",
+                    "criterion": "value",
+                    "answer": 3709.85503380396,
+                    "output": 509.855033803959,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G5-G6-G7-G8",
+                    "output_formula": "=G5-G6-G7-G8"
+                },
+                {
+                    "cell": "OID_Bond!G10",
+                    "criterion": "value",
+                    "answer": 1298.44926183139,
+                    "output": 178.449261831385,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G13*G9",
+                    "output_formula": "=G9*G13"
+                },
+                {
+                    "cell": "OID_Bond!G11",
+                    "criterion": "value",
+                    "answer": 1575,
+                    "output": 455,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=G10-G12",
+                    "output_formula": "=(G5-G6-G8+G36)*G13"
+                },
+                {
+                    "cell": "OID_Bond!J17",
+                    "criterion": "value",
+                    "answer": -14035.5149465883,
+                    "output": 964.485053411734,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=J7+N10",
+                    "output_formula": "=J7"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

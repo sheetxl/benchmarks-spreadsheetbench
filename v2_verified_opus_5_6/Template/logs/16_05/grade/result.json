@@ -1,0 +1,194 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 0.9977,
+    "modification_accuracy": 0.7347,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 49,
+    "empty_total": 49,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "16_05",
+            "error_message": "Regression error at DirectCap!H49: answer=None, output=300639.873079128",
+            "regression_accuracy": 0.9977,
+            "modification_accuracy": 0.7347,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 49,
+            "empty_total": 49,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "DirectCap!H49",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 300639.873079128,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I49/$C$4"
+                },
+                {
+                    "cell": "DirectCap!I47",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 0.0545,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=C47"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "DirectCap!H11",
+                    "criterion": "value",
+                    "answer": 2.95635080645161,
+                    "output": 35.4762096774194,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I11/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H12",
+                    "criterion": "value",
+                    "answer": -0.0322983870967742,
+                    "output": -0.38758064516129,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I12/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H13",
+                    "criterion": "value",
+                    "answer": -0.0739087701612903,
+                    "output": -0.886905241935484,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I13/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H15",
+                    "criterion": "value",
+                    "answer": 2.85014364919355,
+                    "output": 34.2017237903226,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I15/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H18",
+                    "criterion": "value",
+                    "answer": 0.087741935483871,
+                    "output": 1.05290322580645,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I18/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H19",
+                    "criterion": "value",
+                    "answer": 0.113548387096774,
+                    "output": 1.36258064516129,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I19/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H20",
+                    "criterion": "value",
+                    "answer": 0.0580645161290323,
+                    "output": 0.696774193548387,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I20/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H21",
+                    "criterion": "value",
+                    "answer": 0.0621639784946237,
+                    "output": 0.745967741935484,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I21/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H22",
+                    "criterion": "value",
+                    "answer": 0.321518817204301,
+                    "output": 3.85822580645161,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I22/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H25",
+                    "criterion": "value",
+                    "answer": 3.17166246639785,
+                    "output": 38.0599495967742,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I25/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H26",
+                    "criterion": "value",
+                    "answer": -0.190299747983871,
+                    "output": -2.28359697580645,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I26/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H27",
+                    "criterion": "value",
+                    "answer": 2.98136271841398,
+                    "output": 35.7763526209677,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I27/($C$4*$C$5)"
+                },
+                {
+                    "cell": "DirectCap!H45",
+                    "criterion": "value",
+                    "answer": 0.590942626214021,
+                    "output": 16384.8730828125,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I45/$C$4"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

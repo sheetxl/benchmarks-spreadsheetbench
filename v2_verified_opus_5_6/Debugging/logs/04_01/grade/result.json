@@ -1,0 +1,93 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.8718,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.0,
+    "nonempty_touch_rate": 0.1282,
+    "empty_fill_rate_micro": 0.0,
+    "nonempty_touch_rate_micro": 0.1282,
+    "empty_filled_total": 0,
+    "empty_total": 0,
+    "nonempty_touched_total": 5,
+    "nonempty_total": 39,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "04_01",
+            "error_message": "Modification error at LBO Analysis!G48: answer=1249.14581453303, output=1278.522477436",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.8718,
+            "accuracy": 0.0,
+            "empty_fill_rate": null,
+            "nonempty_touch_rate": 0.1282,
+            "empty_filled": 0,
+            "empty_total": 0,
+            "nonempty_touched": 5,
+            "nonempty_total": 39,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "LBO Analysis!G48",
+                    "criterion": "value",
+                    "answer": 1249.14581453303,
+                    "output": 1278.522477436,
+                    "datatable": false,
+                    "input_formula": "=G29+G34",
+                    "golden_formula": "=G29+G34-G38",
+                    "output_formula": "=G29+G34"
+                },
+                {
+                    "cell": "LBO Analysis!H48",
+                    "criterion": "value",
+                    "answer": 1075.58536869024,
+                    "output": 1259.34464027446,
+                    "datatable": false,
+                    "input_formula": "=H29+H34",
+                    "golden_formula": "=H29+H34-H38",
+                    "output_formula": "=H29+H34"
+                },
+                {
+                    "cell": "LBO Analysis!H49",
+                    "criterion": "value",
+                    "answer": 3392.61956451699,
+                    "output": 3208.86029293277,
+                    "datatable": false,
+                    "input_formula": "=H47-H48",
+                    "golden_formula": "=H47-H48",
+                    "output_formula": "=H47-H48"
+                },
+                {
+                    "cell": "LBO Analysis!I48",
+                    "criterion": "value",
+                    "answer": 890.870777283993,
+                    "output": 1240.45447067034,
+                    "datatable": false,
+                    "input_formula": "=I29+I34",
+                    "golden_formula": "=I29+I34-I38",
+                    "output_formula": "=I29+I34"
+                },
+                {
+                    "cell": "LBO Analysis!I49",
+                    "criterion": "value",
+                    "answer": 3867.76747658171,
+                    "output": 3518.18378319536,
+                    "datatable": false,
+                    "input_formula": "=I47-I48",
+                    "golden_formula": "=I47-I48",
+                    "output_formula": "=I47-I48"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

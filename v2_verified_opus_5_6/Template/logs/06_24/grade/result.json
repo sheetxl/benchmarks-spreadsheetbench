@@ -1,0 +1,163 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 0.9322,
+    "modification_accuracy": 1.0,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 39,
+    "empty_total": 39,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_24",
+            "error_message": "Regression error at RevenueBuild!G11: answer=None, output=142",
+            "regression_accuracy": 0.9322,
+            "modification_accuracy": 1.0,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 39,
+            "empty_total": 39,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "RevenueBuild!G11",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 142,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=C11"
+                },
+                {
+                    "cell": "RevenueBuild!G12",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 12,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=SUM(C12:F12)"
+                },
+                {
+                    "cell": "RevenueBuild!G13",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 1,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=SUM(C13:F13)"
+                },
+                {
+                    "cell": "RevenueBuild!G14",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 153,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=G11+G12-G13"
+                },
+                {
+                    "cell": "RevenueBuild!G16",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 147.5,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=AVERAGE(G11,G14)"
+                },
+                {
+                    "cell": "RevenueBuild!G17",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 18.6254237288136,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=SUMPRODUCT(C16:F16,C17:F17)/G16"
+                },
+                {
+                    "cell": "RevenueBuild!G21",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 0.114171444171444,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=G29/(G16*G17)-1"
+                },
+                {
+                    "cell": "RevenueBuild!G22",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 14,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=SUM(C22:F22)"
+                },
+                {
+                    "cell": "RevenueBuild!G23",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=SUM(C23:F23)"
+                },
+                {
+                    "cell": "RevenueBuild!G24",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 3.06428571428571,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=IF(G22=0,0,G30/G22)"
+                },
+                {
+                    "cell": "RevenueBuild!G35",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 153,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=C35"
+                },
+                {
+                    "cell": "RevenueBuild!G37",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 165,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=G35+G36"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

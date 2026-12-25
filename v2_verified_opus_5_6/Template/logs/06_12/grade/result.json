@@ -1,0 +1,143 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.6667,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 30,
+    "empty_total": 30,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_12",
+            "error_message": "Modification error at CashFlow_Build!I12: answer=-570, output=-345",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.6667,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 30,
+            "empty_total": 30,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "CashFlow_Build!I12",
+                    "criterion": "value",
+                    "answer": -570,
+                    "output": -345,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(I10-D10)*$C$27",
+                    "output_formula": "=$C$27*(I10-G10)"
+                },
+                {
+                    "cell": "CashFlow_Build!I14",
+                    "criterion": "value",
+                    "answer": 598,
+                    "output": 823,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=I9+I11+I12+I13",
+                    "output_formula": "=I9+I11+I12+I13"
+                },
+                {
+                    "cell": "CashFlow_Build!J12",
+                    "criterion": "value",
+                    "answer": 465,
+                    "output": 960,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(J10-E10)*$C$27",
+                    "output_formula": "=$C$27*(J10-I10)"
+                },
+                {
+                    "cell": "CashFlow_Build!J14",
+                    "criterion": "value",
+                    "answer": 1781,
+                    "output": 2276,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=J9+J11+J12+J13",
+                    "output_formula": "=J9+J11+J12+J13"
+                },
+                {
+                    "cell": "CashFlow_Build!K12",
+                    "criterion": "value",
+                    "answer": -739.9995,
+                    "output": -1279.9995,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(K10-F10)*$C$27",
+                    "output_formula": "=$C$27*(K10-J10)"
+                },
+                {
+                    "cell": "CashFlow_Build!K14",
+                    "criterion": "value",
+                    "answer": 1465.0005,
+                    "output": 925.0005,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=K9+K11+K12+K13",
+                    "output_formula": "=K9+K11+K12+K13"
+                },
+                {
+                    "cell": "CashFlow_Build!L12",
+                    "criterion": "value",
+                    "answer": -5740.0005,
+                    "output": -5075.001,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(L10-G10)*$C$27",
+                    "output_formula": "=$C$27*(L10-K10)"
+                },
+                {
+                    "cell": "CashFlow_Build!L14",
+                    "criterion": "value",
+                    "answer": -3641.0005,
+                    "output": -2976.001,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=L9+L11+L12+L13",
+                    "output_formula": "=L9+L11+L12+L13"
+                },
+                {
+                    "cell": "CashFlow_Build!M12",
+                    "criterion": "value",
+                    "answer": -6585,
+                    "output": -5740.0005,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=(M10-H10)*$C$27",
+                    "output_formula": "=SUM(I12:L12)"
+                },
+                {
+                    "cell": "CashFlow_Build!M14",
+                    "criterion": "value",
+                    "answer": 203.000000000001,
+                    "output": 1047.9995,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=SUM(I14:L14)",
+                    "output_formula": "=M9+M11+M12+M13"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

@@ -1,0 +1,273 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.4773,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.9773,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.9773,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 43,
+    "empty_total": 44,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "15_02",
+            "error_message": "Modification error at LoanSizing!C26: answer=6887000, output=6686407.76699029",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.4773,
+            "accuracy": 0.0,
+            "empty_fill_rate": 0.9773,
+            "nonempty_touch_rate": null,
+            "empty_filled": 43,
+            "empty_total": 44,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "LoanSizing!C26",
+                    "criterion": "value",
+                    "answer": 6887000,
+                    "output": 6686407.76699029,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(C$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!C28",
+                    "criterion": "value",
+                    "answer": 1.56521739051384,
+                    "output": 1.51962853524694,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=C26/C27"
+                },
+                {
+                    "cell": "LoanSizing!D19",
+                    "criterion": "value",
+                    "answer": 182195.77,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "LoanSizing!D26",
+                    "criterion": "value",
+                    "answer": 7093610,
+                    "output": 6887000,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(D$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!D28",
+                    "criterion": "value",
+                    "answer": 1.61217391222925,
+                    "output": 1.56521739130435,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=D26/D27"
+                },
+                {
+                    "cell": "LoanSizing!E26",
+                    "criterion": "value",
+                    "answer": 7306418.3,
+                    "output": 7093610,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(E$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!E28",
+                    "criterion": "value",
+                    "answer": 1.66053912959613,
+                    "output": 1.61217391304348,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=E26/E27"
+                },
+                {
+                    "cell": "LoanSizing!F26",
+                    "criterion": "value",
+                    "answer": 7525610.85,
+                    "output": 7306418.3,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(F$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!F28",
+                    "criterion": "value",
+                    "answer": 1.40435806860229,
+                    "output": 1.36345443626192,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=F26/F27"
+                },
+                {
+                    "cell": "LoanSizing!G26",
+                    "criterion": "value",
+                    "answer": 7751379.17,
+                    "output": 7525610.849,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(G$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!G28",
+                    "criterion": "value",
+                    "answer": 1.446488809634,
+                    "output": 1.40435806934977,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=G26/G27"
+                },
+                {
+                    "cell": "LoanSizing!H26",
+                    "criterion": "value",
+                    "answer": 7983920.55,
+                    "output": 7751379.17447,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(H$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!H28",
+                    "criterion": "value",
+                    "answer": 1.48988347483741,
+                    "output": 1.44648881143027,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=H26/H27"
+                },
+                {
+                    "cell": "LoanSizing!I26",
+                    "criterion": "value",
+                    "answer": 8223438.17,
+                    "output": 7983920.5497041,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(I$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!I28",
+                    "criterion": "value",
+                    "answer": 1.53457997973567,
+                    "output": 1.48988347577317,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=I26/I27"
+                },
+                {
+                    "cell": "LoanSizing!J26",
+                    "criterion": "value",
+                    "answer": 8470141.31,
+                    "output": 8223438.16619522,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(J$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!J28",
+                    "criterion": "value",
+                    "answer": 1.58061737817602,
+                    "output": 1.53457998004637,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=J26/J27"
+                },
+                {
+                    "cell": "LoanSizing!K26",
+                    "criterion": "value",
+                    "answer": 8724245.55,
+                    "output": 8470141.31118108,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(K$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!K28",
+                    "criterion": "value",
+                    "answer": 1.62803589965193,
+                    "output": 1.58061737944776,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=K26/K27"
+                },
+                {
+                    "cell": "LoanSizing!L26",
+                    "criterion": "value",
+                    "answer": 8985972.92,
+                    "output": 8724245.55051651,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(L$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!L28",
+                    "criterion": "value",
+                    "answer": 1.67687697729463,
+                    "output": 1.62803590083119,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=L26/L27"
+                },
+                {
+                    "cell": "LoanSizing!M26",
+                    "criterion": "value",
+                    "answer": 9255552.1,
+                    "output": 8985972.91703201,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=$C$10*(1+$C$11)^(M$25-1)"
+                },
+                {
+                    "cell": "LoanSizing!M28",
+                    "criterion": "value",
+                    "answer": 1.72718328519522,
+                    "output": 1.67687697785613,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=M26/M27"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

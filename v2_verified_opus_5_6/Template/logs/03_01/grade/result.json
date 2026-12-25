@@ -1,0 +1,73 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9388,
+    "accuracy": 0.0,
+    "empty_fill_rate": 0.9388,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 0.9388,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 46,
+    "empty_total": 49,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "03_01",
+            "error_message": "Modification error at M&A_Consolidation!C30: answer=390, output=None",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9388,
+            "accuracy": 0.0,
+            "empty_fill_rate": 0.9388,
+            "nonempty_touch_rate": null,
+            "empty_filled": 46,
+            "empty_total": 49,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "M&A_Consolidation!C30",
+                    "criterion": "value",
+                    "answer": 390,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=C28-C29",
+                    "output_formula": null
+                },
+                {
+                    "cell": "M&A_Consolidation!D30",
+                    "criterion": "value",
+                    "answer": 156,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=D28-D29",
+                    "output_formula": null
+                },
+                {
+                    "cell": "M&A_Consolidation!E30",
+                    "criterion": "value",
+                    "answer": -54.6,
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "=E28-E29",
+                    "output_formula": null
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

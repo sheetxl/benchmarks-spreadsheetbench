@@ -1,0 +1,633 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.7521,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.6098,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.6098,
+    "empty_filled_total": 197,
+    "empty_total": 197,
+    "nonempty_touched_total": 25,
+    "nonempty_total": 41,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_03",
+            "error_message": "Modification error at Ratio Analysis!M7: answer=0.0117689844393263, output=NM",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.7521,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.6098,
+            "empty_filled": 197,
+            "empty_total": 197,
+            "nonempty_touched": 25,
+            "nonempty_total": 41,
+            "interaction_turns": 0,
+            "regression_failures": [],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Ratio Analysis!M7",
+                    "criterion": "value",
+                    "answer": 0.0117689844393263,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!N19/'Income Statement'!M19-1",
+                    "output_formula": "=IFERROR('Income Statement'!N19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(M$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!N7",
+                    "criterion": "value",
+                    "answer": 0.0118358679667969,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!O19/'Income Statement'!N19-1",
+                    "output_formula": "=IFERROR('Income Statement'!O19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(N$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!O7",
+                    "criterion": "value",
+                    "answer": 0.0119051562781753,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!P19/'Income Statement'!O19-1",
+                    "output_formula": "=IFERROR('Income Statement'!P19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(O$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!P7",
+                    "criterion": "value",
+                    "answer": 0.0119769263474467,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!Q19/'Income Statement'!P19-1",
+                    "output_formula": "=IFERROR('Income Statement'!Q19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(P$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!Q7",
+                    "criterion": "value",
+                    "answer": 0.0120512568880433,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!R19/'Income Statement'!Q19-1",
+                    "output_formula": "=IFERROR('Income Statement'!R19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(Q$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!R7",
+                    "criterion": "value",
+                    "answer": 0.0121282283345994,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!S19/'Income Statement'!R19-1",
+                    "output_formula": "=IFERROR('Income Statement'!S19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(R$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!S7",
+                    "criterion": "value",
+                    "answer": 0.0122079228189491,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!T19/'Income Statement'!S19-1",
+                    "output_formula": "=IFERROR('Income Statement'!T19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(S$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!T7",
+                    "criterion": "value",
+                    "answer": 0.0122904241399353,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!U19/'Income Statement'!T19-1",
+                    "output_formula": "=IFERROR('Income Statement'!U19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(T$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!U7",
+                    "criterion": "value",
+                    "answer": 0.0123758177265911,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!V19/'Income Statement'!U19-1",
+                    "output_formula": "=IFERROR('Income Statement'!V19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(U$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!V7",
+                    "criterion": "value",
+                    "answer": 0.012464190594222,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!W19/'Income Statement'!V19-1",
+                    "output_formula": "=IFERROR('Income Statement'!W19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(V$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!W7",
+                    "criterion": "value",
+                    "answer": 0.0125556312929358,
+                    "output": "NM",
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!X19/'Income Statement'!W19-1",
+                    "output_formula": "=IFERROR('Income Statement'!X19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(W$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!X7",
+                    "criterion": "value",
+                    "answer": 0.153640118577652,
+                    "output": 0.317423594648538,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!Y19/'Income Statement'!X19-1",
+                    "output_formula": "=IFERROR('Income Statement'!Y19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(X$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!Y7",
+                    "criterion": "value",
+                    "answer": 0.0124085138951615,
+                    "output": 0.318256325447315,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!Z19/'Income Statement'!Y19-1",
+                    "output_formula": "=IFERROR('Income Statement'!Z19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(Y$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!Z7",
+                    "criterion": "value",
+                    "answer": 0.0124980380619415,
+                    "output": 0.31911902457084,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AA19/'Income Statement'!Z19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AA19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(Z$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AA7",
+                    "criterion": "value",
+                    "answer": 0.012590665295531,
+                    "output": 0.320012653761974,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AB19/'Income Statement'!AA19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AB19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AA$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AB7",
+                    "criterion": "value",
+                    "answer": 0.0126864863151779,
+                    "output": 0.320938196737927,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AC19/'Income Statement'!AB19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AC19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AB$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AC7",
+                    "criterion": "value",
+                    "answer": 0.0127855932324683,
+                    "output": 0.321896658989717,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AD19/'Income Statement'!AC19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AD19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AC$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AD7",
+                    "criterion": "value",
+                    "answer": 0.0128880794716681,
+                    "output": 0.322889067511979,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AE19/'Income Statement'!AD19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AE19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AD$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AE7",
+                    "criterion": "value",
+                    "answer": 0.0129940396804189,
+                    "output": 0.323916470457936,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AF19/'Income Statement'!AE19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AF19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AE$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AF7",
+                    "criterion": "value",
+                    "answer": 0.013103569630269,
+                    "output": 0.324979936714121,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AG19/'Income Statement'!AF19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AG19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AF$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AG7",
+                    "criterion": "value",
+                    "answer": 0.013216766106565,
+                    "output": 0.326080555389288,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AH19/'Income Statement'!AG19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AH19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AG$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AH7",
+                    "criterion": "value",
+                    "answer": 0.0133337267872091,
+                    "output": 0.327219435211843,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AI19/'Income Statement'!AH19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AI19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AH$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AI7",
+                    "criterion": "value",
+                    "answer": 0.0134545501098173,
+                    "output": 0.328397703829953,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AJ19/'Income Statement'!AI19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AJ19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AI$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AJ7",
+                    "criterion": "value",
+                    "answer": 0.151219114848195,
+                    "output": 0.325609957683312,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AK19/'Income Statement'!AJ19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AK19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AJ$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AK7",
+                    "criterion": "value",
+                    "answer": 0.0132648311140846,
+                    "output": 0.326731187519648,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AL19/'Income Statement'!AK19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AL19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AK$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AL7",
+                    "criterion": "value",
+                    "answer": 0.0133834157438604,
+                    "output": 0.327891345998162,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AM19/'Income Statement'!AL19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AM19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AL$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AM7",
+                    "criterion": "value",
+                    "answer": 0.0135059079675195,
+                    "output": 0.329091577113533,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AN19/'Income Statement'!AM19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AN19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AM$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AN7",
+                    "criterion": "value",
+                    "answer": 0.013632407394035,
+                    "output": 0.330333043011925,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AO19/'Income Statement'!AN19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AO19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AN$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AO7",
+                    "criterion": "value",
+                    "answer": 0.0137630140472358,
+                    "output": 0.331616923050802,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AP19/'Income Statement'!AO19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AP19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AO$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AP7",
+                    "criterion": "value",
+                    "answer": 0.0138978281918056,
+                    "output": 0.332944412741928,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AQ19/'Income Statement'!AP19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AQ19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AP$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AQ7",
+                    "criterion": "value",
+                    "answer": 0.0140369501459579,
+                    "output": 0.334316722571578,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AR19/'Income Statement'!AQ19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AR19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AQ$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AR7",
+                    "criterion": "value",
+                    "answer": 0.0141804800804917,
+                    "output": 0.335735076692044,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AS19/'Income Statement'!AR19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AS19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AR$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AS7",
+                    "criterion": "value",
+                    "answer": 0.0143285178039605,
+                    "output": 0.337200711478655,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AT19/'Income Statement'!AS19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AT19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AS$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AT7",
+                    "criterion": "value",
+                    "answer": 0.0144811625337644,
+                    "output": 0.338714873946665,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AU19/'Income Statement'!AT19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AU19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AT$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AU7",
+                    "criterion": "value",
+                    "answer": 0.0146385126530262,
+                    "output": 0.340278820022607,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AV19/'Income Statement'!AU19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AV19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AU$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AV7",
+                    "criterion": "value",
+                    "answer": 0.103510836344425,
+                    "output": 0.284735618564582,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AW19/'Income Statement'!AV19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AW19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AV$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AW7",
+                    "criterion": "value",
+                    "answer": 0.0145677973844973,
+                    "output": 0.286387671538282,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AX19/'Income Statement'!AW19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AX19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AW$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AX7",
+                    "criterion": "value",
+                    "answer": 0.0147278414460181,
+                    "output": 0.288094283884297,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AY19/'Income Statement'!AX19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AY19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AX$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AY7",
+                    "criterion": "value",
+                    "answer": 0.0148927467746229,
+                    "output": 0.289856857862461,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!AZ19/'Income Statement'!AY19-1",
+                    "output_formula": "=IFERROR('Income Statement'!AZ19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AY$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!AZ7",
+                    "criterion": "value",
+                    "answer": 0.0150626088867234,
+                    "output": 0.291676802834635,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BA19/'Income Statement'!AZ19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BA19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(AZ$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BA7",
+                    "criterion": "value",
+                    "answer": 0.0152375215201317,
+                    "output": 0.293555532944093,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BB19/'Income Statement'!BA19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BB19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BA$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BB7",
+                    "criterion": "value",
+                    "answer": 0.0154175763289695,
+                    "output": 0.295494464616346,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BC19/'Income Statement'!BB19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BC19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BB$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BC7",
+                    "criterion": "value",
+                    "answer": 0.0156028625653382,
+                    "output": 0.297495013877484,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BD19/'Income Statement'!BC19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BD19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BC$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BD7",
+                    "criterion": "value",
+                    "answer": 0.0157934667482644,
+                    "output": 0.299558593486826,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BE19/'Income Statement'!BD19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BE19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BD$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BE7",
+                    "criterion": "value",
+                    "answer": 0.01598947232059,
+                    "output": 0.301686609881504,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BF19/'Income Statement'!BE19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BF19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BE$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BF7",
+                    "criterion": "value",
+                    "answer": 0.0161909592945932,
+                    "output": 0.303880459931544,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BG19/'Income Statement'!BF19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BG19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BF$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BG7",
+                    "criterion": "value",
+                    "answer": 0.0163980038872946,
+                    "output": 0.306141527505044,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BH19/'Income Statement'!BG19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BH19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BG$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BH7",
+                    "criterion": "value",
+                    "answer": 0.0166107870705463,
+                    "output": 0.20328457371667,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BI19/'Income Statement'!BH19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BI19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BH$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BI7",
+                    "criterion": "value",
+                    "answer": 0.0168290477866004,
+                    "output": 0.205966432665057,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BJ19/'Income Statement'!BI19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BJ19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BI$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BJ7",
+                    "criterion": "value",
+                    "answer": 0.0170531789358241,
+                    "output": 0.20873001009221,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BK19/'Income Statement'!BJ19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BK19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BJ$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BK7",
+                    "criterion": "value",
+                    "answer": 0.017283127030729,
+                    "output": 0.211576935898183,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BL19/'Income Statement'!BK19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BL19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BK$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BL7",
+                    "criterion": "value",
+                    "answer": 0.0175189435670171,
+                    "output": 0.214508812631141,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BM19/'Income Statement'!BL19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BM19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BL$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BM7",
+                    "criterion": "value",
+                    "answer": 0.0177606739136991,
+                    "output": 0.217527210545563,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BN19/'Income Statement'!BM19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BN19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BM$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BN7",
+                    "criterion": "value",
+                    "answer": 0.0180083569164351,
+                    "output": 0.220633662448037,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BO19/'Income Statement'!BN19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BO19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BN$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BO7",
+                    "criterion": "value",
+                    "answer": 0.018262024504095,
+                    "output": 0.223829658339726,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BP19/'Income Statement'!BO19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BP19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BO$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BP7",
+                    "criterion": "value",
+                    "answer": 0.0185217013010084,
+                    "output": 0.227116639866831,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BQ19/'Income Statement'!BP19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BQ19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BP$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BQ7",
+                    "criterion": "value",
+                    "answer": 0.0187874042474914,
+                    "output": 0.230495994592695,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BR19/'Income Statement'!BQ19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BR19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BQ$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BR7",
+                    "criterion": "value",
+                    "answer": 0.0190591422314179,
+                    "output": 0.233969050107745,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BS19/'Income Statement'!BR19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BS19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BR$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                },
+                {
+                    "cell": "Ratio Analysis!BS7",
+                    "criterion": "value",
+                    "answer": 0.0193369157336991,
+                    "output": 0.237537067996002,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": "='Income Statement'!BT19/'Income Statement'!BS19-1",
+                    "output_formula": "=IFERROR('Income Statement'!BT19/INDEX('Income Statement'!$M$19:$BT$19,MATCH(EOMONTH(BS$4,-12),'Income Statement'!$M$6:$BT$6,1))-1,\"NM\")"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

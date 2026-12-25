@@ -1,0 +1,64 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 0.9991,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.9972,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.9972,
+    "empty_filled_total": 382,
+    "empty_total": 382,
+    "nonempty_touched_total": 715,
+    "nonempty_total": 717,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "06_03",
+            "error_message": "Regression error at DCF!R50: answer=`, output=None",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 0.9991,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.9972,
+            "empty_filled": 382,
+            "empty_total": 382,
+            "nonempty_touched": 715,
+            "nonempty_total": 717,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "DCF!R50",
+                    "criterion": "value",
+                    "answer": "`",
+                    "output": null,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [
+                {
+                    "cell": "Supporting Schedules!I102",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 436.7,
+                    "datatable": false,
+                    "input_formula": "=SUM(I95,I99:I100)",
+                    "golden_formula": null,
+                    "output_formula": "=SUM(I95,I96)"
+                }
+            ],
+            "datatable_failures": 0
+        }
+    ]
+}

@@ -1,0 +1,93 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 0.9777,
+    "modification_accuracy": 1.0,
+    "accuracy": 0.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0,
+    "empty_filled_total": 28,
+    "empty_total": 28,
+    "nonempty_touched_total": 0,
+    "nonempty_total": 0,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "11_04",
+            "error_message": "Regression error at PPA!D33: answer=None, output=127.26",
+            "regression_accuracy": 0.9777,
+            "modification_accuracy": 1.0,
+            "accuracy": 0.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": null,
+            "empty_filled": 28,
+            "empty_total": 28,
+            "nonempty_touched": 0,
+            "nonempty_total": 0,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "PPA!D33",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 127.26,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=C35"
+                },
+                {
+                    "cell": "PPA!E33",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 122.92,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=D35"
+                },
+                {
+                    "cell": "PPA!F33",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 118.58,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=E35"
+                },
+                {
+                    "cell": "PPA!G33",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 114.24,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=F35"
+                },
+                {
+                    "cell": "PPA!H33",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 109.9,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": "=G35"
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}

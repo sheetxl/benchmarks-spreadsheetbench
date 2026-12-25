@@ -1,0 +1,193 @@
+{
+    "total_tests": 1,
+    "missing_outputs": 0,
+    "not_graded": 0,
+    "regression_accuracy": 1.0,
+    "modification_accuracy": 1.0,
+    "accuracy": 1.0,
+    "empty_fill_rate": 1.0,
+    "nonempty_touch_rate": 0.0029,
+    "empty_fill_rate_micro": 1.0,
+    "nonempty_touch_rate_micro": 0.0029,
+    "empty_filled_total": 255,
+    "empty_total": 255,
+    "nonempty_touched_total": 5,
+    "nonempty_total": 1719,
+    "interaction_turns_stats": {
+        "average": 0.0,
+        "maximum": 0,
+        "minimum": 0
+    },
+    "datatable_failures_total": 0,
+    "scores": [
+        {
+            "id": "05_01",
+            "error_message": "Regression error at Dashboard!G46: answer=None, output=2",
+            "regression_accuracy": 1.0,
+            "modification_accuracy": 1.0,
+            "accuracy": 1.0,
+            "empty_fill_rate": 1.0,
+            "nonempty_touch_rate": 0.0029,
+            "empty_filled": 255,
+            "empty_total": 255,
+            "nonempty_touched": 5,
+            "nonempty_total": 1719,
+            "interaction_turns": 0,
+            "regression_failures": [
+                {
+                    "cell": "Dashboard!G46",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!G47",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!G48",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!G49",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!G50",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!G51",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!G52",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!I45",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!I46",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!I47",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!I48",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!I49",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!I50",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!I51",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                },
+                {
+                    "cell": "Dashboard!I52",
+                    "criterion": "value",
+                    "answer": null,
+                    "output": 2,
+                    "datatable": false,
+                    "input_formula": null,
+                    "golden_formula": null,
+                    "output_formula": null
+                }
+            ],
+            "regression_failures_overflow": 0,
+            "modification_failures": [],
+            "datatable_failures": 0
+        }
+    ]
+}
